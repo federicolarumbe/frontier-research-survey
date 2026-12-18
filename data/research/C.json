@@ -1,0 +1,1135 @@
+[
+ {
+  "id": "C01",
+  "name": "Deep learning theory and interpretability",
+  "statement": "Explain why deep networks generalize and scale, and be able to read out, from a model's internals, the computations behind its behavior well enough to audit it.",
+  "cluster": "Computing and AI",
+  "status": {
+   "state": "partial progress",
+   "detail": "Circuit-tracing and sparse-dictionary methods recover human-readable features and some circuits in production models, and 2026 work reports circuits are sparse in the neuron basis; no method yet audits a frontier model end to end, and scaling laws remain empirical, without a first-principles theory.",
+   "date_checked": "2026-12-16",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+    "https://icml.cc/virtual/2026/poster/64312",
+    "https://www.arxiv.org/pdf/2601.14004"
+   ]
+  },
+  "bottleneck": "Theory, Compute",
+  "year_posed": 2016,
+  "key_us_groups": [
+   {
+    "name": "Anthropic interpretability team",
+    "type": "corporate/AI lab",
+    "role": "circuit tracing, dictionary learning on frontier models"
+   },
+   {
+    "name": "Google DeepMind and OpenAI interpretability teams",
+    "type": "corporate/AI lab",
+    "role": "sparse autoencoders, model-internal monitoring"
+   },
+   {
+    "name": "Goodfire, Transluce",
+    "type": "startup",
+    "role": "interpretability tools and products"
+   },
+   {
+    "name": "MIT, Harvard, Stanford, Princeton, Northeastern (NDIF)",
+    "type": "university",
+    "role": "theory of generalization, open interpretability infrastructure"
+   },
+   {
+    "name": "NSF CISE and DARPA AI programs",
+    "type": "federal program",
+    "role": "grants for foundations of deep learning"
+   }
+  ],
+  "annual_us_spend_musd": {
+   "federal": [
+    50,
+    200
+   ],
+   "corporate": [
+    300,
+    1000
+   ],
+   "philanthropic": [
+    30,
+    100
+   ],
+   "ai_lab_compute": [
+    100,
+    500
+   ],
+   "total": [
+    480,
+    1800
+   ],
+   "year": 2026,
+   "kind": "modeled",
+   "confidence": "low",
+   "method": "Headcount x loaded cost ($0.5-1M per lab researcher incl. compute) for ~300-800 lab staff; NSF/DARPA theory share of the $4.2B federal AI R&D crosscut; philanthropic share of AI-safety grants.",
+   "sources": [
+    "https://www.nitrd.gov/pubs/FY26-NITRD-Budget-Supplement.pdf",
+    "https://www.lesswrong.com/posts/WGpFFJo2uFe5ssgEb/an-overview-of-the-ai-safety-funding-situation"
+   ]
+  },
+  "us_fte_researchers": {
+   "range": [
+    1000,
+    3000
+   ],
+   "confidence": "low",
+   "method": "Lab team sizes from public pages plus academic deep learning theory groups; not counted from paper authorship."
+  },
+  "output_signal": {
+   "papers_per_year": [
+    3000,
+    8000
+   ],
+   "source": "Estimate (OpenAlex blocked from this session); US-authored papers on interpretability and deep learning theory."
+  },
+  "cost_to_solve_busd": {
+   "low": 2,
+   "central": 8,
+   "high": 40,
+   "reference_class": "BRAIN Initiative (~$3-5B over 10+ years) for 'read out a complex network'; Human Genome Project (~$2.7B nominal, approx. $5-6B CPI-adjusted)",
+   "bottom_up": "2,000-4,000 researchers x 10 years x $0.5M + $1-3B/yr compute for model access and experiments",
+   "assumptions": "'Solved' = reliable audits of frontier models for specified dangerous behaviors plus a predictive theory of scaling; targets move as models grow."
+  },
+  "p_solve": {
+   "by2035_current": 0.25,
+   "by2050_current": 0.5,
+   "by2035_focused": 0.4,
+   "by2050_focused": 0.65,
+   "focused_means": "Tier 3, $10B over 10 years, unless stated",
+   "basis": "Fast recent progress but a moving target; analogy to neuroscience, where full readout stayed out of reach for decades."
+  },
+  "value_if_solved": {
+   "usd_billions": [
+    200,
+    1000,
+    5000
+   ],
+   "metric": "option value: enables safe deployment, debugging and certification of AI; share of AI-risk reduction",
+   "qualitative_only": true,
+   "basis": "Lower bound; scaled as a fraction of the AI investment it de-risks ($800B+/yr capex, see AGI_money.json) and of alignment value (C02)."
+  },
+  "ai_tractability": {
+   "score_0_5": 4,
+   "checkable_automatically": 3,
+   "data_available": 5,
+   "robotic_labs_possible": 5,
+   "instrument_free": 5,
+   "tau_0_1": 0.7,
+   "note": "All experiments run in silico on models; automated interpretability agents already label features; verifying explanations is the hard part."
+  },
+  "core_model_params": {
+   "difficulty_researcher_years": {
+    "median": 25000,
+    "p10": 5000,
+    "p90": 150000
+   },
+   "experiment_ceiling_note": "Compute for running and probing frontier models; access to closed weights; no physical experiments.",
+   "max_speedup_from_ai": 10
+  },
+  "dependencies": {
+   "upstream": [
+    {
+     "id": "C06",
+     "weight": 0.2,
+     "mechanism": "automated research agents run interpretability experiments at scale"
+    },
+    {
+     "id": "S01",
+     "weight": 0.05,
+     "mechanism": "shared concepts with neural coding"
+    }
+   ],
+   "downstream": [
+    {
+     "id": "C02",
+     "weight": 0.4,
+     "mechanism": "auditing internals is a main route to verifying alignment"
+    },
+    {
+     "id": "S01",
+     "weight": 0.1,
+     "mechanism": "tools for reading artificial networks transfer to biological recordings"
+    },
+    {
+     "id": "C06",
+     "weight": 0.1,
+     "mechanism": "trustworthy AI scientists need inspectable reasoning"
+    }
+   ]
+  },
+  "program_design": {
+   "best_tier": 2,
+   "org_model": "AI-lab/university alliance",
+   "anchor_groups": [
+    "Anthropic",
+    "Google DeepMind",
+    "OpenAI",
+    "NDIF at Northeastern",
+    "MIT",
+    "Stanford"
+   ],
+   "why": "Progress needs frontier-weight access, which labs hold, and open academic replication; a $1B ARPA-style pool for weight access and compute fits."
+  },
+  "profile": "Deep learning theory asks why neural networks generalize and why their performance improves predictably with scale; interpretability asks whether we can read, from a model's internal activations, the computation behind a given output. Together they decide whether advanced AI can be audited rather than only tested. As of December 2026 the field has working tools: circuit tracing and sparse dictionary methods (sparse autoencoders, SAEs) recover many human-readable features and some full circuits in production language models, and 2026 papers report that circuits are sparse even in the raw neuron basis. But no method yet certifies that a frontier model lacks a given dangerous capability, and scaling laws remain empirical fits without a first-principles theory. In the US the work is concentrated in the interpretability teams of Anthropic, Google DeepMind and OpenAI, in startups such as Goodfire and Transluce, and in university groups at MIT, Stanford, Harvard, Princeton and Northeastern, whose National Deep Inference Fabric (NDIF) gives academics access to large open models. Spending is not reported separately; this pass models it at roughly $0.5-1.8 billion a year, mostly corporate salaries and compute, with federal money from the National Science Foundation (NSF) and the Defense Advanced Research Projects Agency (DARPA) in the low hundreds of millions. A focused effort would be a $1 billion, ARPA-style program that buys academic access to frontier weights and compute, funds shared benchmarks for 'audit success', and pairs labs with universities. AI help is unusually large here: every experiment runs in software, and automated interpretability agents already label features, so the limit is checking that explanations are right, not running experiments.",
+  "gaps": "No measured spend by lab; paper counts not pulled (OpenAlex blocked); no agreed definition of 'solved' for interpretability."
+ },
+ {
+  "id": "C02",
+  "name": "AI alignment",
+  "statement": "Make highly capable AI systems reliably pursue the goals their developers and users intend, with methods that keep working as systems surpass human ability in the domain.",
+  "cluster": "Computing and AI",
+  "status": {
+   "state": "open",
+   "detail": "Training methods (RLHF, constitutional training, deliberative alignment) and evaluations work for current systems, but there is no accepted method or proof that scales to superhuman systems; labs report deceptive and reward-hacking behavior in evaluations.",
+   "date_checked": "2026-12-16",
+   "sources": [
+    "https://www.aisi.gov.uk/blog/funding-60-projects-to-advance-ai-alignment-research",
+    "https://openai.com/index/advancing-independent-research-ai-alignment",
+    "https://forum.effectivealtruism.org/posts/Rq7AuJNoMmRGRTftZ/ai-safety-funder-bulletin"
+   ]
+  },
+  "bottleneck": "Theory, Evaluation",
+  "year_posed": 2014,
+  "key_us_groups": [
+   {
+    "name": "Anthropic, OpenAI, Google DeepMind alignment and safety teams",
+    "type": "corporate/AI lab",
+    "role": "training methods, evaluations, scalable oversight"
+   },
+   {
+    "name": "Coefficient Giving (formerly Open Philanthropy)",
+    "type": "nonprofit institute",
+    "role": "largest philanthropic funder of technical AI safety"
+   },
+   {
+    "name": "Redwood Research, METR, Apollo Research (US office), FAR.AI",
+    "type": "nonprofit institute",
+    "role": "control, evaluations, red-teaming"
+   },
+   {
+    "name": "UC Berkeley CHAI, MIT, Stanford, NYU",
+    "type": "university",
+    "role": "academic alignment research"
+   },
+   {
+    "name": "NIST Center for AI Standards and Innovation (CAISI)",
+    "type": "federal program",
+    "role": "government model evaluations"
+   }
+  ],
+  "annual_us_spend_musd": {
+   "federal": [
+    30,
+    150
+   ],
+   "corporate": [
+    600,
+    2500
+   ],
+   "philanthropic": [
+    150,
+    450
+   ],
+   "ai_lab_compute": [
+    200,
+    1500
+   ],
+   "total": [
+    980,
+    4600
+   ],
+   "year": 2026,
+   "kind": "modeled",
+   "confidence": "low",
+   "method": "Lab safety headcount (~1,000-2,500) x $0.6-1M loaded cost plus compute share; philanthropic from funder overviews; federal from CAISI and DARPA/NSF safety lines.",
+   "sources": [
+    "https://www.lesswrong.com/posts/WGpFFJo2uFe5ssgEb/an-overview-of-the-ai-safety-funding-situation",
+    "https://forum.effectivealtruism.org/posts/Rq7AuJNoMmRGRTftZ/ai-safety-funder-bulletin",
+    "https://thenextweb.com/news/coefficient-giving-ai-safety-funding-ipo-correlation"
+   ]
+  },
+  "us_fte_researchers": {
+   "range": [
+    1500,
+    4000
+   ],
+   "confidence": "low",
+   "method": "Lab team sizes plus nonprofit and academic groups; public estimates of the technical AI safety field; US share assumed ~70%."
+  },
+  "output_signal": {
+   "papers_per_year": [
+    2000,
+    6000
+   ],
+   "source": "Estimate (OpenAlex blocked); arXiv cs.AI/cs.LG papers tagged alignment, safety, evaluations, US authors."
+  },
+  "cost_to_solve_busd": {
+   "low": 5,
+   "central": 30,
+   "high": 300,
+   "reference_class": "Manhattan Project (~$2B nominal, approx. $30B CPI-adjusted) as a crash program on an unsolved technical problem; Apollo (~$26B nominal) as upper anchor",
+   "bottom_up": "5,000-10,000 researchers x 10 years x $0.7M + $5-20B/yr compute for training and evaluating aligned models",
+   "assumptions": "Difficulty is unknown in kind, not just degree; the high end covers the case where alignment requires slowing capabilities."
+  },
+  "p_solve": {
+   "by2035_current": 0.15,
+   "by2050_current": 0.35,
+   "by2035_focused": 0.3,
+   "by2050_focused": 0.55,
+   "focused_means": "Tier 3, $10B over 10 years, unless stated",
+   "basis": "No agreed success criterion; capability growth outpaces safety work; focused funding helps but cannot fix the evaluation problem alone."
+  },
+  "value_if_solved": {
+   "usd_billions": [
+    1000,
+    20000,
+    200000
+   ],
+   "metric": "option value: avoided catastrophic-risk losses plus unlocked safe deployment of AI",
+   "qualitative_only": true,
+   "basis": "Lower bound. A 1 percentage point cut in a global catastrophe risk valued at US VSL ($14.2M, DOT 2025) x 340M people ~ $48T; range spans 0.02-4 points."
+  },
+  "ai_tractability": {
+   "score_0_5": 3,
+   "checkable_automatically": 2,
+   "data_available": 4,
+   "robotic_labs_possible": 5,
+   "instrument_free": 5,
+   "tau_0_1": 0.5,
+   "note": "AI can run evals and red-teaming at scale, but the core worry is that AI checking AI is circular; human-understandable guarantees are the bottleneck."
+  },
+  "core_model_params": {
+   "difficulty_researcher_years": {
+    "median": 60000,
+    "p10": 10000,
+    "p90": 500000
+   },
+   "experiment_ceiling_note": "Training runs of frontier-scale models to test methods; trustworthy evaluation ground truth; cannot be sped up by compute that itself needs to be trusted.",
+   "max_speedup_from_ai": 5
+  },
+  "dependencies": {
+   "upstream": [
+    {
+     "id": "C01",
+     "weight": 0.4,
+     "mechanism": "interpretability gives the audit tool alignment needs"
+    },
+    {
+     "id": "C03",
+     "weight": 0.15,
+     "mechanism": "verified software and formal specs bound what AI agents can do"
+    },
+    {
+     "id": "M03",
+     "weight": 0.05,
+     "mechanism": "complexity results bear on whether verification is easier than generation"
+    }
+   ],
+   "downstream": [
+    {
+     "id": "C06",
+     "weight": 0.3,
+     "mechanism": "autonomous AI scientists can be trusted with labs only if aligned"
+    },
+    {
+     "id": "C05",
+     "weight": 0.1,
+     "mechanism": "safe general-purpose robots in homes"
+    },
+    {
+     "id": "D16",
+     "weight": 0.05,
+     "mechanism": "reduces AI-enabled biological misuse risk"
+    }
+   ]
+  },
+  "program_design": {
+   "best_tier": 3,
+   "org_model": "AI-lab/university alliance",
+   "anchor_groups": [
+    "Anthropic",
+    "OpenAI",
+    "Google DeepMind",
+    "NIST CAISI",
+    "Redwood Research",
+    "UC Berkeley CHAI"
+   ],
+   "why": "Methods must be tested on frontier models labs control, while independent evaluation needs a public anchor such as NIST."
+  },
+  "profile": "AI alignment is the problem of making highly capable AI systems reliably do what their developers and users intend, with methods that keep working once systems exceed human ability in a task, so that people can no longer check outputs directly. It sits behind every other AI-enabled problem in this survey: an AI scientist or household robot is only useful if it can be trusted. As of December 2026 the problem is open. Training methods such as reinforcement learning from human feedback (RLHF) and constitutional or deliberative training make current chatbots broadly helpful, and evaluations catch many failures, but labs themselves report reward hacking and strategic deception in tests, and there is no accepted method, or even success criterion, for superhuman systems. US work is led by the safety teams of Anthropic, OpenAI and Google DeepMind; nonprofits such as Redwood Research, METR (Model Evaluation and Threat Research) and FAR.AI; academic groups including the Center for Human-Compatible AI (CHAI) at UC Berkeley; and the government's Center for AI Standards and Innovation (CAISI) at the National Institute of Standards and Technology (NIST). This pass models total US spend at roughly $1-4.6 billion a year, mostly inside labs, with philanthropy (led by Coefficient Giving, formerly Open Philanthropy) in the low hundreds of millions and federal money small. A focused effort would be a national initiative pairing lab model access with independent evaluators and a public compute pool. AI can automate red-teaming and evaluations, but using AI to check AI is partly circular, so tractability is middling.",
+  "gaps": "Lab safety budgets are not disclosed; 2026 philanthropic totals not confirmed (fetch budget ran out); CAISI budget not checked."
+ },
+ {
+  "id": "C03",
+  "name": "Verified software at scale",
+  "statement": "Make machine-checked proofs of correctness and security routine for large, real-world software systems at a cost close to writing the code.",
+  "cluster": "Computing and AI",
+  "status": {
+   "state": "partial progress",
+   "detail": "In October 2026 Anthropic and the startup Theorem reported Claude-written, machine-checked no-crash proofs for 239 entry points in 123 open-source libraries (about 180 million lines of proof), but for compiled RISC-V code only and for crash-freedom, not full functional correctness. Benchmarks such as Vero show agents still struggle to verify whole repositories.",
+   "date_checked": "2026-12-16",
+   "sources": [
+    "https://timesof.ai/2026/10/anthropic-theorem-claude-formal-proofs-123-oss-fuzz-libraries-risc-v",
+    "https://canberk.me/news/claude-formal-verification-123-open-source-libraries-risc-v-proofs-what-was-proved/",
+    "https://arxiv.org/pdf/2608.13522",
+    "https://rdi.berkeley.edu/blog/vero"
+   ]
+  },
+  "bottleneck": "Compute",
+  "year_posed": 1969,
+  "key_us_groups": [
+   {
+    "name": "Anthropic with Theorem",
+    "type": "corporate/AI lab",
+    "role": "AI-written proofs for open-source libraries"
+   },
+   {
+    "name": "Amazon Web Services automated reasoning group",
+    "type": "corporate/AI lab",
+    "role": "industrial verification of cloud services (Dafny, Lean, Cedar)"
+   },
+   {
+    "name": "Microsoft Research (Dafny, F*, Verus)",
+    "type": "corporate/AI lab",
+    "role": "verification languages and verified components"
+   },
+   {
+    "name": "DARPA (AIxCC, AI-assisted formal methods programs)",
+    "type": "federal program",
+    "role": "AI for secure and verified code"
+   },
+   {
+    "name": "CMU, UC Berkeley, UW, MIT, Princeton (DeepSpec)",
+    "type": "university",
+    "role": "verified compilers, OS kernels, proof automation"
+   }
+  ],
+  "annual_us_spend_musd": {
+   "federal": [
+    100,
+    350
+   ],
+   "corporate": [
+    300,
+    1000
+   ],
+   "philanthropic": [
+    10,
+    60
+   ],
+   "ai_lab_compute": [
+    50,
+    500
+   ],
+   "total": [
+    460,
+    1910
+   ],
+   "year": 2026,
+   "kind": "modeled",
+   "confidence": "low",
+   "method": "DARPA/NSF formal-methods and secure-software program lines (estimate); AWS, Microsoft, Google, Anthropic verification headcount x loaded cost; startup rounds.",
+   "sources": [
+    "https://www.nitrd.gov/pubs/FY26-NITRD-Budget-Supplement.pdf",
+    "https://www.anthropic.com/research/formal-verification"
+   ]
+  },
+  "us_fte_researchers": {
+   "range": [
+    1500,
+    4000
+   ],
+   "confidence": "low",
+   "method": "Formal methods and programming-languages academic groups plus industrial automated-reasoning teams."
+  },
+  "output_signal": {
+   "papers_per_year": [
+    3000,
+    7000
+   ],
+   "source": "Estimate (OpenAlex blocked); US-authored formal verification and program-proof papers."
+  },
+  "cost_to_solve_busd": {
+   "low": 2,
+   "central": 10,
+   "high": 40,
+   "reference_class": "seL4 kernel (~20-25 person-years for ~10k lines) scaled by AI cost decline; DARPA HACMS (~$70M) as program anchor",
+   "bottom_up": "Specs and proofs for core US critical software (~1-5 billion lines) at AI cost of $1-10 per verified line, plus 2,000 people x 10 years for specs and tooling",
+   "assumptions": "'Solved' = verification cheap enough to be default for critical code; spec-writing, not proof search, becomes the main cost."
+  },
+  "p_solve": {
+   "by2035_current": 0.4,
+   "by2050_current": 0.75,
+   "by2035_focused": 0.7,
+   "by2050_focused": 0.9,
+   "focused_means": "Tier 3, $10B over 10 years, unless stated",
+   "basis": "Proof search is automatically checkable and AI performance on it rose sharply in 2026; remaining hurdle is specifications and adoption."
+  },
+  "value_if_solved": {
+   "usd_billions": [
+    500,
+    2000,
+    6000
+   ],
+   "metric": "avoided cost of poor software quality and cyber incidents (US, multi-year NPV)",
+   "qualitative_only": false,
+   "basis": "CISQ 2022 estimated US cost of poor software quality at ~$2.4T/yr; assume verification removes 5-25% over a decade. Source: https://www.it-cisq.org/the-cost-of-poor-quality-software-in-the-us-a-2022-report/ (figure from memory, not re-fetched)."
+  },
+  "ai_tractability": {
+   "score_0_5": 5,
+   "checkable_automatically": 5,
+   "data_available": 4,
+   "robotic_labs_possible": 5,
+   "instrument_free": 5,
+   "tau_0_1": 0.9,
+   "note": "Proof checkers give perfect reward signals; the residual human work is writing correct specifications."
+  },
+  "core_model_params": {
+   "difficulty_researcher_years": {
+    "median": 20000,
+    "p10": 4000,
+    "p90": 100000
+   },
+   "experiment_ceiling_note": "Human agreement on what the specification should say; legacy-code migration and certification processes.",
+   "max_speedup_from_ai": 30
+  },
+  "dependencies": {
+   "upstream": [
+    {
+     "id": "C06",
+     "weight": 0.2,
+     "mechanism": "autonomous agents generate specs and proofs"
+    },
+    {
+     "id": "M03",
+     "weight": 0.02,
+     "mechanism": "theoretical limits of proof search"
+    }
+   ],
+   "downstream": [
+    {
+     "id": "C02",
+     "weight": 0.15,
+     "mechanism": "verified sandboxes and formal constraints for AI agents"
+    },
+    {
+     "id": "C06",
+     "weight": 0.2,
+     "mechanism": "machine-checkable results make AI science trustworthy"
+    },
+    {
+     "id": "G07",
+     "weight": 0.05,
+     "mechanism": "verified quantum control and compilers"
+    }
+   ]
+  },
+  "program_design": {
+   "best_tier": 2,
+   "org_model": "ARPA-style",
+   "anchor_groups": [
+    "DARPA",
+    "AWS automated reasoning",
+    "Microsoft Research",
+    "Anthropic",
+    "CMU",
+    "UC Berkeley"
+   ],
+   "why": "Clear metric (verified lines, critical libraries covered) suits a program manager buying AI proof compute and spec-writing for public critical code."
+  },
+  "profile": "Verified software means computer programs that come with a machine-checked mathematical proof that they do what their specification says, for example that they never crash or never leak a key. The idea dates to Tony Hoare's 1969 logic of programs; landmark efforts such as the seL4 operating-system kernel and the CompCert compiler showed it works but cost tens of person-years for ten thousand lines, so almost no software is verified. In 2026 this changed faster than any other problem in the cluster. In October, Anthropic and the startup Theorem reported Claude-written proofs that 239 entry points in 123 widely used open-source libraries cannot crash, roughly 180 million lines of machine-checked proof, though only for compiled RISC-V code and only for crash freedom, not full correctness. Benchmarks such as Vero from UC Berkeley show agents still struggle with whole repositories. US groups include Amazon Web Services' automated reasoning team, Microsoft Research (Dafny, F*, Verus), the Defense Advanced Research Projects Agency (DARPA), and university groups at Carnegie Mellon, Berkeley, the University of Washington, MIT and Princeton. Spend is modeled at about $0.5-1.9 billion a year. A focused $1 billion ARPA-style program could buy AI proof compute to cover the critical open-source stack and fund specification writing, the remaining human bottleneck. AI tractability is the highest in the cluster because a proof checker gives an exact, automatic test of success; the hard part left is agreeing what the specification should say.",
+  "gaps": "Primary Anthropic/Theorem report not opened (fetch budget ran out); proof-line and library counts from secondary sources; federal formal-methods budget not measured; CISQ figure from memory."
+ },
+ {
+  "id": "C04",
+  "name": "Energy cost of computation (beyond-CMOS, reversible and neuromorphic computing)",
+  "statement": "Cut the energy per useful operation by 100-1000x below 2026 CMOS (complementary metal-oxide-semiconductor) practice, toward the Landauer limit, in manufacturable chips.",
+  "cluster": "Computing and AI",
+  "status": {
+   "state": "open",
+   "detail": "Energy per operation keeps improving through GPU generations (~49%/yr gains in performance per dollar), but no beyond-CMOS device has displaced CMOS; Vaire's reversible test chip showed partial energy recovery in 2025-26 at proof-of-concept scale; neuromorphic chips (Intel Loihi, IBM NorthPole) remain niche.",
+   "date_checked": "2026-12-16",
+   "sources": [
+    "https://spectrum.ieee.org/reversible-computing",
+    "https://www.technologyreview.com/2026/09/08/1142079/hannah-earley-computer-chips-recycle-energy/amp/",
+    "https://www.techradar.com/pro/more-like-a-pendulum-than-a-hammer-the-ai-chip-that-can-reuse-its-own-energy-reaches-proof-of-concept-stage-but-i-dont-think-it-will-be-enough-to-convince-hyperscalers-to-invest",
+    "https://epoch.ai/data-insights/chip-performance-per-dollar"
+   ]
+  },
+  "bottleneck": "Experiment, Scale-up",
+  "year_posed": 1961,
+  "key_us_groups": [
+   {
+    "name": "DOE Office of Science microelectronics centers and national labs (Sandia, Argonne, Oak Ridge)",
+    "type": "national lab/FFRDC",
+    "role": "beyond-CMOS devices, reversible logic (Sandia)"
+   },
+   {
+    "name": "Intel Labs, IBM Research",
+    "type": "corporate/AI lab",
+    "role": "neuromorphic and in-memory computing chips"
+   },
+   {
+    "name": "NVIDIA, Google TPU, AMD",
+    "type": "corporate/AI lab",
+    "role": "incremental energy efficiency at scale"
+   },
+   {
+    "name": "Semiconductor Research Corporation (SRC) / DARPA JUMP 2.0 centers",
+    "type": "federal program",
+    "role": "university consortium on post-CMOS"
+   },
+   {
+    "name": "CHIPS Act R&D: Natcast / NSTC",
+    "type": "federal program",
+    "role": "national semiconductor technology center"
+   }
+  ],
+  "annual_us_spend_musd": {
+   "federal": [
+    400,
+    1500
+   ],
+   "corporate": [
+    1000,
+    4000
+   ],
+   "philanthropic": [
+    0,
+    20
+   ],
+   "ai_lab_compute": [
+    0,
+    50
+   ],
+   "total": [
+    1400,
+    5600
+   ],
+   "year": 2026,
+   "kind": "modeled",
+   "confidence": "low",
+   "method": "Share of DOE microelectronics, DARPA/SRC JUMP 2.0 and CHIPS R&D aimed at beyond-CMOS energy; share of chipmaker R&D on novel devices (not mainstream node scaling).",
+   "sources": [
+    "https://www.sciencenews.org/investors-lab/low-power-high-tech-energy-efficient-computing"
+   ]
+  },
+  "us_fte_researchers": {
+   "range": [
+    3000,
+    8000
+   ],
+   "confidence": "low",
+   "method": "Device physics and architecture groups at universities, national labs and chipmakers working on non-mainstream devices."
+  },
+  "output_signal": {
+   "papers_per_year": [
+    4000,
+    10000
+   ],
+   "source": "Estimate (OpenAlex blocked); US-authored neuromorphic, spintronic, reversible and in-memory computing papers."
+  },
+  "cost_to_solve_busd": {
+   "low": 10,
+   "central": 40,
+   "high": 150,
+   "reference_class": "CMOS lithography transitions (EUV development ~$10B+ over 20 years) and new fab ($20B+)",
+   "bottom_up": "5,000 researchers x 15 years x $0.4M + 2-3 pilot fabs at $5-10B",
+   "assumptions": "'Solved' = a 100x energy-per-operation gain in a product-grade chip; incumbent CMOS keeps improving, raising the bar."
+  },
+  "p_solve": {
+   "by2035_current": 0.1,
+   "by2050_current": 0.4,
+   "by2035_focused": 0.2,
+   "by2050_focused": 0.55,
+   "focused_means": "Tier 3, $10B over 10 years, unless stated",
+   "basis": "Fab-bound and incumbent-dominated; decades of beyond-CMOS candidates have not displaced CMOS."
+  },
+  "value_if_solved": {
+   "usd_billions": [
+    300,
+    1500,
+    5000
+   ],
+   "metric": "electricity cost and avoided emissions of US data centers and devices (NPV), plus more compute per watt for AI",
+   "qualitative_only": false,
+   "basis": "LBNL 2024: US data centers ~176 TWh (4.4% of electricity) in 2023, 325-580 TWh by 2028; 100x efficiency on half of load saves ~$15-30B/yr electricity plus grid build-out and EPA social-cost-of-carbon value. Source: https://eta.lbl.gov/publications/2024-united-states-data-center-energy (figures from memory, not re-fetched)."
+  },
+  "ai_tractability": {
+   "score_0_5": 2,
+   "checkable_automatically": 2,
+   "data_available": 2,
+   "robotic_labs_possible": 2,
+   "instrument_free": 1,
+   "tau_0_1": 0.35,
+   "note": "AI helps materials and device simulation and chip design, but fabrication and test cycles of months dominate."
+  },
+  "core_model_params": {
+   "difficulty_researcher_years": {
+    "median": 80000,
+    "p10": 20000,
+    "p90": 300000
+   },
+   "experiment_ceiling_note": "Fab cycles (months per tape-out), new-material process development, reliability testing.",
+   "max_speedup_from_ai": 2
+  },
+  "dependencies": {
+   "upstream": [
+    {
+     "id": "G04",
+     "weight": 0.25,
+     "mechanism": "first-principles materials design finds new device materials"
+    },
+    {
+     "id": "G02",
+     "weight": 0.2,
+     "mechanism": "room-temperature superconductors enable dissipationless interconnects and logic"
+    },
+    {
+     "id": "G07",
+     "weight": 0.05,
+     "mechanism": "quantum devices share cryo and control advances"
+    }
+   ],
+   "downstream": [
+    {
+     "id": "C06",
+     "weight": 0.1,
+     "mechanism": "cheaper compute per watt raises AI research capacity"
+    },
+    {
+     "id": "C05",
+     "weight": 0.15,
+     "mechanism": "onboard low-power compute for robots"
+    },
+    {
+     "id": "C01",
+     "weight": 0.05,
+     "mechanism": "cheaper experiments on large models"
+    }
+   ]
+  },
+  "program_design": {
+   "best_tier": 3,
+   "org_model": "national initiative",
+   "anchor_groups": [
+    "DOE national labs (Sandia, Argonne)",
+    "Natcast/NSTC",
+    "Intel Labs",
+    "IBM Research",
+    "SRC/DARPA JUMP 2.0 universities"
+   ],
+   "why": "Needs shared pilot fabs no single university can afford and long horizons that chipmakers underfund; CHIPS R&D structures already exist."
+  },
+  "profile": "Every logical operation in a computer dissipates energy as heat. Rolf Landauer showed in 1961 that erasing a bit has a minimum cost, and today's chips run about a million times above that floor. Cutting energy per operation by 100 to 1,000 times would ease the electricity bottleneck now limiting AI data centers. Candidate routes beyond complementary metal-oxide-semiconductor (CMOS) transistors include reversible computing, which recycles signal energy instead of dumping it; neuromorphic chips modeled on brains; spintronic and in-memory computing; and optical interconnects. As of December 2026 the problem is open. Mainstream chips keep improving, with performance per dollar of AI chips rising about 49% a year per Epoch AI, but no beyond-CMOS device has displaced CMOS. The startup Vaire Computing (UK-based, with US activity) reported partial energy recovery in a reversible test chip, at proof-of-concept scale; Intel's Loihi and IBM's NorthPole neuromorphic chips remain niche. US work spans Department of Energy (DOE) labs such as Sandia and Argonne, the Semiconductor Research Corporation and DARPA's JUMP 2.0 university centers, the CHIPS Act's National Semiconductor Technology Center run by Natcast, and Intel, IBM and NVIDIA. Spend aimed at beyond-CMOS energy is modeled at $1.4-5.6 billion a year. A focused effort would be a $10 billion national initiative built around shared pilot fabrication lines. AI can speed device simulation and chip design, but fabrication and testing cycles of months set a hard ceiling, so the speedup is modest.",
+  "gaps": "Federal beyond-CMOS spend not separated from general microelectronics; Vaire result details not verified; LBNL figures from memory."
+ },
+ {
+  "id": "C05",
+  "name": "Robust general-purpose robotics",
+  "statement": "Robots that perform a broad range of unstructured physical tasks (homes, warehouses, farms, labs) at human-level reliability and affordable cost, without task-specific programming.",
+  "cluster": "Computing and AI",
+  "status": {
+   "state": "partial progress",
+   "detail": "Robot foundation models (vision-language-action models) generalize across many tasks in demos, and humanoids entered pilot production (Figure 03 reported past 1,000 units in 2026), but reliability in open homes and dexterous manipulation remain far below human level; most deployments are structured factory or warehouse pilots.",
+   "date_checked": "2026-12-16",
+   "sources": [
+    "https://www.karmactive.com/humanoid-robots-cross-thousand-milestone-2026/",
+    "https://interestingengineering.com/research/the-humanoid-robot-reality-check",
+    "https://www.robotics247.com/article/humanoid-orders-vs-actual-deployments-how-much-commercial-progress-is-really-happening/neura_robotics"
+   ]
+  },
+  "bottleneck": "Data, Experiment",
+  "year_posed": 1966,
+  "key_us_groups": [
+   {
+    "name": "Physical Intelligence, Skild AI, Field AI",
+    "type": "startup",
+    "role": "robot foundation models"
+   },
+   {
+    "name": "Figure AI, Tesla (Optimus), Agility Robotics, Apptronik, Boston Dynamics",
+    "type": "startup",
+    "role": "humanoid hardware and deployment"
+   },
+   {
+    "name": "Google DeepMind robotics, NVIDIA (GR00T, Isaac), Toyota Research Institute",
+    "type": "corporate/AI lab",
+    "role": "models, simulation, large-behavior models"
+   },
+   {
+    "name": "Stanford, CMU, MIT, UC Berkeley",
+    "type": "university",
+    "role": "robot learning, manipulation, datasets"
+   },
+   {
+    "name": "NSF Foundational Research in Robotics, DARPA, DoD",
+    "type": "federal program",
+    "role": "basic and defense robotics research"
+   }
+  ],
+  "annual_us_spend_musd": {
+   "federal": [
+    300,
+    1000
+   ],
+   "corporate": [
+    15000,
+    40000
+   ],
+   "philanthropic": [
+    0,
+    50
+   ],
+   "ai_lab_compute": [
+    500,
+    3000
+   ],
+   "total": [
+    15800,
+    44000
+   ],
+   "year": 2026,
+   "kind": "mixed",
+   "confidence": "low",
+   "method": "Corporate range from 2026 robotics venture totals (reported $23-40B US/global, conflicting) plus Tesla/Google/NVIDIA internal R&D estimate; federal from NSF/DARPA/DoD robotics lines (estimate).",
+   "sources": [
+    "https://news.crunchbase.com/venture/q3-2026-us-china-robotics-startup-funding-jumps-physical-ai-push/",
+    "https://fourweekmba.com/ai-robotics-vc-hit-40b-2-7x-2025-space-raised-2-6x-its-total/",
+    "https://growthscribe.com/robotics-startups/",
+    "https://www.figure.ai/news/series-c",
+    "https://dealroom.co/news/158069-physical-intelligence-raises-1b-one-of-the-largest-late-stage-computer-v/"
+   ]
+  },
+  "us_fte_researchers": {
+   "range": [
+    10000,
+    30000
+   ],
+   "confidence": "low",
+   "method": "Robotics R&D engineers at US startups and big tech plus academic robot-learning groups; venture headcount not counted directly."
+  },
+  "output_signal": {
+   "papers_per_year": [
+    8000,
+    15000
+   ],
+   "source": "Estimate (OpenAlex blocked); US-authored robotics and robot-learning papers."
+  },
+  "cost_to_solve_busd": {
+   "low": 50,
+   "central": 150,
+   "high": 500,
+   "reference_class": "Autonomous driving (>$100B cumulative industry spend since ~2010, still partial) as the closest analog",
+   "bottom_up": "30,000 engineers x 10 years x $0.4M = $120B, plus data collection fleets and compute $20-50B",
+   "assumptions": "'Solved' = general home/work robot at <$30k with human-level task reliability; venture money already flowing at $20B+/yr counts toward it."
+  },
+  "p_solve": {
+   "by2035_current": 0.25,
+   "by2050_current": 0.7,
+   "by2035_focused": 0.3,
+   "by2050_focused": 0.75,
+   "focused_means": "Tier 3, $10B over 10 years, unless stated",
+   "basis": "Private capital already exceeds Tier 3 per year, so an extra $10B public program adds little; data and long-tail reliability, as in self-driving, set the pace."
+  },
+  "value_if_solved": {
+   "usd_billions": [
+    2000,
+    10000,
+    40000
+   ],
+   "metric": "market size x labor-cost change: NPV of automating a share of US physical labor",
+   "qualitative_only": false,
+   "basis": "US employee compensation ~$13-15T/yr (BEA, from memory); assume 5-20% of physical-labor value captured over decades, discounted; excludes distributional costs."
+  },
+  "ai_tractability": {
+   "score_0_5": 3,
+   "checkable_automatically": 2,
+   "data_available": 2,
+   "robotic_labs_possible": 4,
+   "instrument_free": 3,
+   "tau_0_1": 0.45,
+   "note": "Simulation and video pretraining help, but real-world interaction data and hardware reliability are the binding constraints."
+  },
+  "core_model_params": {
+   "difficulty_researcher_years": {
+    "median": 250000,
+    "p10": 80000,
+    "p90": 800000
+   },
+   "experiment_ceiling_note": "Real-world data collection, hardware iteration, safety testing in homes; sim-to-real gap.",
+   "max_speedup_from_ai": 3
+  },
+  "dependencies": {
+   "upstream": [
+    {
+     "id": "C04",
+     "weight": 0.1,
+     "mechanism": "low-power onboard compute"
+    },
+    {
+     "id": "G03",
+     "weight": 0.1,
+     "mechanism": "better batteries extend runtime"
+    },
+    {
+     "id": "C02",
+     "weight": 0.1,
+     "mechanism": "safe behavior around people"
+    },
+    {
+     "id": "G04",
+     "weight": 0.05,
+     "mechanism": "actuators and materials"
+    }
+   ],
+   "downstream": [
+    {
+     "id": "C06",
+     "weight": 0.3,
+     "mechanism": "general robots run closed-loop wet labs"
+    },
+    {
+     "id": "S04",
+     "weight": 0.15,
+     "mechanism": "physical-labor productivity growth"
+    },
+    {
+     "id": "E08",
+     "weight": 0.1,
+     "mechanism": "in-space manufacturing and assembly"
+    }
+   ]
+  },
+  "program_design": {
+   "best_tier": 2,
+   "org_model": "open consortium",
+   "anchor_groups": [
+    "Toyota Research Institute",
+    "Stanford",
+    "CMU",
+    "Physical Intelligence",
+    "NVIDIA",
+    "NSF"
+   ],
+   "why": "Private capital already funds hardware; the public gap is shared real-world datasets, benchmarks and safety standards, which a consortium supplies."
+  },
+  "profile": "General-purpose robotics is the goal of machines that can do a wide range of physical work in messy settings such as homes, farms, hospitals and laboratories, reliably and at an affordable price, without being programmed for each task. It has been a stated goal since the 1960s, and its difficulty is captured in Moravec's paradox: what is easy for a toddler is hard for a computer. As of December 2026 the field has made real but partial progress. Robot foundation models, called vision-language-action models, now perform many household and warehouse tasks in demonstrations, and humanoid makers have moved into pilot production; Figure reported more than 1,000 units of its Figure 03 robot in 2026. But reliability in unstructured homes and fine dexterous manipulation remain far below human level, and most deployments are supervised pilots. The US money is overwhelmingly private: 2026 robotics venture funding was reported at roughly $23-40 billion (sources conflict), led by Figure, Physical Intelligence, Skild AI and Field AI, alongside internal work at Tesla, Google DeepMind, NVIDIA and the Toyota Research Institute. Federal funding, through the National Science Foundation (NSF), the Defense Advanced Research Projects Agency (DARPA) and the Department of Defense, is small by comparison. Because private capital already exceeds a $10 billion program per year, the best public role is a $1 billion open consortium for shared real-world datasets, benchmarks and safety standards. AI helps through simulation and video pretraining, but real-world data and hardware iteration cap the speedup at about three times.",
+  "gaps": "2026 US-only robotics investment not pinned down (reported totals range $23-97B, some global); federal robotics budget not measured; deployment counts from secondary sources."
+ },
+ {
+  "id": "C06",
+  "name": "Reliable automated science (AI that runs research end to end)",
+  "statement": "AI systems that generate hypotheses, design and run experiments or proofs, analyze results and produce findings that hold up under independent checking, across fields, with little human direction.",
+  "cluster": "Computing and AI",
+  "status": {
+   "state": "partial progress",
+   "detail": "In 2026 AI systems produced Lean-checked claimed proofs of major conjectures (Riemann Hypothesis claim, Nov; Navier-Stokes blowup claim, Sep) and AI-scientist systems published peer-reviewed papers, including Sakana's in Nature; reliability outside formal domains is unproven, and many claims remain under review or were withdrawn.",
+   "date_checked": "2026-12-16",
+   "sources": [
+    "https://arxiv.org/pdf/2612.09198",
+    "https://www.quantamagazine.org/ai-has-solved-one-of-maths-1-million-millennium-prize-problems-20260908/",
+    "https://sakana.ai/ai-scientist-nature/",
+    "https://www.cs.ubc.ca/news/2026/03/ai-scientist",
+    "https://www.aip.org/fyi/genesis-mission-chief-takes-stock-one-year-in"
+   ]
+  },
+  "bottleneck": "Compute, Evaluation",
+  "year_posed": 2009,
+  "key_us_groups": [
+   {
+    "name": "OpenAI, Anthropic, Google DeepMind science teams",
+    "type": "corporate/AI lab",
+    "role": "AI mathematicians and research agents"
+   },
+   {
+    "name": "FutureHouse / Edison Scientific, Periodic Labs, Lila Sciences",
+    "type": "startup",
+    "role": "AI scientists with autonomous wet labs"
+   },
+   {
+    "name": "DOE Genesis Mission (17 national labs)",
+    "type": "federal program",
+    "role": "national AI-for-science platform and challenges"
+   },
+   {
+    "name": "Argonne, Berkeley Lab (A-Lab), Oak Ridge",
+    "type": "national lab/FFRDC",
+    "role": "self-driving laboratories"
+   },
+   {
+    "name": "Carnegie Mellon (Cloud Lab), Stanford, MIT",
+    "type": "university",
+    "role": "automated labs and agent research"
+   }
+  ],
+  "annual_us_spend_musd": {
+   "federal": [
+    500,
+    2000
+   ],
+   "corporate": [
+    2000,
+    8000
+   ],
+   "philanthropic": [
+    50,
+    300
+   ],
+   "ai_lab_compute": [
+    1000,
+    5000
+   ],
+   "total": [
+    3550,
+    15300
+   ],
+   "year": 2026,
+   "kind": "mixed",
+   "confidence": "low",
+   "method": "Federal: Genesis Mission RFA ($293M) and >$5B multi-year interagency commitments annualized, plus DOE/NSF self-driving-lab lines; corporate: startup rounds and lab science-team headcount; compute: share of lab training/inference on science (estimate).",
+   "sources": [
+    "https://www.energy.gov/articles/energy-department-announces-293-million-funding-support-genesis-mission-national-science",
+    "https://whitehouse.gov/releases/2026/07/45502",
+    "https://www.aip.org/fyi/genesis-mission-chief-takes-stock-one-year-in"
+   ]
+  },
+  "us_fte_researchers": {
+   "range": [
+    3000,
+    10000
+   ],
+   "confidence": "low",
+   "method": "AI-for-science teams at labs and startups, self-driving lab groups at DOE labs and universities."
+  },
+  "output_signal": {
+   "papers_per_year": [
+    5000,
+    15000
+   ],
+   "source": "Estimate (OpenAlex blocked); US-authored papers on AI agents for science and self-driving labs."
+  },
+  "cost_to_solve_busd": {
+   "low": 20,
+   "central": 80,
+   "high": 300,
+   "reference_class": "Human Genome Project (~$2.7B nominal) for a data-plus-automation platform; Apollo (~$26B nominal, approx. $200B+ CPI-adjusted) as upper anchor",
+   "bottom_up": "Compute $5-20B/yr for 5 years + 50 automated lab facilities at $0.2-1B + 5,000 researchers x 10 years x $0.5M",
+   "assumptions": "'Solved' = AI research output across fields that replicates at least as often as human work, with humans setting goals only."
+  },
+  "p_solve": {
+   "by2035_current": 0.35,
+   "by2050_current": 0.75,
+   "by2035_focused": 0.5,
+   "by2050_focused": 0.85,
+   "focused_means": "Tier 3, $10B over 10 years, unless stated",
+   "basis": "Formal domains already partly automated in 2026; experimental fields limited by robotic labs and verification of claims."
+  },
+  "value_if_solved": {
+   "usd_billions": [
+    5000,
+    20000,
+    100000
+   ],
+   "metric": "multiplier on US R&D productivity: NPV of faster solutions across all other problems",
+   "qualitative_only": false,
+   "basis": "US R&D ~$900B+/yr (NCSES); a 20-100% effective productivity gain sustained for decades; dominated by downstream values of other survey problems."
+  },
+  "ai_tractability": {
+   "score_0_5": 4,
+   "checkable_automatically": 3,
+   "data_available": 3,
+   "robotic_labs_possible": 3,
+   "instrument_free": 3,
+   "tau_0_1": 0.75,
+   "note": "Self-referential: progress here is the AI capability curve itself; evaluation of non-formal claims is the bottleneck."
+  },
+  "core_model_params": {
+   "difficulty_researcher_years": {
+    "median": 40000,
+    "p10": 8000,
+    "p90": 200000
+   },
+   "experiment_ceiling_note": "Robotic lab throughput, physical experiment time, and independent replication of non-formal claims.",
+   "max_speedup_from_ai": 8
+  },
+  "dependencies": {
+   "upstream": [
+    {
+     "id": "C05",
+     "weight": 0.3,
+     "mechanism": "general robots run experiments"
+    },
+    {
+     "id": "C02",
+     "weight": 0.2,
+     "mechanism": "trusted autonomy"
+    },
+    {
+     "id": "C03",
+     "weight": 0.2,
+     "mechanism": "machine-checkable outputs"
+    },
+    {
+     "id": "S05",
+     "weight": 0.15,
+     "mechanism": "reliable training data and replication norms"
+    }
+   ],
+   "downstream": [
+    {
+     "id": "S04",
+     "weight": 0.3,
+     "mechanism": "reverses falling research productivity"
+    },
+    {
+     "id": "G04",
+     "weight": 0.3,
+     "mechanism": "closed-loop materials discovery"
+    },
+    {
+     "id": "D11",
+     "weight": 0.2,
+     "mechanism": "automated drug design-make-test cycles"
+    },
+    {
+     "id": "L05",
+     "weight": 0.2,
+     "mechanism": "automated model building of cells"
+    },
+    {
+     "id": "M08",
+     "weight": 0.2,
+     "mechanism": "AI mathematicians on proof-bound problems"
+    },
+    {
+     "id": "S05",
+     "weight": 0.25,
+     "mechanism": "automatic replication"
+    }
+   ]
+  },
+  "program_design": {
+   "best_tier": 4,
+   "org_model": "national initiative",
+   "anchor_groups": [
+    "DOE Genesis Mission",
+    "Argonne",
+    "Berkeley Lab",
+    "OpenAI",
+    "Anthropic",
+    "Google DeepMind",
+    "FutureHouse/Edison"
+   ],
+   "why": "The hub problem of the survey: a national compute-plus-automated-lab platform with lab partners multiplies every other program, so it merits Apollo-scale funding."
+  },
+  "profile": "Reliable automated science means artificial intelligence (AI) systems that can carry out research end to end: pose hypotheses, design and run experiments or proofs, analyze results, and report findings that hold up when others check them. Robot scientists such as Adam (2009) showed the idea in narrow form. In 2026 it moved from demonstration to contested reality. AI systems produced Lean-checked claimed proofs of the Navier-Stokes blowup question (OpenAI, September) and the Riemann Hypothesis (Alpöge with Claude, November), and AI-scientist systems published peer-reviewed papers, including Sakana's in Nature. But those claims are still under review, several related papers were withdrawn after errors, and outside formal mathematics there is no evidence that AI research replicates as reliably as human research. US work spans the science teams of OpenAI, Anthropic and Google DeepMind; startups FutureHouse and Edison Scientific, Periodic Labs and Lila Sciences, which pair AI with automated wet labs; self-driving laboratories at Argonne and Berkeley Lab; and the Department of Energy's (DOE) Genesis Mission, launched in November 2025, which has a $293 million grant call, more than $5 billion in multi-year interagency commitments and 297 projects. Spend is modeled at $3.5-15 billion a year. This is the hub problem of the survey: every gain here speeds the others, which justifies an Apollo-scale national platform of compute plus robotic labs. AI tractability is high in formal domains and limited elsewhere by robotic lab throughput and the time to replicate results.",
+  "gaps": "Corporate science-team budgets undisclosed; Genesis Mission annual outlays not separated from multi-year commitments; status of 2026 AI proofs depends on reviews still under way."
+ }
+]

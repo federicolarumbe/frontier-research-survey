@@ -1,0 +1,1543 @@
+[
+  {
+    "id": "D09",
+    "name": "Treatment-resistant depression",
+    "statement": "Reliable remission for the roughly one-third of people with major depression who do not respond to two or more adequate antidepressant trials.",
+    "cluster": "Medicine",
+    "status": {
+      "state": "partial progress",
+      "detail": "Two drug classes now act within days rather than weeks: esketamine (Spravato), approved as monotherapy for treatment-resistant depression (TRD) in January 2025, and psilocybin. Compass Pathways completed a New Drug Application (NDA) submission for COMP360 psilocybin for TRD in November 2026 after two positive phase 3 trials (COMP005 primary endpoint 2025, COMP006 February 2026, six-month data July 2026). Effect sizes remain modest (a few MADRS points over placebo), there is still no biomarker or test that predicts who responds, and 'resistant' is still defined by failed trials rather than by mechanism.",
+      "date_checked": "2026-12-16",
+      "sources": [
+        "https://www.psychiatrictimes.com/view/nda-submission-complete-comp360-psilocybin-for-treatment-resistant-depression",
+        "https://www.psychiatrictimes.com/view/comp360-psilocybin-for-treatment-resistant-depression-achieves-primary-endpoint-in-phase-3-trial",
+        "https://www.jnj.com/media-center/press-releases/spravato-esketamine-approved-in-the-u-s-as-the-first-and-only-monotherapy-for-adults-with-treatment-resistant-depression"
+      ]
+    },
+    "bottleneck": "Experiment, Measurement",
+    "year_posed": 1980,
+    "key_us_groups": [
+      {
+        "name": "National Institute of Mental Health (NIMH)",
+        "type": "federal program",
+        "role": "largest funder; Precision Psychiatry Initiative on depression biomarkers"
+      },
+      {
+        "name": "Johnson & Johnson (Janssen) Neuroscience",
+        "type": "corporate/AI lab",
+        "role": "esketamine franchise and seltorexant/aticaprant follow-ons"
+      },
+      {
+        "name": "Compass Pathways (US operations)",
+        "type": "startup",
+        "role": "COMP360 psilocybin, NDA filed Nov 2026"
+      },
+      {
+        "name": "Stanford, Mount Sinai, Emory, Baylor depression centers",
+        "type": "university",
+        "role": "biomarker-guided and neuromodulation trials (e.g. SAINT/accelerated TMS)"
+      },
+      {
+        "name": "Yale and Icahn School of Medicine ketamine programs",
+        "type": "university",
+        "role": "mechanism of rapid-acting antidepressants"
+      },
+      {
+        "name": "Wellcome Leap and Steven & Alexandra Cohen Foundation",
+        "type": "nonprofit institute",
+        "role": "philanthropic depression programs"
+      }
+    ],
+    "annual_us_spend_musd": {
+      "federal": [
+        90,
+        220
+      ],
+      "corporate": [
+        250,
+        800
+      ],
+      "philanthropic": [
+        20,
+        80
+      ],
+      "ai_lab_compute": [
+        1,
+        15
+      ],
+      "total": [
+        360,
+        1115
+      ],
+      "year": 2025,
+      "kind": "mixed",
+      "confidence": "low",
+      "method": "NIMH total appropriation $2.19B FY2025 as the envelope; TRD-specific slice taken as 4-10% of NIMH plus a share of NIH depression-category spend; corporate from J&J, Compass, Sage/Biogen, Neumora and psychedelic-sector R&D disclosures.",
+      "sources": [
+        "https://cossa.org/wp-content/uploads/2026/02/FY-2026-Final-LHHS-Appropriations-Analysis.pdf",
+        "https://www.nimh.nih.gov/about/budget/fy2025-budget-congressional-justification"
+      ]
+    },
+    "us_fte_researchers": {
+      "range": [
+        1500,
+        4000
+      ],
+      "confidence": "low",
+      "method": "Clinical psychiatry trialists plus mechanism labs; scaled from NIMH grant counts and industry neuroscience headcount."
+    },
+    "output_signal": {
+      "papers_per_year": [
+        1200,
+        2500
+      ],
+      "source": "Estimate from PubMed/OpenAlex volume for 'treatment-resistant depression' (OpenAlex API was not reachable from this environment)"
+    },
+    "cost_to_solve_busd": {
+      "low": 8.0,
+      "central": 25.0,
+      "high": 70.0,
+      "reference_class": "NIH HEAL Initiative (~$500M/yr for 8 years) plus the cumulative industry spend behind esketamine and psilocybin",
+      "bottom_up": "3,000 researchers x 15 years x $350k fully loaded = $16B, plus ~$6B of platform trials with deep phenotyping and neuroimaging",
+      "assumptions": "Solution means a validated predictive biomarker plus at least one therapy giving durable remission in >50% of non-responders."
+    },
+    "p_solve": {
+      "by2035_current": 0.2,
+      "by2050_current": 0.45,
+      "by2035_focused": 0.4,
+      "by2050_focused": 0.7,
+      "focused_means": "Tier 3, $10B over 10 years, unless stated",
+      "basis": "Rapid-acting drugs show the target is reachable, but durability and stratification have resisted 40 years of work; the binding constraint is human trials, not analysis."
+    },
+    "value_if_solved": {
+      "usd_billions": [
+        300,
+        900,
+        2000
+      ],
+      "metric": "QALYs at $100k-150k plus avoided productivity loss and suicide deaths at DOT VSL $14.2M (2025)",
+      "qualitative_only": false,
+      "basis": "US major depressive disorder burden ~$333B/yr (2019 dollars); TRD is roughly a third of cases and a disproportionate share of cost; present value of capturing 10-20% of that stream at 3% real."
+    },
+    "ai_tractability": {
+      "score_0_5": 2,
+      "checkable_automatically": 1,
+      "data_available": 2,
+      "robotic_labs_possible": 1,
+      "instrument_free": 2,
+      "tau_0_1": 0.3,
+      "note": "AI can mine electronic health records, imaging and digital phenotyping to define subtypes, but remission has to be demonstrated in humans over months."
+    },
+    "core_model_params": {
+      "difficulty_researcher_years": {
+        "median": 45000,
+        "p10": 15000,
+        "p90": 150000
+      },
+      "experiment_ceiling_note": "Randomized human trials with 6-12 month follow-up, psychiatric endpoint measurement and recruitment of a resistant population cannot be compressed much below 4-6 years per cycle.",
+      "max_speedup_from_ai": 1.8
+    },
+    "dependencies": {
+      "upstream": [
+        {
+          "id": "S01",
+          "weight": 0.35,
+          "mechanism": "A working account of the neural code would give mechanism-level targets and objective endpoints"
+        },
+        {
+          "id": "S05",
+          "weight": 0.2,
+          "mechanism": "Reliable, replicable psychiatric measurement is a precondition for trusting any stratification result"
+        },
+        {
+          "id": "D11",
+          "weight": 0.15,
+          "mechanism": "Designable brain-penetrant modulators of hard CNS targets"
+        }
+      ],
+      "downstream": [
+        {
+          "id": "D10",
+          "weight": 0.2,
+          "mechanism": "Shared measurement and biomarker infrastructure for serious mental illness"
+        }
+      ]
+    },
+    "program_design": {
+      "best_tier": 3,
+      "org_model": "national initiative",
+      "anchor_groups": [
+        "NIMH",
+        "Stanford/Mount Sinai/Emory depression centers",
+        "Johnson & Johnson",
+        "Compass Pathways",
+        "Wellcome Leap"
+      ],
+      "why": "The missing asset is a large, deeply phenotyped, biomarker-rich platform trial network, which only a national-scale funder sustains."
+    },
+    "profile": "Treatment-resistant depression (TRD) is major depression that does not remit after two or more adequate antidepressant trials; it affects roughly a third of the about 21 million US adults with a depressive episode each year. In December 2026 the field has real but partial wins. Esketamine (Spravato) was approved as a standalone TRD treatment in January 2025, and Compass Pathways finished a New Drug Application (NDA) for COMP360 psilocybin in November 2026 on the back of two positive phase 3 trials. Both act in days rather than weeks, which overturns the old monoamine timescale, yet the average gain over placebo is a few points on the Montgomery-Asberg Depression Rating Scale (MADRS), relapse is common, and no test predicts who will respond. US work runs through the National Institute of Mental Health (NIMH, about $2.19 billion total in fiscal 2025, of which a TRD slice is roughly $90-220 million), academic centers at Stanford, Mount Sinai, Emory and Yale, and company programs at Johnson & Johnson, Compass and a thinned-out psychedelics sector, together a few hundred million to about $1 billion a year. A focused effort would be a Tier 3 national platform trial: one standing network, thousands of deeply phenotyped resistant patients, shared imaging, electrophysiology and digital measures, and arms added or dropped on a common control. Artificial intelligence (AI) helps most on subtyping from health records and imaging, but the clock is set by human trials with months-long endpoints, so the realistic speedup is under 2x.",
+    "gaps": "Could not pull the NIH Research, Condition and Disease Categorization (RCDC) dollar figure for the 'Depression' category (report.nih.gov tables were not reachable), so federal spend is an envelope estimate rather than a measured line. No FDA action date for COMP360 was found, and industry R&D attributable to TRD specifically is not separately disclosed."
+  },
+  {
+    "id": "D10",
+    "name": "Schizophrenia mechanism and treatment",
+    "statement": "A causal account of schizophrenia and treatments that restore function, including the negative and cognitive symptoms that antipsychotics do not touch.",
+    "cluster": "Medicine",
+    "status": {
+      "state": "partial progress",
+      "detail": "Xanomeline-trospium (Cobenfy) was approved in September 2024 as the first non-dopaminergic antipsychotic, and 2026 real-world and long-term data show reduced hospitalizations and antipsychotic burden; but its adjunctive trial (ARISE) missed its primary endpoint in 2025 and negative-symptom superiority is unproven. AbbVie's emraclidine failed in 2024. Genetics has delivered large common- and rare-variant maps (SCHEMA, PGC) without a mechanistic account; the Accelerating Medicines Partnership Schizophrenia (AMP SCZ) early-psychosis cohort is still accruing.",
+      "date_checked": "2026-12-16",
+      "sources": [
+        "https://www.psychiatrictimes.com/view/real-world-and-long-term-trial-data-show-xanomeline-trospium-cuts-hospitalizations-antipsychotic-burden-in-schizophrenia",
+        "https://psychiatrictimes.com/view/cobenfy-as-add-on-treatment-for-schizophrenia-fails-to-meet-primary-endpoint-in-phase-3-arise-trial",
+        "https://www.nimh.nih.gov/about/budget/fy2025-budget-congressional-justification"
+      ]
+    },
+    "bottleneck": "Experiment",
+    "year_posed": 1911,
+    "key_us_groups": [
+      {
+        "name": "NIMH",
+        "type": "federal program",
+        "role": "dominant funder; AMP SCZ contribution of $99.4M over five years"
+      },
+      {
+        "name": "Stanley Center for Psychiatric Research, Broad Institute",
+        "type": "nonprofit institute",
+        "role": "largest schizophrenia genetics effort in the US"
+      },
+      {
+        "name": "Bristol Myers Squibb (Karuna)",
+        "type": "corporate/AI lab",
+        "role": "Cobenfy (xanomeline-trospium), bought for $14B in 2023"
+      },
+      {
+        "name": "Neurocrine Biosciences",
+        "type": "corporate/AI lab",
+        "role": "M4 muscarinic agonist program"
+      },
+      {
+        "name": "AbbVie (Cerevel)",
+        "type": "corporate/AI lab",
+        "role": "emraclidine and follow-on antipsychotics after an $8.7B acquisition"
+      },
+      {
+        "name": "Lieber Institute for Brain Development",
+        "type": "nonprofit institute",
+        "role": "postmortem brain genomics"
+      },
+      {
+        "name": "Allen Institute for Brain Science",
+        "type": "nonprofit institute",
+        "role": "cell-type atlases used to localize risk genes"
+      }
+    ],
+    "annual_us_spend_musd": {
+      "federal": [
+        280,
+        420
+      ],
+      "corporate": [
+        600,
+        1600
+      ],
+      "philanthropic": [
+        40,
+        120
+      ],
+      "ai_lab_compute": [
+        1,
+        10
+      ],
+      "total": [
+        920,
+        2150
+      ],
+      "year": 2025,
+      "kind": "mixed",
+      "confidence": "low",
+      "method": "Federal from the historical NIH schizophrenia category (roughly $250-350M/yr) scaled to the FY2025 NIMH level of $2.19B; corporate from BMS, Neurocrine, AbbVie and Boehringer CNS programs; philanthropic anchored on the Stanley Center and Simons.",
+      "sources": [
+        "https://cossa.org/wp-content/uploads/2026/02/FY-2026-Final-LHHS-Appropriations-Analysis.pdf",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7676683/"
+      ]
+    },
+    "us_fte_researchers": {
+      "range": [
+        2000,
+        5000
+      ],
+      "confidence": "low",
+      "method": "Psychiatric genetics, postmortem and imaging labs plus industry CNS teams; scaled from NIMH grant counts."
+    },
+    "output_signal": {
+      "papers_per_year": [
+        4000,
+        8000
+      ],
+      "source": "Estimate from PubMed volume for schizophrenia research (OpenAlex not reachable here)"
+    },
+    "cost_to_solve_busd": {
+      "low": 15.0,
+      "central": 45.0,
+      "high": 120.0,
+      "reference_class": "Alzheimer's disease research ramp (about $3.5B/yr federal for a decade) scaled down to schizophrenia's smaller base",
+      "bottom_up": "5,000 researchers x 20 years x $350k = $35B, plus $8B for longitudinal early-psychosis cohorts, human neural models and imaging",
+      "assumptions": "Solution means a mechanistic account that predicts onset and a treatment restoring cognitive and negative-symptom function."
+    },
+    "p_solve": {
+      "by2035_current": 0.08,
+      "by2050_current": 0.3,
+      "by2035_focused": 0.2,
+      "by2050_focused": 0.55,
+      "focused_means": "Tier 3, $10B over 10 years, unless stated",
+      "basis": "A century of work with one genuinely new mechanism; the disease is defined behaviorally, has no animal model that captures psychosis, and human brain tissue access is the limiting input."
+    },
+    "value_if_solved": {
+      "usd_billions": [
+        800,
+        2500,
+        5000
+      ],
+      "metric": "Avoided excess mortality at DOT VSL $14.2M (2025), QALYs, caregiver and lost-productivity cost",
+      "qualitative_only": false,
+      "basis": "US economic burden of schizophrenia put at $343.2B in 2019 (Analysis Group, Journal of Clinical Psychiatry); capturing half of that stream and discounting at 3% real gives the central figure."
+    },
+    "ai_tractability": {
+      "score_0_5": 2,
+      "checkable_automatically": 1,
+      "data_available": 3,
+      "robotic_labs_possible": 2,
+      "instrument_free": 1,
+      "tau_0_1": 0.3,
+      "note": "Genomic and single-cell data are abundant and AI-ready, but the readout of psychosis exists only in humans, and new human-tissue and imaging instruments gate progress."
+    },
+    "core_model_params": {
+      "difficulty_researcher_years": {
+        "median": 120000,
+        "p10": 40000,
+        "p90": 400000
+      },
+      "experiment_ceiling_note": "Longitudinal human cohorts from prodrome to onset, postmortem tissue supply and multi-year clinical endpoints set a floor no amount of compute removes.",
+      "max_speedup_from_ai": 1.7
+    },
+    "dependencies": {
+      "upstream": [
+        {
+          "id": "S01",
+          "weight": 0.45,
+          "mechanism": "Circuit-level understanding is the missing layer between risk genes and symptoms"
+        },
+        {
+          "id": "L02",
+          "weight": 0.25,
+          "mechanism": "Genotype-to-phenotype maps turn polygenic risk into mechanism"
+        },
+        {
+          "id": "L05",
+          "weight": 0.15,
+          "mechanism": "Whole-cell and neuron simulation for in silico screening"
+        },
+        {
+          "id": "D11",
+          "weight": 0.15,
+          "mechanism": "Designed ligands for difficult CNS receptor targets"
+        }
+      ],
+      "downstream": [
+        {
+          "id": "D09",
+          "weight": 0.2,
+          "mechanism": "Shared mechanism and measurement base across serious mental illness"
+        }
+      ]
+    },
+    "program_design": {
+      "best_tier": 3,
+      "org_model": "national initiative",
+      "anchor_groups": [
+        "NIMH",
+        "Stanley Center at the Broad Institute",
+        "Lieber Institute",
+        "Allen Institute",
+        "Bristol Myers Squibb"
+      ],
+      "why": "Needs sustained cohorts, a brain-tissue and human-model pipeline and shared targets - classic national-initiative goods that no company will fund alone."
+    },
+    "profile": "Schizophrenia has been described for over a century and is still defined by what patients report, not by what has gone wrong. About 2.6 million US adults are affected; life expectancy is cut by 15-20 years. December 2026 is a hinge: xanomeline-trospium (Cobenfy), approved in September 2024, is the first antipsychotic that does not act directly on dopamine receptors, and 2026 real-world and long-term data show fewer hospitalizations. But its add-on trial (ARISE) missed its primary endpoint in 2025, AbbVie's emraclidine failed in 2024, and nothing yet reverses the cognitive and negative symptoms that drive disability. Genetics has produced the best-powered maps in psychiatry - the Psychiatric Genomics Consortium and the Schizophrenia Exome Sequencing Meta-Analysis (SCHEMA) - without yielding a mechanism. US funding is roughly $0.9-2.2 billion a year: the National Institute of Mental Health (NIMH, $2.19 billion total in fiscal 2025, of which the schizophrenia category is a few hundred million), the Stanley Center at the Broad Institute, the Lieber Institute, and company programs at Bristol Myers Squibb, Neurocrine and AbbVie that followed two multi-billion-dollar acquisitions. A focused Tier 3 program would fund longitudinal cohorts from prodrome through first episode, a human neural-model and postmortem tissue pipeline, and shared target validation. Artificial intelligence (AI) is strong on the genomic and single-cell layers but weak where it matters most: psychosis has no animal readout, so progress is capped by human studies, and plausible AI speedup is under 2x.",
+    "gaps": "No measured RCDC figure for the 'Schizophrenia' category in FY2024-FY2025 (NIH tables unreachable); corporate R&D attributable to schizophrenia is inferred from acquisition prices and pipeline disclosures, not from segment reporting. AMP SCZ enrollment status as of late 2026 was not confirmed."
+  },
+  {
+    "id": "D11",
+    "name": "Protein and drug design for \"undruggable\" targets",
+    "statement": "Design, from scratch and on demand, molecules that bind and control any chosen target, including transcription factors, protein-protein interfaces and disordered proteins.",
+    "cluster": "Medicine",
+    "status": {
+      "state": "partial progress",
+      "detail": "Structure prediction is effectively solved for folded single chains (AlphaFold 2020, AlphaFold3 2024) and de novo binder design against easy epitopes now works routinely from RFdiffusion-class tools. The money has followed: Isomorphic Labs raised about $7.1 billion across 2026 (a $2.1 billion Series B in May and a $5 billion Series C in November) and had not yet dosed a human; Generate Biomedicines completed a roughly $400 million initial public offering in 2026. Hard classes - intrinsically disordered regions, transcription factors, affinity maturation without experimental iteration, and oral small molecules for flat interfaces - remain unsolved, and no fully AI-designed drug has yet been approved.",
+      "date_checked": "2026-12-16",
+      "sources": [
+        "https://www.techrepublic.com/article/news-isomorphic-labs-5-billion-ai-drug-discovery/",
+        "https://www.isomorphiclabs.com/press/isomorphic-labs-funding",
+        "https://www.genengnews.com/topics/artificial-intelligence/stockwatch-ai-drug-developer-generates-400m-ipo/"
+      ]
+    },
+    "bottleneck": "Compute, Data",
+    "year_posed": 1972,
+    "key_us_groups": [
+      {
+        "name": "Institute for Protein Design, University of Washington",
+        "type": "university",
+        "role": "de novo design methods (RFdiffusion, ProteinMPNN); the field's training ground"
+      },
+      {
+        "name": "Isomorphic Labs (Alphabet; US and UK sites)",
+        "type": "corporate/AI lab",
+        "role": "AlphaFold-derived design engine; about $7.1B raised in 2026"
+      },
+      {
+        "name": "Xaira Therapeutics",
+        "type": "startup",
+        "role": "$1B+ launch (2024) combining generative design with large perturbation datasets"
+      },
+      {
+        "name": "Generate Biomedicines",
+        "type": "startup",
+        "role": "generative protein therapeutics; IPO in 2026"
+      },
+      {
+        "name": "EvolutionaryScale and Chai Discovery",
+        "type": "startup",
+        "role": "protein language and co-folding models; Chai raised $130M"
+      },
+      {
+        "name": "Arc Institute and Chan Zuckerberg Biohub",
+        "type": "nonprofit institute",
+        "role": "large-scale perturbation and virtual-cell data for design"
+      },
+      {
+        "name": "NIGMS and NCI (NIH)",
+        "type": "federal program",
+        "role": "funds the academic structural biology and chemical biology base"
+      }
+    ],
+    "annual_us_spend_musd": {
+      "federal": [
+        250,
+        600
+      ],
+      "corporate": [
+        2000,
+        5000
+      ],
+      "philanthropic": [
+        80,
+        250
+      ],
+      "ai_lab_compute": [
+        200,
+        900
+      ],
+      "total": [
+        2500,
+        6700
+      ],
+      "year": 2025,
+      "kind": "mixed",
+      "confidence": "medium",
+      "method": "Corporate from disclosed burn of AI-design companies (Isomorphic, Xaira, Generate, Recursion, Insilico, Schrodinger) plus pharma internal AI units; federal from NIH structural/chemical biology and NSF; compute from AlphaFold-class training and inference at Alphabet-scale labs.",
+      "sources": [
+        "https://www.techrepublic.com/article/news-isomorphic-labs-5-billion-ai-drug-discovery/",
+        "https://news.crunchbase.com/health-wellness-biotech/ai-healthcare-funding-rises-2025/"
+      ]
+    },
+    "us_fte_researchers": {
+      "range": [
+        4000,
+        10000
+      ],
+      "confidence": "low",
+      "method": "Headcount of AI-design companies plus academic design and structural biology labs."
+    },
+    "output_signal": {
+      "papers_per_year": [
+        3000,
+        7000
+      ],
+      "source": "Estimate for protein design plus structure-based drug design literature (OpenAlex not reachable here)"
+    },
+    "cost_to_solve_busd": {
+      "low": 4.0,
+      "central": 15.0,
+      "high": 40.0,
+      "reference_class": "The Human Genome Project (about $2.7B, 1990-2003; roughly $5-6B in 2026 dollars) as a data-generation analogue",
+      "bottom_up": "6,000 researchers x 10 years x $400k = $24B at the high end, but much is already being spent privately; the incremental public good is $3-8B of standardized binding and perturbation data plus shared compute",
+      "assumptions": "Solution means design-to-validated-binder success rates above 50% for arbitrary targets including disordered and interface classes, with experimental confirmation."
+    },
+    "p_solve": {
+      "by2035_current": 0.4,
+      "by2050_current": 0.75,
+      "by2035_focused": 0.6,
+      "by2050_focused": 0.88,
+      "focused_means": "Tier 3, $10B over 10 years, unless stated",
+      "basis": "The fastest-moving problem in this cluster: automatic checkability (does it bind?), closed-loop robotic assays and enormous private capital; the limit is data on hard target classes, which money buys."
+    },
+    "value_if_solved": {
+      "usd_billions": [
+        500,
+        2000,
+        6000
+      ],
+      "metric": "Option value across the disease portfolio: shorter discovery timelines times the value of diseases unlocked",
+      "qualitative_only": false,
+      "basis": "Acts as a multiplier on most of section 4; even a 30% cut in preclinical discovery time across a roughly $100B/yr US pharma R&D base, plus earlier arrival of therapies for currently untreatable targets, gives the central figure."
+    },
+    "ai_tractability": {
+      "score_0_5": 5,
+      "checkable_automatically": 5,
+      "data_available": 4,
+      "robotic_labs_possible": 5,
+      "instrument_free": 4,
+      "tau_0_1": 0.8,
+      "note": "The canonical AI-tractable problem: designs are machine-checkable by binding assays, loops close in days, and cryo-EM/mass spectrometry capacity is the main physical constraint."
+    },
+    "core_model_params": {
+      "difficulty_researcher_years": {
+        "median": 30000,
+        "p10": 10000,
+        "p90": 90000
+      },
+      "experiment_ceiling_note": "Wet-lab validation of designs - expression, purification, binding and structure - still takes weeks per round and limits how fast models can be corrected on hard classes.",
+      "max_speedup_from_ai": 6.0
+    },
+    "dependencies": {
+      "upstream": [
+        {
+          "id": "L03",
+          "weight": 0.25,
+          "mechanism": "Signaling-network knowledge tells designers which nodes are worth binding"
+        },
+        {
+          "id": "L05",
+          "weight": 0.2,
+          "mechanism": "Whole-cell simulation turns a binder into a predicted phenotype"
+        },
+        {
+          "id": "G04",
+          "weight": 0.15,
+          "mechanism": "Shared first-principles methods for molecular energetics"
+        },
+        {
+          "id": "C06",
+          "weight": 0.3,
+          "mechanism": "Automated closed-loop labs set the design-build-test cycle time"
+        }
+      ],
+      "downstream": [
+        {
+          "id": "D01",
+          "weight": 0.3,
+          "mechanism": "Designed binders for metastasis drivers"
+        },
+        {
+          "id": "D02",
+          "weight": 0.3,
+          "mechanism": "RAS and other long-undruggable oncology targets"
+        },
+        {
+          "id": "D05",
+          "weight": 0.2,
+          "mechanism": "Brain-penetrant agents against aggregating proteins"
+        },
+        {
+          "id": "D12",
+          "weight": 0.25,
+          "mechanism": "Broadly neutralizing antibody and latency-reversal agent design"
+        },
+        {
+          "id": "D13",
+          "weight": 0.35,
+          "mechanism": "Immunogen design is the core unsolved step in universal vaccines"
+        },
+        {
+          "id": "D15",
+          "weight": 0.25,
+          "mechanism": "Selective ion-channel modulators for pain without opioid liability"
+        },
+        {
+          "id": "D08",
+          "weight": 0.3,
+          "mechanism": "New antibiotic scaffolds against resistant organisms"
+        },
+        {
+          "id": "D07",
+          "weight": 0.2,
+          "mechanism": "Designed tolerogenic and antigen-specific biologics"
+        }
+      ]
+    },
+    "program_design": {
+      "best_tier": 2,
+      "org_model": "AI-lab/university alliance",
+      "anchor_groups": [
+        "Institute for Protein Design (UW)",
+        "Isomorphic Labs",
+        "Arc Institute",
+        "Xaira",
+        "NIGMS"
+      ],
+      "why": "Private capital already covers the model layer; the public dollar is best spent on shared hard-target datasets, benchmarks and automated validation capacity."
+    },
+    "profile": "\"Undruggable\" targets are the proteins that matter in disease but offer no pocket for a conventional drug: transcription factors, flat protein-protein interfaces, and intrinsically disordered regions. Since AlphaFold (2020) and the diffusion-based design tools that followed, predicting a folded structure and designing a binder against a well-shaped epitope have become routine; the hard classes have not fallen. December 2026 is defined less by a scientific result than by capital. Isomorphic Labs, the Alphabet spin-out, raised roughly $7.1 billion in a single year - a $2.1 billion round in May and a $5 billion round in November 2026 - without yet dosing a patient, and Generate Biomedicines went public with about a $400 million initial public offering (IPO). US activity sits at the University of Washington's Institute for Protein Design, Isomorphic, Xaira, Generate, EvolutionaryScale, Chai Discovery, the Arc Institute, and the National Institutes of Health (NIH) structural-biology base, together roughly $2.5-6.7 billion a year, most of it private. This is the most artificial-intelligence-tractable problem in the cluster: a design is checkable by a binding assay in days, robotic loops work, and the bottleneck is data on hard target classes rather than insight. A focused effort is therefore Tier 2 and public money should buy what companies will not share - standardized binding and perturbation datasets on disordered and interface targets, open benchmarks, and automated validation capacity. Solving it discounts the difficulty of most other problems in medicine, which is why its dependency fan-out is the largest in this cluster.",
+    "gaps": "Could not separate Isomorphic's annual burn from its raise, nor measure pharma internal AI-design spend (not disclosed by segment). No independent count exists of fully de novo designed clinical candidates in US trials as of Dec 2026."
+  },
+  {
+    "id": "D12",
+    "name": "HIV cure",
+    "statement": "Clear or permanently control HIV without lifelong antiretroviral therapy, in a way that scales beyond stem-cell transplantation.",
+    "cluster": "Medicine",
+    "status": {
+      "state": "partial progress",
+      "detail": "Thirteen people are now reported in sustained remission after stem-cell transplants with CCR5-delta32 donor cells, two of them newly presented at AIDS 2026 - proof the virus can be cleared, by a procedure far too dangerous to scale. Lenacapavir plus two broadly neutralizing antibodies held 89% of participants suppressed at 52 weeks, but that is suppression on therapy, not remission off it; most people rebound within weeks of stopping. No gene-therapy or latency-reversal approach has produced durable analytic-treatment-interruption control in a sizeable cohort.",
+      "date_checked": "2026-12-16",
+      "sources": [
+        "https://hivcure.com.au/2026/08/24/aids2026-is-hiv-remission-the-new-cure/",
+        "https://www.iasociety.org/blog/aids-2026-key-takeaways",
+        "https://www.oar.nih.gov/sites/default/files/OAR-PJ-FY-2026-Publication-508FV-508_1.pdf"
+      ]
+    },
+    "bottleneck": "Experiment, Trials",
+    "year_posed": 1996,
+    "key_us_groups": [
+      {
+        "name": "NIH Office of AIDS Research and NIAID",
+        "type": "federal program",
+        "role": "coordinates $3.29B (FY2024 enacted) of NIH HIV/AIDS research; funds the Martin Delaney Collaboratories for cure research"
+      },
+      {
+        "name": "Fred Hutchinson Cancer Center",
+        "type": "university",
+        "role": "transplant-cure cases and reservoir biology"
+      },
+      {
+        "name": "Gladstone Institutes and UCSF",
+        "type": "nonprofit institute",
+        "role": "latency and reservoir measurement"
+      },
+      {
+        "name": "Ragon Institute of MGH, MIT and Harvard",
+        "type": "nonprofit institute",
+        "role": "immune control and broadly neutralizing antibodies"
+      },
+      {
+        "name": "Gilead Sciences",
+        "type": "corporate/AI lab",
+        "role": "lenacapavir-based long-acting and cure-adjacent programs"
+      },
+      {
+        "name": "Excision BioTherapeutics and American Gene Technologies",
+        "type": "startup",
+        "role": "CRISPR excision and cell-therapy cure attempts"
+      },
+      {
+        "name": "amfAR",
+        "type": "nonprofit institute",
+        "role": "dedicated cure philanthropy"
+      }
+    ],
+    "annual_us_spend_musd": {
+      "federal": [
+        250,
+        450
+      ],
+      "corporate": [
+        100,
+        350
+      ],
+      "philanthropic": [
+        20,
+        70
+      ],
+      "ai_lab_compute": [
+        1,
+        10
+      ],
+      "total": [
+        380,
+        860
+      ],
+      "year": 2025,
+      "kind": "mixed",
+      "confidence": "medium",
+      "method": "NIH HIV/AIDS total was $3.294B enacted in FY2024 (NIAID share about $1.91B); cure-specific work (Martin Delaney Collaboratories plus reservoir and gene-therapy grants) is on the order of 8-13% of that, consistent with past cure-investment tracking.",
+      "sources": [
+        "https://www.oar.nih.gov/sites/default/files/OAR-PJ-FY-2026-Publication-508FV-508_1.pdf",
+        "https://www.niaid.nih.gov/sites/default/files/fy2025cj.pdf"
+      ]
+    },
+    "us_fte_researchers": {
+      "range": [
+        1200,
+        3000
+      ],
+      "confidence": "low",
+      "method": "Cure-focused subset of the US HIV research workforce, scaled from Collaboratory membership and grant counts."
+    },
+    "output_signal": {
+      "papers_per_year": [
+        900,
+        2000
+      ],
+      "source": "Estimate for HIV reservoir, latency and cure literature (OpenAlex not reachable here)"
+    },
+    "cost_to_solve_busd": {
+      "low": 6.0,
+      "central": 20.0,
+      "high": 50.0,
+      "reference_class": "The antiretroviral therapy development arc of the 1990s, and the roughly $18B Operation Warp Speed as an upper bound on compressing clinical work",
+      "bottom_up": "2,500 researchers x 15 years x $400k = $15B, plus $5B of gene- and cell-therapy manufacturing and analytic-treatment-interruption trials",
+      "assumptions": "Solution means a scalable intervention giving durable off-therapy control in a majority of treated people."
+    },
+    "p_solve": {
+      "by2035_current": 0.12,
+      "by2050_current": 0.45,
+      "by2035_focused": 0.3,
+      "by2050_focused": 0.7,
+      "focused_means": "Tier 3, $10B over 10 years, unless stated",
+      "basis": "The transplant cases prove it is possible; the reservoir is measurable but not fully quantifiable, and every candidate must pass analytic treatment interruption in humans, which is slow and ethically constrained."
+    },
+    "value_if_solved": {
+      "usd_billions": [
+        200,
+        500,
+        1200
+      ],
+      "metric": "Avoided lifetime treatment cost for people living with HIV plus QALYs at $100k-150k",
+      "qualitative_only": false,
+      "basis": "About 1.2 million people live with HIV in the US at a lifetime treatment cost in the high hundreds of thousands of dollars each; the present value of ending that stream, plus quality-of-life gains, gives the range (global value is several times larger but out of scope)."
+    },
+    "ai_tractability": {
+      "score_0_5": 2,
+      "checkable_automatically": 2,
+      "data_available": 3,
+      "robotic_labs_possible": 3,
+      "instrument_free": 2,
+      "tau_0_1": 0.35,
+      "note": "AI helps design broadly neutralizing antibodies and latency-reversing agents and model the reservoir, but the decisive readout is a months-long treatment interruption in humans."
+    },
+    "core_model_params": {
+      "difficulty_researcher_years": {
+        "median": 40000,
+        "p10": 15000,
+        "p90": 120000
+      },
+      "experiment_ceiling_note": "Analytic treatment interruption trials, non-human primate studies and gene-therapy manufacturing each take years and cannot be parallelized without patients.",
+      "max_speedup_from_ai": 2.0
+    },
+    "dependencies": {
+      "upstream": [
+        {
+          "id": "L06",
+          "weight": 0.4,
+          "mechanism": "Predicting immune recognition is the core of any immune-mediated control strategy"
+        },
+        {
+          "id": "D11",
+          "weight": 0.25,
+          "mechanism": "Designed antibodies and latency agents"
+        },
+        {
+          "id": "L03",
+          "weight": 0.15,
+          "mechanism": "Signaling control of proviral latency"
+        }
+      ],
+      "downstream": [
+        {
+          "id": "D13",
+          "weight": 0.2,
+          "mechanism": "Shared broadly neutralizing antibody and immunogen science"
+        },
+        {
+          "id": "D07",
+          "weight": 0.1,
+          "mechanism": "Tools for durable, antigen-specific immune reprogramming"
+        }
+      ]
+    },
+    "program_design": {
+      "best_tier": 3,
+      "org_model": "national initiative",
+      "anchor_groups": [
+        "NIH Office of AIDS Research",
+        "Martin Delaney Collaboratories",
+        "Fred Hutchinson",
+        "Ragon Institute",
+        "Gilead"
+      ],
+      "why": "Needs sustained, coordinated analytic-treatment-interruption trial capacity and shared reservoir assays, which only a federal program sustains across a decade."
+    },
+    "profile": "An HIV cure means clearing or permanently controlling the virus without lifelong antiretroviral therapy. Thirteen people have now been cured, all by stem-cell transplants using donors with the CCR5-delta32 mutation - two of them newly reported at AIDS 2026. That proves clearance is possible and is useless as a treatment: the procedure's mortality risk is acceptable only for people who need a transplant for cancer anyway. In December 2026 the best scalable results are suppression, not remission: lenacapavir with two broadly neutralizing antibodies kept 89% of participants suppressed at 52 weeks, but nearly everyone rebounds within weeks of stopping therapy, and no gene-editing or latency-reversal approach has yet produced durable off-therapy control. US money is largely federal: the National Institutes of Health (NIH) spent $3.294 billion on HIV/AIDS research in fiscal 2024, of which cure-specific work - the Martin Delaney Collaboratories, reservoir biology, gene therapy - is roughly $250-450 million a year, with another $100-350 million from Gilead and smaller cell-therapy companies and about $20-70 million in philanthropy, chiefly amfAR. A focused Tier 3 effort would build standing analytic-treatment-interruption trial capacity, a validated reservoir assay everyone accepts, and manufacturing for in vivo gene delivery. Artificial intelligence (AI) contributes to antibody and immunogen design and reservoir modelling, but the decisive experiment is a human stopping their drugs for months, so the realistic ceiling on AI speedup is about 2x.",
+    "gaps": "No current (2025-2026) figure for US HIV cure research investment specifically; the best tracking reports found were from 2020-2021 and could not be fetched. FY2025 and FY2026 actuals for NIH HIV/AIDS were not obtained (only FY2024 enacted and the FY2026 request)."
+  },
+  {
+    "id": "D13",
+    "name": "Universal vaccines (influenza, coronaviruses)",
+    "statement": "Vaccines that protect against all or most strains of influenza A and B and of the coronavirus family, for years at a time, without annual reformulation.",
+    "cluster": "Medicine",
+    "status": {
+      "state": "open",
+      "detail": "No universal influenza or coronavirus vaccine has shown broad protection in humans. US policy swung twice: in May 2025 HHS and NIH launched 'Generation Gold Standard', a roughly $500 million whole-inactivated (beta-propiolactone) universal vaccine platform run in-house at NIH, and in August 2025 HHS cancelled 22 BARDA messenger RNA (mRNA) vaccine projects worth about $500 million, plus a roughly $700 million Moderna H5N1 contract - removing the platform most able to iterate quickly. Candidates such as mosaic nanoparticle and stem-directed immunogens remain in early phases.",
+      "date_checked": "2026-12-16",
+      "sources": [
+        "https://www.nih.gov/news-events/news-releases/hhs-nih-launch-next-generation-universal-vaccine-platform-pandemic-prone-viruses",
+        "https://www.cidrap.umn.edu/covid-19/hhs-scraps-further-work-life-saving-mrna-vaccine-platform",
+        "https://www.bioworld.com/articles/722809-us-hhs-cancels-22-barda-mrna-vaccine-contracts"
+      ]
+    },
+    "bottleneck": "Experiment, Trials",
+    "year_posed": 1997,
+    "key_us_groups": [
+      {
+        "name": "NIAID (NIH), including the Vaccine Research Center",
+        "type": "federal program",
+        "role": "universal flu and coronavirus immunogen research; Generation Gold Standard platform"
+      },
+      {
+        "name": "BARDA (Biomedical Advanced Research and Development Authority)",
+        "type": "federal program",
+        "role": "advanced development and procurement; cancelled its mRNA portfolio in 2025"
+      },
+      {
+        "name": "CEPI (Coalition for Epidemic Preparedness Innovations)",
+        "type": "nonprofit institute",
+        "role": "funds broadly protective coronavirus vaccines; US State Department committed $50M in a targeted award"
+      },
+      {
+        "name": "Scripps Research and the Institute for Protein Design",
+        "type": "university",
+        "role": "stem-directed and mosaic nanoparticle immunogens"
+      },
+      {
+        "name": "Mount Sinai Icahn School of Medicine",
+        "type": "university",
+        "role": "chimeric hemagglutinin universal flu candidates"
+      },
+      {
+        "name": "Moderna and Pfizer",
+        "type": "corporate/AI lab",
+        "role": "multivalent and pan-respiratory programs, reduced after federal mRNA pullback"
+      },
+      {
+        "name": "University of Minnesota CIDRAP",
+        "type": "university",
+        "role": "the influenza and coronavirus vaccine R&D roadmaps"
+      }
+    ],
+    "annual_us_spend_musd": {
+      "federal": [
+        300,
+        700
+      ],
+      "corporate": [
+        150,
+        500
+      ],
+      "philanthropic": [
+        30,
+        120
+      ],
+      "ai_lab_compute": [
+        5,
+        40
+      ],
+      "total": [
+        500,
+        1350
+      ],
+      "year": 2025,
+      "kind": "mixed",
+      "confidence": "low",
+      "method": "Federal from NIAID influenza and biodefense lines (universal flu work sits inside the $2.2B Biodefense and Emerging Infectious Diseases extramural line) plus Generation Gold Standard's roughly $500M amortized; corporate marked down for the 2025 cancellation of about $1.2B of federal mRNA contracts.",
+      "sources": [
+        "https://www.niaid.nih.gov/sites/default/files/fy2025cj.pdf",
+        "https://www.nih.gov/news-events/news-releases/hhs-nih-launch-next-generation-universal-vaccine-platform-pandemic-prone-viruses",
+        "https://news.bloomberglaw.com/health-law-and-business/hhs-cancels-mrna-vaccine-projects-worth-about-500-million"
+      ]
+    },
+    "us_fte_researchers": {
+      "range": [
+        1500,
+        4000
+      ],
+      "confidence": "low",
+      "method": "Immunogen design, structural vaccinology and vaccine clinical trial staff across NIAID, academia and industry."
+    },
+    "output_signal": {
+      "papers_per_year": [
+        1500,
+        3500
+      ],
+      "source": "Estimate for universal/broadly protective vaccine literature (OpenAlex not reachable here)"
+    },
+    "cost_to_solve_busd": {
+      "low": 8.0,
+      "central": 25.0,
+      "high": 60.0,
+      "reference_class": "Operation Warp Speed (about $18B nominal, 2020-21) - the clearest precedent for compressing vaccine development with money",
+      "bottom_up": "3,000 researchers x 12 years x $400k = $14B, plus $8-12B for large efficacy trials and human challenge infrastructure across multiple candidates",
+      "assumptions": "Solution means a licensed vaccine giving multi-year protection against antigenically distant influenza A/B strains, with a coronavirus analogue."
+    },
+    "p_solve": {
+      "by2035_current": 0.15,
+      "by2050_current": 0.5,
+      "by2035_focused": 0.4,
+      "by2050_focused": 0.8,
+      "focused_means": "Tier 3, $10B over 10 years, unless stated",
+      "basis": "Immunogen design is improving fast and the endpoint is clear, but demonstrating breadth requires either very large efficacy trials or accepted human challenge models; the 2025 US policy reversals cut the probability under current funding."
+    },
+    "value_if_solved": {
+      "usd_billions": [
+        500,
+        2500,
+        8000
+      ],
+      "metric": "Avoided seasonal influenza deaths at DOT VSL $14.2M (2025) plus the expected value of pandemic risk averted",
+      "qualitative_only": false,
+      "basis": "CDC puts US seasonal flu deaths at roughly 12,000-52,000 a year; COVID-19 cost the US about $14 trillion (Cutler and Summers), so even a 1-2% annual pandemic hazard times a partial reduction dominates the seasonal term."
+    },
+    "ai_tractability": {
+      "score_0_5": 3,
+      "checkable_automatically": 2,
+      "data_available": 3,
+      "robotic_labs_possible": 3,
+      "instrument_free": 3,
+      "tau_0_1": 0.45,
+      "note": "Immunogen design and epitope prediction are strongly AI-amenable (this is where D11 pays off), but breadth of protection is only demonstrable in animals, challenge studies and field trials."
+    },
+    "core_model_params": {
+      "difficulty_researcher_years": {
+        "median": 35000,
+        "p10": 12000,
+        "p90": 110000
+      },
+      "experiment_ceiling_note": "Efficacy against strains that do not yet exist can only be shown over seasons, or in human challenge studies that take years to establish and accept.",
+      "max_speedup_from_ai": 2.5
+    },
+    "dependencies": {
+      "upstream": [
+        {
+          "id": "L06",
+          "weight": 0.5,
+          "mechanism": "The immune system's code is the direct prerequisite: predicting which immunogen elicits broad, durable recognition"
+        },
+        {
+          "id": "D11",
+          "weight": 0.35,
+          "mechanism": "De novo immunogen and nanoparticle scaffold design"
+        },
+        {
+          "id": "C06",
+          "weight": 0.15,
+          "mechanism": "Automated serology and antigenic cartography at scale"
+        }
+      ],
+      "downstream": [
+        {
+          "id": "D16",
+          "weight": 0.4,
+          "mechanism": "A universal vaccine is the main countermeasure that makes pandemic prevention credible"
+        },
+        {
+          "id": "D12",
+          "weight": 0.15,
+          "mechanism": "Shared broadly neutralizing antibody science"
+        }
+      ]
+    },
+    "program_design": {
+      "best_tier": 3,
+      "org_model": "ARPA-style",
+      "anchor_groups": [
+        "NIAID Vaccine Research Center",
+        "BARDA",
+        "Scripps Research",
+        "Institute for Protein Design",
+        "Mount Sinai",
+        "CEPI"
+      ],
+      "why": "Needs aggressive parallel bets on immunogen designs plus the trial and challenge infrastructure to kill them fast - a program-manager model, not investigator-initiated grants."
+    },
+    "profile": "A universal vaccine would protect against all or most strains of influenza A and B, and of the coronavirus family, for years rather than a season. None exists. The science has a clear target - conserved epitopes such as the influenza hemagglutinin stem - and credible tools, including mosaic nanoparticles and computationally designed immunogens from Scripps Research, Mount Sinai and the University of Washington's Institute for Protein Design. What changed in 2025-2026 was policy, not biology. In May 2025 the Department of Health and Human Services (HHS) and the National Institutes of Health (NIH) launched Generation Gold Standard, a roughly $500 million in-house universal vaccine platform built on whole inactivated (beta-propiolactone) virus; in August 2025 HHS cancelled 22 Biomedical Advanced Research and Development Authority (BARDA) messenger RNA (mRNA) projects worth about $500 million, plus a roughly $700 million Moderna H5N1 contract. The US thus bet on an older platform while retiring the fastest-iterating one. Annual US spend is roughly $0.5-1.35 billion, most of it inside the National Institute of Allergy and Infectious Diseases (NIAID) biodefense line, with the Coalition for Epidemic Preparedness Innovations (CEPI) and philanthropy at the margin. A focused Tier 3 effort should be ARPA-style: many parallel immunogen bets, shared assays and antigenic cartography, and standing human challenge and efficacy trial capacity to kill candidates quickly. Artificial intelligence (AI) is genuinely useful on immunogen design, which is why this problem depends heavily on D11 and L06, but breadth must still be shown in humans across seasons, capping speedup near 2.5x.",
+    "gaps": "Could not obtain the RCDC 'Influenza' and 'Vaccine Related' category dollars, nor BARDA's FY2026 appropriation. The current scientific status of Generation Gold Standard (whether any candidate has entered trials) was not confirmed from a 2026 source."
+  },
+  {
+    "id": "D14",
+    "name": "Organ regeneration and replacement",
+    "statement": "Replace a failed solid organ on demand, by growing, printing or cross-species sourcing one that functions for years without lifelong heavy immunosuppression.",
+    "cluster": "Medicine",
+    "status": {
+      "state": "partial progress",
+      "detail": "Xenotransplantation moved from compassionate-use cases to formal trials: the FDA cleared pig-kidney trials, NYU Langone and Massachusetts General began enrolling, eGenesis reported a recipient past one year of graft function, and the American College of Surgeons flagged two clinical milestones in December 2026. Cell-replacement is further along than whole organs - Vertex's stem-cell-derived islet therapy (zimislecel) produced insulin independence and entered phase 3. ARPA-H's PRINT program funded bioprinted kidney and liver teams in 2026, but no bioprinted solid organ has been implanted in a human.",
+      "date_checked": "2026-12-16",
+      "sources": [
+        "https://www.facs.org/for-medical-professionals/news-publications/news-and-articles/acs-brief/december-1-2026-issue/kidney-xenotransplantation-reaches-two-major-clinical-milestones/",
+        "https://nyulangone.org/news/first-gene-edited-pig-kidney-transplant-clinical-trial-begins-nyu-langone-health",
+        "https://arpa-h.gov/explore-funding/programs/print/awardees"
+      ]
+    },
+    "bottleneck": "Experiment, Scale-up",
+    "year_posed": 1954,
+    "key_us_groups": [
+      {
+        "name": "United Therapeutics (Revivicor)",
+        "type": "corporate/AI lab",
+        "role": "gene-edited pig organs; FDA-cleared kidney trial"
+      },
+      {
+        "name": "eGenesis",
+        "type": "startup",
+        "role": "multi-edit pig kidneys and livers; longest reported graft survival"
+      },
+      {
+        "name": "Massachusetts General Hospital and NYU Langone",
+        "type": "university",
+        "role": "the two leading US xenotransplant trial sites"
+      },
+      {
+        "name": "ARPA-H PRINT program",
+        "type": "federal program",
+        "role": "funds universally matched bioprinted organ teams (Wake Forest, Rice, Stanford, Columbia, UT Southwestern)"
+      },
+      {
+        "name": "Wake Forest Institute for Regenerative Medicine",
+        "type": "university",
+        "role": "bioprinted kidney and tissue engineering"
+      },
+      {
+        "name": "Vertex Pharmaceuticals",
+        "type": "corporate/AI lab",
+        "role": "stem-cell-derived islet replacement (zimislecel)"
+      },
+      {
+        "name": "NIDDK and NIBIB (NIH)",
+        "type": "federal program",
+        "role": "funds the regenerative medicine and transplant immunology base"
+      }
+    ],
+    "annual_us_spend_musd": {
+      "federal": [
+        400,
+        900
+      ],
+      "corporate": [
+        600,
+        1500
+      ],
+      "philanthropic": [
+        50,
+        150
+      ],
+      "ai_lab_compute": [
+        5,
+        40
+      ],
+      "total": [
+        1050,
+        2590
+      ],
+      "year": 2025,
+      "kind": "modeled",
+      "confidence": "low",
+      "method": "Federal as the organ-replacement slice of NIH regenerative medicine, transplantation and bioengineering categories plus ARPA-H PRINT awards (roughly $25M per team, several teams funded in 2026); corporate from United Therapeutics, eGenesis and Vertex cell-therapy R&D disclosures.",
+      "sources": [
+        "https://arpa-h.gov/news-and-events/arpa-h-awards-teams-set-bioprint-universally-matched-organs-demand",
+        "https://www.engineering.columbia.edu/about/news/columbia-university-and-partners-awarded-25m-build-shelf-engineered-liver-tissue"
+      ]
+    },
+    "us_fte_researchers": {
+      "range": [
+        3000,
+        8000
+      ],
+      "confidence": "low",
+      "method": "Transplant immunology, tissue engineering, xenotransplant and cell-therapy workforce across academia and industry."
+    },
+    "output_signal": {
+      "papers_per_year": [
+        4000,
+        9000
+      ],
+      "source": "Estimate for regenerative medicine, tissue engineering and transplantation literature (OpenAlex not reachable here)"
+    },
+    "cost_to_solve_busd": {
+      "low": 15.0,
+      "central": 50.0,
+      "high": 120.0,
+      "reference_class": "The 40-year arc of solid-organ transplantation itself, and the roughly $3B California Institute for Regenerative Medicine as a lower bound on state-level stem cell investment",
+      "bottom_up": "6,000 researchers x 20 years x $400k = $48B, plus pathogen-free pig facilities, GMP bioprinting and organ-preservation infrastructure",
+      "assumptions": "Solution means routine, on-demand replacement of at least kidney, liver and heart with multi-year function and tolerable immunosuppression."
+    },
+    "p_solve": {
+      "by2035_current": 0.1,
+      "by2050_current": 0.45,
+      "by2035_focused": 0.25,
+      "by2050_focused": 0.7,
+      "focused_means": "Tier 3, $10B over 10 years, unless stated",
+      "basis": "Xenotransplant kidneys are plausibly a decade from routine use; vascularized bioprinted organs are much further, and both face manufacturing and immunology problems that only long human follow-up settles."
+    },
+    "value_if_solved": {
+      "usd_billions": [
+        300,
+        900,
+        2500
+      ],
+      "metric": "Avoided deaths on the waiting list at DOT VSL $14.2M (2025) plus avoided dialysis cost and QALYs",
+      "qualitative_only": false,
+      "basis": "About 100,000 Americans wait for organs and roughly a dozen die each day; Medicare spends tens of billions a year on end-stage kidney disease, and ending dialysis dependence is the single largest component."
+    },
+    "ai_tractability": {
+      "score_0_5": 2,
+      "checkable_automatically": 1,
+      "data_available": 2,
+      "robotic_labs_possible": 3,
+      "instrument_free": 1,
+      "tau_0_1": 0.25,
+      "note": "AI helps with gene-edit design, immunosuppression regimens and perfusion control, but the problem is physical manufacturing and multi-year biological durability."
+    },
+    "core_model_params": {
+      "difficulty_researcher_years": {
+        "median": 140000,
+        "p10": 50000,
+        "p90": 400000
+      },
+      "experiment_ceiling_note": "Graft durability is only knowable by waiting years; pathogen-free animal facilities, GMP manufacturing and surgical trial capacity scale with capital, not compute.",
+      "max_speedup_from_ai": 1.5
+    },
+    "dependencies": {
+      "upstream": [
+        {
+          "id": "L02",
+          "weight": 0.4,
+          "mechanism": "Morphogenesis and the genotype-phenotype map are what a grown organ actually requires"
+        },
+        {
+          "id": "D07",
+          "weight": 0.35,
+          "mechanism": "Immune tolerance would remove the main barrier to any foreign graft"
+        },
+        {
+          "id": "L08",
+          "weight": 0.2,
+          "mechanism": "Synthetic biology for engineered donor tissue"
+        },
+        {
+          "id": "L05",
+          "weight": 0.15,
+          "mechanism": "Whole-cell and tissue simulation to predict graft function"
+        }
+      ],
+      "downstream": [
+        {
+          "id": "D04",
+          "weight": 0.25,
+          "mechanism": "Organ replacement is one route around age-related organ failure"
+        }
+      ]
+    },
+    "program_design": {
+      "best_tier": 3,
+      "org_model": "ARPA-style",
+      "anchor_groups": [
+        "ARPA-H PRINT",
+        "United Therapeutics",
+        "eGenesis",
+        "Massachusetts General Hospital",
+        "Wake Forest Institute for Regenerative Medicine"
+      ],
+      "why": "Two competing routes (xeno and bioprinting) with heavy capital needs and clear milestones - exactly the portfolio an ARPA program manager runs, with manufacturing as a deliverable."
+    },
+    "profile": "Organ regeneration and replacement means producing a working kidney, liver or heart on demand instead of waiting for a donor. December 2026 marks the point where this stopped being compassionate-use anecdote. The Food and Drug Administration (FDA) cleared pig-kidney clinical trials; NYU Langone and Massachusetts General Hospital are enrolling; eGenesis has reported a recipient living more than a year with a gene-edited pig kidney; and the American College of Surgeons called out two kidney-xenotransplantation milestones in December 2026. Cell replacement is further along than whole organs: Vertex's stem-cell-derived islet therapy produced insulin independence in type 1 diabetes and moved into phase 3. Bioprinting is the long route - the Advanced Research Projects Agency for Health (ARPA-H) PRINT program funded roughly $25-million-scale kidney and liver teams at Wake Forest, Rice, Columbia and UT Southwestern in 2026, none near a human implant. US spend is roughly $1-2.6 billion a year, split between the National Institutes of Health (NIH) regenerative and transplant base, ARPA-H, and companies led by United Therapeutics, eGenesis and Vertex. A focused Tier 3 program would run both routes against hard milestones and treat pathogen-free animal facilities and good-manufacturing-practice tissue production as deliverables. Artificial intelligence (AI) contributes to gene-edit design and perfusion control but cannot shorten the central test - does the graft still work in five years - so the speedup ceiling is near 1.5x.",
+    "gaps": "No measured total for US organ-regeneration spend: the RCDC 'Regenerative Medicine' and 'Transplantation' categories are far broader than this problem and could not be retrieved. Numbers of patients dosed in the 2026 xenotransplant trials, and ARPA-H PRINT's total obligation, were not confirmed."
+  },
+  {
+    "id": "D15",
+    "name": "Chronic pain and non-opioid analgesia",
+    "statement": "Effective treatment for chronic pain, including neuropathic pain, without opioid addiction liability.",
+    "cluster": "Medicine",
+    "status": {
+      "state": "partial progress",
+      "detail": "Suzetrigine (Journavx), a selective NaV1.8 blocker, was approved in January 2025 for acute pain - the first new analgesic class in decades - and is selling well, which validates peripheral sodium-channel blockade as a non-addictive mechanism. But the FDA signalled it would not grant a broad neuropathic-pain label on existing data, so Vertex narrowed its near-term plan and is running a phase 3 in painful diabetic peripheral neuropathy. Chronic pain itself remains untreated at the mechanism level: there is still no objective measure of pain and no disease-modifying therapy.",
+      "date_checked": "2026-12-16",
+      "sources": [
+        "https://www.fiercepharma.com/pharma/vertex-narrows-near-term-development-journavx-after-fda-naysays-broad-label-neuropathic-pain",
+        "https://www.managedhealthcareexecutive.com/view/acute-pain-drug-journavx-helps-drive-vertex-growth-in-second-quarter",
+        "https://www.cdc.gov/nchs/products/databriefs/db518.htm"
+      ]
+    },
+    "bottleneck": "Experiment, Trials",
+    "year_posed": 1965,
+    "key_us_groups": [
+      {
+        "name": "NIH HEAL Initiative",
+        "type": "federal program",
+        "role": "the main federal pain and opioid-alternative research program (about $500M/yr since 2018)"
+      },
+      {
+        "name": "NINDS and NCCIH (NIH)",
+        "type": "federal program",
+        "role": "fund pain mechanism, biomarker and non-drug trials; NINDS got a 7.7% raise in FY2026"
+      },
+      {
+        "name": "Vertex Pharmaceuticals",
+        "type": "corporate/AI lab",
+        "role": "suzetrigine (Journavx) and NaV1.8/1.7 follow-ons"
+      },
+      {
+        "name": "Latigo Biotherapeutics",
+        "type": "startup",
+        "role": "NaV1.8 competitor programs"
+      },
+      {
+        "name": "UCSF, Johns Hopkins and Washington University pain centers",
+        "type": "university",
+        "role": "nociceptor biology, pain biomarkers and clinical trials"
+      },
+      {
+        "name": "Department of Veterans Affairs and Department of Defense pain programs",
+        "type": "federal program",
+        "role": "large chronic-pain trial populations and funding"
+      }
+    ],
+    "annual_us_spend_musd": {
+      "federal": [
+        700,
+        1300
+      ],
+      "corporate": [
+        500,
+        1200
+      ],
+      "philanthropic": [
+        20,
+        70
+      ],
+      "ai_lab_compute": [
+        2,
+        20
+      ],
+      "total": [
+        1250,
+        2550
+      ],
+      "year": 2025,
+      "kind": "mixed",
+      "confidence": "low",
+      "method": "Federal from the NIH pain-research category (on the order of $1B/yr) including roughly half of HEAL's about $500M, plus VA/DoD programs; corporate from Vertex's pain franchise R&D and smaller NaV players.",
+      "sources": [
+        "https://heal.nih.gov/about/nih-heal-initiative-annual-report-budget/budget",
+        "https://cossa.org/wp-content/uploads/2026/02/FY-2026-Final-LHHS-Appropriations-Analysis.pdf"
+      ]
+    },
+    "us_fte_researchers": {
+      "range": [
+        3000,
+        7000
+      ],
+      "confidence": "low",
+      "method": "Pain neuroscience, anesthesiology research and analgesic development staff across NIH grantees, VA and industry."
+    },
+    "output_signal": {
+      "papers_per_year": [
+        6000,
+        12000
+      ],
+      "source": "Estimate for chronic pain and analgesia literature (OpenAlex not reachable here)"
+    },
+    "cost_to_solve_busd": {
+      "low": 6.0,
+      "central": 20.0,
+      "high": 55.0,
+      "reference_class": "HEAL itself (about $4B cumulative since 2018, one approved new-class analgesic so far) scaled up",
+      "bottom_up": "4,000 researchers x 12 years x $400k = $19B, plus objective-biomarker development and large pragmatic trials in mixed chronic-pain populations",
+      "assumptions": "Solution means durable, non-addictive relief for a majority of chronic and neuropathic pain patients, with an objective measure to guide it."
+    },
+    "p_solve": {
+      "by2035_current": 0.2,
+      "by2050_current": 0.5,
+      "by2035_focused": 0.4,
+      "by2050_focused": 0.75,
+      "focused_means": "Tier 3, $10B over 10 years, unless stated",
+      "basis": "Suzetrigine shows a non-opioid mechanism can clear the regulator; the open problems are chronic and central pain, where placebo response is huge and there is no objective endpoint."
+    },
+    "value_if_solved": {
+      "usd_billions": [
+        500,
+        1500,
+        4000
+      ],
+      "metric": "QALYs at $100k-150k across the chronic-pain population plus avoided productivity loss and opioid-related deaths at DOT VSL $14.2M",
+      "qualitative_only": false,
+      "basis": "CDC puts chronic pain in roughly 24% of US adults and high-impact chronic pain in about 8%; older Institute of Medicine work put annual US cost at $560-635 billion, so even partial capture dominates research cost."
+    },
+    "ai_tractability": {
+      "score_0_5": 3,
+      "checkable_automatically": 2,
+      "data_available": 3,
+      "robotic_labs_possible": 3,
+      "instrument_free": 2,
+      "tau_0_1": 0.4,
+      "note": "Ion-channel selectivity is a strong structure-based design problem where AI helps directly; pain measurement and placebo response are not computational problems."
+    },
+    "core_model_params": {
+      "difficulty_researcher_years": {
+        "median": 45000,
+        "p10": 18000,
+        "p90": 130000
+      },
+      "experiment_ceiling_note": "Chronic-pain trials need months of patient-reported outcomes with very high placebo response; no compute shortens recruitment or endpoint accrual.",
+      "max_speedup_from_ai": 2.0
+    },
+    "dependencies": {
+      "upstream": [
+        {
+          "id": "D11",
+          "weight": 0.3,
+          "mechanism": "Subtype-selective ion-channel and receptor ligands are exactly the design problem AI tools now attack"
+        },
+        {
+          "id": "S01",
+          "weight": 0.3,
+          "mechanism": "Central pain and nociplastic pain need a circuit-level account"
+        },
+        {
+          "id": "S05",
+          "weight": 0.2,
+          "mechanism": "Trustworthy subjective outcome measurement is the field's core methodological weakness"
+        }
+      ],
+      "downstream": [
+        {
+          "id": "D08",
+          "weight": 0.05,
+          "mechanism": "Reduced opioid prescribing indirectly reduces hospital-acquired infection exposure"
+        }
+      ]
+    },
+    "program_design": {
+      "best_tier": 2,
+      "org_model": "ARPA-style",
+      "anchor_groups": [
+        "NIH HEAL Initiative",
+        "NINDS",
+        "Vertex",
+        "UCSF and Johns Hopkins pain centers",
+        "VA pain research network"
+      ],
+      "why": "A target-rich pipeline already exists; the missing public goods are an objective pain biomarker and shared trial infrastructure, which a program-manager model can buy for about $1B/yr."
+    },
+    "profile": "Chronic pain affects roughly a quarter of US adults, with about 8% reporting high-impact chronic pain that limits daily life, and the opioid response to it produced a mass-casualty epidemic. January 2025 brought the first genuinely new analgesic class in decades: suzetrigine (Journavx), a selective NaV1.8 sodium-channel blocker that relieves acute pain without acting on opioid receptors, and which is now a visible revenue line for Vertex. That is proof a non-addictive mechanism can work. It is not a solution to chronic pain. In 2026 the Food and Drug Administration (FDA) declined to support a broad neuropathic-pain label on existing data, so Vertex narrowed its plan to a phase 3 in painful diabetic peripheral neuropathy. The deeper obstacles are unchanged: pain has no objective measure, chronic-pain trials carry enormous placebo responses, and central or nociplastic pain has no mechanistic account. US spend is roughly $1.25-2.55 billion a year - the National Institutes of Health (NIH) pain portfolio including the Helping to End Addiction Long-term (HEAL) Initiative at about $500 million a year, Department of Veterans Affairs and Department of Defense programs, and company pipelines led by Vertex and Latigo. A focused effort is Tier 2 and ARPA-style: buy an objective pain biomarker and shared trial infrastructure rather than more individual grants. Artificial intelligence (AI) helps most on designing subtype-selective channel blockers, which is why this problem rides on D11, but patient-reported endpoints over months cap the speedup near 2x.",
+    "gaps": "HEAL's FY2025-FY2026 budget page could not be fetched, so the federal split between pain and opioid-use-disorder research is an estimate; the RCDC 'Pain Research' category dollar figure is from background knowledge, not a retrieved table."
+  },
+  {
+    "id": "D16",
+    "name": "Pandemic prediction and prevention",
+    "statement": "Detect and stop an emerging pandemic pathogen before it spreads widely: predictive surveillance plus countermeasures fast enough to matter.",
+    "cluster": "Medicine",
+    "status": {
+      "state": "open",
+      "detail": "US capability moved backwards in 2025-2026. HHS cancelled 22 BARDA messenger RNA (mRNA) projects (about $500M) and a roughly $700M Moderna H5N1 contract in August 2025; state and local disease surveillance lost federal support; CDC's global influenza sample flow thinned; and the US withdrew from the World Health Organization. H5N1 continues to circulate in US dairy cattle and poultry with sporadic human cases. Metagenomic early-warning systems (the Nucleic Acid Observatory, Ginkgo Biosecurity, wastewater networks) are technically promising but small and largely philanthropically funded.",
+      "date_checked": "2026-12-16",
+      "sources": [
+        "https://www.scientificamerican.com/article/trumps-health-cuts-make-states-struggle-to-spot-disease-outbreaks/",
+        "https://www.npr.org/2025/11/04/nx-s1-5589176/with-fewer-samples-from-other-countries-cdc-has-dimmer-global-view-of-flu-and-covid",
+        "https://www.cdc.gov/cfa-qualitative-assessments/php/data-research/h5-risk-assessment.html",
+        "https://www.tfah.org/wp-content/uploads/2026/05/TFAH_2026_ReadyOrNot_FINAL.pdf"
+      ]
+    },
+    "bottleneck": "Data, Surveillance",
+    "year_posed": 1997,
+    "key_us_groups": [
+      {
+        "name": "CDC Center for Forecasting and Outbreak Analytics (CFA)",
+        "type": "federal program",
+        "role": "the federal outbreak-modelling hub; small relative to its mandate"
+      },
+      {
+        "name": "BARDA and ASPR",
+        "type": "federal program",
+        "role": "countermeasure development and stockpiles; mRNA portfolio cancelled in 2025"
+      },
+      {
+        "name": "Johns Hopkins Center for Health Security",
+        "type": "university",
+        "role": "biosecurity policy, genomic surveillance assessment"
+      },
+      {
+        "name": "Nucleic Acid Observatory (MIT Media Lab / SecureBio)",
+        "type": "nonprofit institute",
+        "role": "pilot metagenomic stealth-pathogen early warning"
+      },
+      {
+        "name": "Ginkgo Biosecurity",
+        "type": "corporate/AI lab",
+        "role": "airport and wastewater biosurveillance contracts"
+      },
+      {
+        "name": "Open Philanthropy and the Gates Foundation",
+        "type": "nonprofit institute",
+        "role": "the largest flexible biosecurity philanthropy"
+      },
+      {
+        "name": "NIAID CREID network",
+        "type": "federal program",
+        "role": "international emerging-pathogen research centers"
+      }
+    ],
+    "annual_us_spend_musd": {
+      "federal": [
+        500,
+        1200
+      ],
+      "corporate": [
+        100,
+        300
+      ],
+      "philanthropic": [
+        100,
+        250
+      ],
+      "ai_lab_compute": [
+        10,
+        60
+      ],
+      "total": [
+        710,
+        1810
+      ],
+      "year": 2025,
+      "kind": "modeled",
+      "confidence": "low",
+      "method": "Federal as the prediction-and-detection slice of CDC surveillance and CFA, NIAID emerging-infection research and ASPR/BARDA early-warning work, excluding stockpile procurement; philanthropy from Open Philanthropy and Gates biosecurity portfolios.",
+      "sources": [
+        "https://cossa.org/wp-content/uploads/2026/02/FY-2026-Final-LHHS-Appropriations-Analysis.pdf",
+        "https://www.niaid.nih.gov/sites/default/files/fy2025cj.pdf",
+        "https://www.tfah.org/wp-content/uploads/2026/05/TFAH_2026_ReadyOrNot_FINAL.pdf"
+      ]
+    },
+    "us_fte_researchers": {
+      "range": [
+        1500,
+        4000
+      ],
+      "confidence": "low",
+      "method": "Epidemic modellers, genomic surveillance scientists and biosecurity researchers; excludes routine public-health practice staff."
+    },
+    "output_signal": {
+      "papers_per_year": [
+        2000,
+        5000
+      ],
+      "source": "Estimate for outbreak forecasting, genomic surveillance and pandemic preparedness literature (OpenAlex not reachable here)"
+    },
+    "cost_to_solve_busd": {
+      "low": 10.0,
+      "central": 30.0,
+      "high": 80.0,
+      "reference_class": "Operation Warp Speed (about $18B) for the countermeasure half; national weather-forecasting infrastructure for the prediction half",
+      "bottom_up": "$1-2B/yr for a global metagenomic sentinel network and sequencing capacity, plus $1B/yr of modelling and data integration, plus countermeasure platforms, over 15 years",
+      "assumptions": "Solution means detecting a novel human-transmissible pathogen within days of emergence and fielding a countermeasure within about 100 days."
+    },
+    "p_solve": {
+      "by2035_current": 0.07,
+      "by2050_current": 0.3,
+      "by2035_focused": 0.3,
+      "by2050_focused": 0.65,
+      "focused_means": "Tier 3, $10B over 10 years, unless stated",
+      "basis": "Mostly an infrastructure and institutions problem rather than a discovery problem, so money works well - but it is unusually exposed to political reversal, as 2025-2026 showed."
+    },
+    "value_if_solved": {
+      "usd_billions": [
+        1000,
+        4000,
+        12000
+      ],
+      "metric": "Expected pandemic loss averted, benchmarked on the COVID-19 cost to the US",
+      "qualitative_only": false,
+      "basis": "Cutler and Summers put the US cost of COVID-19 at about $14 trillion (later work $14-16 trillion); at a 1-3% annual hazard of a comparable event, averting even half the expected loss is worth trillions in present value."
+    },
+    "ai_tractability": {
+      "score_0_5": 4,
+      "checkable_automatically": 3,
+      "data_available": 3,
+      "robotic_labs_possible": 3,
+      "instrument_free": 2,
+      "tau_0_1": 0.55,
+      "note": "Forecasting, metagenomic classification and anomaly detection are strongly AI-amenable, but the samples must be physically collected and sequenced, and the response is institutional."
+    },
+    "core_model_params": {
+      "difficulty_researcher_years": {
+        "median": 50000,
+        "p10": 20000,
+        "p90": 150000
+      },
+      "experiment_ceiling_note": "Sample collection, sequencing throughput and the political willingness to act on an early signal are not compute-limited; validation only comes from real outbreaks.",
+      "max_speedup_from_ai": 3.0
+    },
+    "dependencies": {
+      "upstream": [
+        {
+          "id": "D13",
+          "weight": 0.4,
+          "mechanism": "Universal vaccines are the countermeasure that makes a 100-day response credible"
+        },
+        {
+          "id": "L06",
+          "weight": 0.25,
+          "mechanism": "Predicting immune recognition underpins both risk assessment and rapid countermeasures"
+        },
+        {
+          "id": "C06",
+          "weight": 0.25,
+          "mechanism": "Automated sequencing-to-analysis pipelines are the detection system's engine"
+        },
+        {
+          "id": "D11",
+          "weight": 0.2,
+          "mechanism": "Rapid design of antibodies and antivirals against a newly detected agent"
+        },
+        {
+          "id": "E05",
+          "weight": 0.1,
+          "mechanism": "Shared methods for skilful short-horizon prediction from sparse data"
+        }
+      ],
+      "downstream": [
+        {
+          "id": "D08",
+          "weight": 0.2,
+          "mechanism": "The same genomic surveillance detects resistant organisms"
+        },
+        {
+          "id": "C02",
+          "weight": 0.1,
+          "mechanism": "Biosecurity screening interacts with AI misuse safeguards"
+        }
+      ]
+    },
+    "program_design": {
+      "best_tier": 3,
+      "org_model": "national initiative",
+      "anchor_groups": [
+        "CDC Center for Forecasting and Outbreak Analytics",
+        "BARDA",
+        "Johns Hopkins Center for Health Security",
+        "Nucleic Acid Observatory",
+        "Ginkgo Biosecurity"
+      ],
+      "why": "The deliverable is standing national and global infrastructure with legal authority and sample access - only a national initiative builds and sustains that."
+    },
+    "profile": "Pandemic prediction and prevention means detecting a new human-transmissible pathogen within days and fielding a countermeasure within roughly 100 days. Unusually for this survey, the obstacle is not discovery but infrastructure, institutions and political will - and in December 2026 the US has less of all three than it had in 2024. In August 2025 the Department of Health and Human Services (HHS) cancelled 22 Biomedical Advanced Research and Development Authority (BARDA) messenger RNA (mRNA) projects worth about $500 million and a roughly $700 million Moderna H5N1 contract; state and local disease-surveillance funding was cut; the Centers for Disease Control and Prevention (CDC) now receives far fewer international influenza samples; and the US left the World Health Organization. H5N1 avian influenza keeps circulating in dairy cattle with sporadic human cases. The technical frontier - metagenomic early warning from wastewater and travel hubs, run by the Nucleic Acid Observatory and Ginkgo Biosecurity - is promising, small, and disproportionately philanthropically funded. US spend on the prediction-and-detection function is roughly $0.7-1.8 billion a year. A Tier 3 national initiative would fund a global sentinel sequencing network, a real forecasting centre, and countermeasure platforms on standby. Artificial intelligence (AI) scores well here: classification, anomaly detection and forecasting are its strengths, and a 3x speedup is plausible - but only on the analysis layer, not on sample collection or on the decision to act.",
+    "gaps": "Could not separate surveillance and forecasting spend from general public-health emergency preparedness grants; CDC CFA's FY2026 line and BARDA's FY2026 appropriation were not retrieved. The number of US H5N1 human cases in 2026 was not confirmed from a primary CDC page."
+  }
+]

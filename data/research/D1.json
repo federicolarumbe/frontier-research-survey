@@ -1,0 +1,1292 @@
+[
+  {
+    "cluster": "Medicine",
+    "id": "D01",
+    "name": "Metastatic solid tumors (curing or controlling metastasis)",
+    "statement": "Turn metastatic solid cancer into a curable or durably controlled condition across major tumor types.",
+    "status": {
+      "state": "partial progress",
+      "detail": "Immunotherapy, antibody-drug conjugates and RAS inhibitors give long control in subsets (for example melanoma, some lung cancers); most metastatic solid tumors stay fatal. ACS 2026 reports record survival but metastatic disease still drives most of the roughly 620,000 annual US cancer deaths.",
+      "date_checked": "2026-12-16",
+      "sources": [
+        "https://www.cancer.org/research/cancer-facts-statistics/all-cancer-facts-figures/2026-cancer-facts-figures.html",
+        "https://pubmed.ncbi.nlm.nih.gov/41528114/"
+      ]
+    },
+    "bottleneck": "Experiment, Trials",
+    "year_posed": 1971,
+    "key_us_groups": [
+      {
+        "name": "National Cancer Institute (NCI)",
+        "type": "federal program",
+        "role": "largest funder of basic and clinical cancer research"
+      },
+      {
+        "name": "Memorial Sloan Kettering, MD Anderson, Dana-Farber",
+        "type": "university",
+        "role": "clinical trials and translational science"
+      },
+      {
+        "name": "Merck, Bristol Myers Squibb, AstraZeneca US, Genentech",
+        "type": "corporate/AI lab",
+        "role": "late-stage oncology drug development"
+      },
+      {
+        "name": "ARPA-H (Advanced Research Projects Agency for Health)",
+        "type": "federal program",
+        "role": "high-risk cancer programs"
+      }
+    ],
+    "annual_us_spend_musd": {
+      "federal": [
+        2000,
+        4000
+      ],
+      "corporate": [
+        20000,
+        35000
+      ],
+      "philanthropic": [
+        300,
+        800
+      ],
+      "ai_lab_compute": [
+        10,
+        100
+      ],
+      "total": [
+        22000,
+        40000
+      ],
+      "year": 2025,
+      "kind": "mixed",
+      "confidence": "low",
+      "method": "NIH RCDC cancer category about $8.1B (FY2024, measured) times an assumed 25-50% share aimed at advanced/metastatic disease; industry oncology R&D about one-third of US pharma R&D, most of it in metastatic settings (modeled).",
+      "sources": [
+        "https://report.nih.gov/funding/categorical-spending",
+        "https://statista.com/chart/35173/estimated-nih-funding-for-research-into-selected-coundition-disease-categories",
+        "https://pancan.org/news/historic-federal-cancer-research-funding-increases-end-an-unprecedented-year-of-uncertainty/"
+      ]
+    },
+    "us_fte_researchers": {
+      "range": [
+        30000,
+        70000
+      ],
+      "confidence": "low",
+      "method": "Total spend divided by about $400k-600k fully loaded per research FTE, including trial staff."
+    },
+    "output_signal": {
+      "papers_per_year": [
+        15000,
+        30000
+      ],
+      "source": "Estimate; OpenAlex API was blocked from this session."
+    },
+    "cost_to_solve_busd": {
+      "low": 100,
+      "central": 300,
+      "high": 1000,
+      "reference_class": "US War on Cancer: NCI spending since 1971 well over $150B nominal plus several times that from industry",
+      "bottom_up": "about 50,000 FTE x 15-25 years x $0.5M plus trials infrastructure",
+      "assumptions": "Cure means durable control for most common solid tumors, reached tumor type by tumor type."
+    },
+    "p_solve": {
+      "by2035_current": 0.03,
+      "by2050_current": 0.15,
+      "by2035_focused": 0.04,
+      "by2050_focused": 0.18,
+      "focused_means": "Tier 3, $10B over 10 years, unless stated",
+      "basis": "$10B is small next to about $30B per year already spent; gains are incremental across many tumor types."
+    },
+    "value_if_solved": {
+      "usd_billions": [
+        3000,
+        7500,
+        15000
+      ],
+      "metric": "QALYs at $125k",
+      "qualitative_only": false,
+      "basis": "About 550k metastasis-driven deaths per year x about 15 QALYs = about 8M QALYs, about $1T per year; capitalized x15 and 20-100% effectiveness. Deaths from ACS 2026."
+    },
+    "ai_tractability": {
+      "score_0_5": 2,
+      "checkable_automatically": 1,
+      "data_available": 3,
+      "robotic_labs_possible": 3,
+      "instrument_free": 1,
+      "tau_0_1": 0.25,
+      "note": "AI helps with target and molecule design and trial selection; human trials set the pace."
+    },
+    "core_model_params": {
+      "difficulty_researcher_years": {
+        "median": 500000,
+        "p10": 150000,
+        "p90": 2000000
+      },
+      "experiment_ceiling_note": "Phase 2-3 trials with survival endpoints take 3-7 years each and need patients.",
+      "max_speedup_from_ai": 1.8
+    },
+    "dependencies": {
+      "upstream": [
+        {
+          "id": "D11",
+          "weight": 0.3,
+          "mechanism": "drugs for undruggable targets such as RAS"
+        },
+        {
+          "id": "L06",
+          "weight": 0.3,
+          "mechanism": "predicting immune recognition for immunotherapy"
+        },
+        {
+          "id": "D03",
+          "weight": 0.2,
+          "mechanism": "earlier detection shrinks the metastatic pool"
+        }
+      ],
+      "downstream": [
+        {
+          "id": "D02",
+          "weight": 0.4,
+          "mechanism": "pancreatic cancer is mostly diagnosed metastatic"
+        }
+      ]
+    },
+    "program_design": {
+      "best_tier": 3,
+      "org_model": "national initiative",
+      "anchor_groups": [
+        "NCI",
+        "ARPA-H",
+        "NCI-designated cancer centers"
+      ],
+      "why": "The problem spans many tumor types; coordination of trials and data matters more than any single lab."
+    },
+    "profile": "Most cancer deaths come from metastasis, the spread of a tumor to distant organs. Treatment has improved: immunotherapy drugs, antibody-drug conjugates and in 2026 the first approved RAS (rat sarcoma) inhibitor give some patients years of control. Even so, the American Cancer Society (ACS) projects roughly 620,000 US cancer deaths in 2026, and most solid tumors that have spread are still incurable. US effort is very large. The National Institutes of Health (NIH) spent about $8.1 billion on cancer in fiscal year 2024 through its Research, Condition, and Disease Categorization (RCDC) system, and the National Cancer Institute (NCI) received $7.35 billion for fiscal 2026. Industry spends several times more, and most late-stage oncology trials are run in metastatic patients. Because the field is already funded at about $25-40 billion a year, a focused $10 billion effort adds little unless it targets a common bottleneck. Good candidates are shared trial platforms, large linked tumor and outcome datasets, and minimal-residual-disease testing to catch relapse early. AI already helps choose targets, design molecules and select patients for trials. It cannot shorten the years needed to show that patients live longer, so its effect on the pace of progress is modest.",
+    "gaps": "NIH RCDC has no metastasis category; the federal share aimed at metastatic disease is an assumption. RCDC table and OpenAlex were unreachable from this session."
+  },
+  {
+    "cluster": "Medicine",
+    "id": "D02",
+    "name": "Pancreatic cancer",
+    "statement": "Raise five-year survival for pancreatic ductal adenocarcinoma (PDAC) from about 13% to over 50%.",
+    "status": {
+      "state": "partial progress",
+      "detail": "Daraxonrasib, a RAS(ON) inhibitor from Revolution Medicines, nearly doubled overall survival versus chemotherapy in previously treated metastatic PDAC (RASolute 302, 2026) and won FDA approval in August 2026 as the first RAS inhibitor for this cancer. First-line trials are under way. Survival remains short.",
+      "date_checked": "2026-12-16",
+      "sources": [
+        "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-daraxonrasib-metastatic-pancreatic-adenocarcinoma",
+        "https://ascopost.com/issues/june-10-2026/daraxonrasib-nearly-doubles-survival-in-previously-treated-metastatic-pancreatic-cancer/",
+        "https://pubmed.ncbi.nlm.nih.gov/42223072/"
+      ]
+    },
+    "bottleneck": "Experiment, Trials",
+    "year_posed": 1971,
+    "key_us_groups": [
+      {
+        "name": "Revolution Medicines",
+        "type": "startup",
+        "role": "RAS(ON) inhibitors, including daraxonrasib"
+      },
+      {
+        "name": "NCI and Frederick National Lab RAS Initiative",
+        "type": "national lab/FFRDC",
+        "role": "RAS biology and drug discovery"
+      },
+      {
+        "name": "Dana-Farber, Johns Hopkins, MSK",
+        "type": "university",
+        "role": "trials and early detection"
+      },
+      {
+        "name": "PanCAN, Lustgarten Foundation",
+        "type": "nonprofit institute",
+        "role": "philanthropic research and the Precision Promise trial platform"
+      }
+    ],
+    "annual_us_spend_musd": {
+      "federal": [
+        270,
+        340
+      ],
+      "corporate": [
+        1000,
+        2500
+      ],
+      "philanthropic": [
+        50,
+        100
+      ],
+      "ai_lab_compute": [
+        0,
+        20
+      ],
+      "total": [
+        1300,
+        2900
+      ],
+      "year": 2025,
+      "kind": "mixed",
+      "confidence": "low",
+      "method": "NIH RCDC pancreatic cancer about $250-300M (from recollection of FY2023-24 tables, not refetched) plus $20M DoD PCARP (FY2026); industry from Revolution Medicines R&D near $1B and other RAS/KRAS programs (modeled).",
+      "sources": [
+        "https://report.nih.gov/funding/categorical-spending",
+        "https://pancan.org/news/historic-federal-cancer-research-funding-increases-end-an-unprecedented-year-of-uncertainty/",
+        "https://lustgarten.org/recent-funding-challenges/"
+      ]
+    },
+    "us_fte_researchers": {
+      "range": [
+        3000,
+        7000
+      ],
+      "confidence": "low",
+      "method": "Spend divided by about $0.4-0.5M per FTE."
+    },
+    "output_signal": {
+      "papers_per_year": [
+        8000,
+        14000
+      ],
+      "source": "Estimate; OpenAlex blocked."
+    },
+    "cost_to_solve_busd": {
+      "low": 10,
+      "central": 30,
+      "high": 80,
+      "reference_class": "Cost to develop KRAS/RAS inhibitor classes (about $2-5B each) times several combination and early-detection programs",
+      "bottom_up": "5,000 FTE x 12 years x $0.5M plus about 20 phase 3 trials at $0.2-0.4B",
+      "assumptions": "Solved means most patients alive at 5 years through RAS combinations plus early detection."
+    },
+    "p_solve": {
+      "by2035_current": 0.08,
+      "by2050_current": 0.35,
+      "by2035_focused": 0.15,
+      "by2050_focused": 0.5,
+      "focused_means": "Tier 3, $10B over 10 years, unless stated",
+      "basis": "RAS inhibition now validated; $10B could roughly triple field spending and fund early-detection cohorts."
+    },
+    "value_if_solved": {
+      "usd_billions": [
+        300,
+        600,
+        1200
+      ],
+      "metric": "QALYs at $125k",
+      "qualitative_only": false,
+      "basis": "About 52k US deaths per year x about 12 QALYs, about $78B per year; capitalized x15 at 25-100% effectiveness (ACS 2026)."
+    },
+    "ai_tractability": {
+      "score_0_5": 2,
+      "checkable_automatically": 1,
+      "data_available": 2,
+      "robotic_labs_possible": 3,
+      "instrument_free": 1,
+      "tau_0_1": 0.3,
+      "note": "AI-designed RAS-pathway molecules and imaging-based early detection; trials limit pace."
+    },
+    "core_model_params": {
+      "difficulty_researcher_years": {
+        "median": 60000,
+        "p10": 20000,
+        "p90": 200000
+      },
+      "experiment_ceiling_note": "Survival trials and slow accrual of early-stage patients.",
+      "max_speedup_from_ai": 2.0
+    },
+    "dependencies": {
+      "upstream": [
+        {
+          "id": "D11",
+          "weight": 0.4,
+          "mechanism": "RAS was the archetypal undruggable target"
+        },
+        {
+          "id": "D03",
+          "weight": 0.3,
+          "mechanism": "most cases found too late"
+        },
+        {
+          "id": "D01",
+          "weight": 0.3,
+          "mechanism": "shared metastasis biology"
+        }
+      ],
+      "downstream": []
+    },
+    "program_design": {
+      "best_tier": 2,
+      "org_model": "ARPA-style",
+      "anchor_groups": [
+        "NCI RAS Initiative",
+        "PanCAN Precision Promise",
+        "Revolution Medicines"
+      ],
+      "why": "Clear target and endpoint; combination trials and early-detection cohorts are underfunded."
+    },
+    "profile": "Pancreatic ductal adenocarcinoma (PDAC) kills about 52,000 Americans a year, and only about 13% of patients survive five years. More than 90% of tumors are driven by mutant KRAS, a protein long called undruggable. That changed in 2026. In the RASolute 302 trial, Revolution Medicines' daraxonrasib, a RAS(ON) inhibitor, nearly doubled overall survival against chemotherapy in previously treated metastatic patients, and the Food and Drug Administration (FDA) approved it in August 2026. The next steps are first-line and combination trials, ways to beat resistance, and finding the disease early, since most patients are diagnosed after it has spread. Federal funding is modest: about $250-300 million a year from the National Institutes of Health (NIH), plus $20 million in fiscal 2026 from the Department of Defense Pancreatic Cancer Research Program, which Congress had cut and then restored. Industry now spends more than the government, led by RAS drug developers. The Pancreatic Cancer Action Network (PanCAN) and the Lustgarten Foundation add philanthropic money and trial platforms. A focused ARPA-style program costing a few billion dollars could pay for rational combination trials and for screening high-risk groups, such as people with new-onset diabetes. AI can speed up drug design and the reading of CT (computed tomography) scans, but survival trials set the pace.",
+    "gaps": "Exact FY2025 RCDC pancreatic figure not retrieved (site blocked); industry spend is modeled."
+  },
+  {
+    "cluster": "Medicine",
+    "id": "D03",
+    "name": "Early cancer detection (multi-cancer blood tests)",
+    "statement": "Show that population screening with multi-cancer early detection (MCED) tests reduces cancer deaths at acceptable cost and false-positive rates.",
+    "status": {
+      "state": "partial progress",
+      "detail": "NHS-Galleri, the first randomized MCED trial, missed its primary endpoint but reduced stage IV diagnoses (results reported at ASCO, the American Society of Clinical Oncology meeting, in 2026). An FDA advisory panel voted for approval of GRAIL's Galleri in September 2026, and GRAIL filed an 8-K on Dec 15, 2026 that appears to report the FDA decision (contents not verified here). A mortality benefit is not yet shown.",
+      "date_checked": "2026-12-16",
+      "sources": [
+        "https://ascopost.com/articles/2026/06-june/annual-galleri-screening-reduced-stage-iv-cancer-diagnoses-but-missed-primary-endpoint-in-first-randomized-mced-trial/",
+        "https://grail.com/press-releases/fda-advisory-committee-votes-in-favor-of-approval-of-grails-galleri-multi-cancer-early-detection-test/",
+        "https://www.sec.gov/Archives/edgar/data/0001699031/000162828026079335/gral-20261215.htm"
+      ]
+    },
+    "bottleneck": "Data, Trials",
+    "year_posed": 2015,
+    "key_us_groups": [
+      {
+        "name": "GRAIL",
+        "type": "startup",
+        "role": "Galleri MCED test"
+      },
+      {
+        "name": "Exact Sciences, Guardant Health, Freenome",
+        "type": "corporate/AI lab",
+        "role": "competing blood-based tests"
+      },
+      {
+        "name": "NCI Cancer Screening Research Network (Vanguard Study)",
+        "type": "federal program",
+        "role": "feasibility study before a definitive mortality trial"
+      }
+    ],
+    "annual_us_spend_musd": {
+      "federal": [
+        80,
+        250
+      ],
+      "corporate": [
+        700,
+        1500
+      ],
+      "philanthropic": [
+        20,
+        80
+      ],
+      "ai_lab_compute": [
+        0,
+        20
+      ],
+      "total": [
+        800,
+        1800
+      ],
+      "year": 2025,
+      "kind": "modeled",
+      "confidence": "low",
+      "method": "Company R&D (GRAIL about $250-300M, plus other test makers' MCED share) and NCI screening and early-detection research share; no RCDC category matches.",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/0001699031/000162828026079335/gral-20261215.htm",
+        "https://report.nih.gov/funding/categorical-spending"
+      ]
+    },
+    "us_fte_researchers": {
+      "range": [
+        2000,
+        5000
+      ],
+      "confidence": "low",
+      "method": "Spend divided by about $0.35M per FTE."
+    },
+    "output_signal": {
+      "papers_per_year": [
+        1500,
+        4000
+      ],
+      "source": "Estimate; OpenAlex blocked."
+    },
+    "cost_to_solve_busd": {
+      "low": 3,
+      "central": 8,
+      "high": 20,
+      "reference_class": "National Lung Screening Trial (about $250M) and PLCO, scaled to a 100,000-200,000-person MCED mortality trial plus test development",
+      "bottom_up": "Randomized mortality trial about $1-3B over 10 years plus $3-5B test development across firms",
+      "assumptions": "Solved means proven mortality benefit and guideline adoption."
+    },
+    "p_solve": {
+      "by2035_current": 0.25,
+      "by2050_current": 0.6,
+      "by2035_focused": 0.45,
+      "by2050_focused": 0.75,
+      "focused_means": "Tier 3, $10B over 10 years, unless stated",
+      "basis": "A federally funded definitive trial is the missing piece; it is mostly a funding and patience question."
+    },
+    "value_if_solved": {
+      "usd_billions": [
+        100,
+        600,
+        2000
+      ],
+      "metric": "QALYs at $125k, net of screening cost",
+      "qualitative_only": false,
+      "basis": "5-15% cancer mortality reduction (30k-90k deaths per year x 15 QALYs) capitalized, minus about $50-100B per year in testing and follow-up."
+    },
+    "ai_tractability": {
+      "score_0_5": 3,
+      "checkable_automatically": 3,
+      "data_available": 3,
+      "robotic_labs_possible": 3,
+      "instrument_free": 2,
+      "tau_0_1": 0.4,
+      "note": "Classifiers on methylation and fragment data improve with data; mortality proof still needs long trials."
+    },
+    "core_model_params": {
+      "difficulty_researcher_years": {
+        "median": 15000,
+        "p10": 5000,
+        "p90": 50000
+      },
+      "experiment_ceiling_note": "Mortality endpoints need 5-10 years of follow-up on very large cohorts.",
+      "max_speedup_from_ai": 1.5
+    },
+    "dependencies": {
+      "upstream": [
+        {
+          "id": "S05",
+          "weight": 0.1,
+          "mechanism": "reliable trial evidence standards"
+        }
+      ],
+      "downstream": [
+        {
+          "id": "D01",
+          "weight": 0.2,
+          "mechanism": "fewer cancers reach metastasis"
+        },
+        {
+          "id": "D02",
+          "weight": 0.3,
+          "mechanism": "pancreatic detection"
+        }
+      ]
+    },
+    "program_design": {
+      "best_tier": 2,
+      "org_model": "national initiative",
+      "anchor_groups": [
+        "NCI Cancer Screening Research Network",
+        "GRAIL",
+        "CMS"
+      ],
+      "why": "A neutral, federally run mortality trial comparing tests is what no company will fund alone."
+    },
+    "profile": "Multi-cancer early detection (MCED) tests look for traces of tumor DNA in blood and aim to find many cancers before symptoms appear. Most US cancer deaths come from cancers that have no recommended screening test, such as pancreatic and ovarian cancer. The key 2026 data came from NHS-Galleri, a randomized trial of more than 140,000 people in England. It missed its primary endpoint but cut stage IV diagnoses. In September 2026 a Food and Drug Administration (FDA) advisory panel voted in favor of GRAIL's Galleri test. A GRAIL filing on December 15, 2026 appears to report the FDA's decision, but this pass could not read it. No trial has yet shown that MCED screening reduces deaths, and false positives and cost remain concerns. Industry leads the spending: GRAIL, Exact Sciences, Guardant Health and Freenome together spend roughly $1 billion a year. The National Cancer Institute (NCI) Cancer Screening Research Network is running a Vanguard feasibility study ahead of a possible definitive trial. The best focused program would be a federally funded randomized trial of 100,000 to 200,000 people that tests several products against each other and has a death-rate endpoint. Such a trial would cost a few billion dollars over about ten years. AI improves the classifiers, but follow-up time is the binding limit.",
+    "gaps": "Could not confirm the Dec 15, 2026 FDA action or NCI Vanguard budget; spend is modeled."
+  },
+  {
+    "cluster": "Medicine",
+    "id": "D04",
+    "name": "Biological aging and healthy lifespan",
+    "statement": "Develop interventions that slow or reverse human biological aging and are proven to extend healthy lifespan.",
+    "status": {
+      "state": "open",
+      "detail": "No intervention is proven to slow human aging. 2026 brought ARPA-H's $144M PROSPR program (Proactive Solutions for Prolonging Resilience) for aging-targeted trials and validated endpoints, and large private raises (NewLimit $435M Series C, Retro Biosciences raising about $1B). The FDA still has no aging indication.",
+      "date_checked": "2026-12-16",
+      "sources": [
+        "https://arpa-h.gov/news-and-events/research-teams-add-more-healthy-years-americans-lives-they-age",
+        "https://www.statnews.com/2026/06/02/longevity-startup-newlimit-announces-435-million-clinical-trial-financing/",
+        "https://longevity.technology/news/retro-bio-raising-1bn-to-advance-multiple-longevity-programs/"
+      ]
+    },
+    "bottleneck": "Experiment, Trials",
+    "year_posed": 1950,
+    "key_us_groups": [
+      {
+        "name": "National Institute on Aging (NIA), Division of Aging Biology",
+        "type": "federal program",
+        "role": "Interventions Testing Program and basic geroscience"
+      },
+      {
+        "name": "ARPA-H PROSPR",
+        "type": "federal program",
+        "role": "aging biomarkers and trials"
+      },
+      {
+        "name": "Calico, Altos Labs, Retro Biosciences, NewLimit",
+        "type": "startup",
+        "role": "reprogramming and aging biology"
+      },
+      {
+        "name": "Buck Institute, UT San Antonio Barshop Institute",
+        "type": "nonprofit institute",
+        "role": "geroscience research"
+      }
+    ],
+    "annual_us_spend_musd": {
+      "federal": [
+        400,
+        900
+      ],
+      "corporate": [
+        1000,
+        2500
+      ],
+      "philanthropic": [
+        100,
+        300
+      ],
+      "ai_lab_compute": [
+        0,
+        50
+      ],
+      "total": [
+        1500,
+        3700
+      ],
+      "year": 2025,
+      "kind": "mixed",
+      "confidence": "low",
+      "method": "NIA aging-biology share of NIA's roughly $4.4B (modeled) plus ARPA-H PROSPR about $30M per year; private from disclosed raises spread over 3-5 years.",
+      "sources": [
+        "https://arpa-h.gov/news-and-events/research-teams-add-more-healthy-years-americans-lives-they-age",
+        "https://wewillcure.com/insights/longevity-and-healthspan/funding-and-models/cures-longevity-biotech-funding-tracker-2026"
+      ]
+    },
+    "us_fte_researchers": {
+      "range": [
+        3000,
+        8000
+      ],
+      "confidence": "low",
+      "method": "Spend divided by about $0.4M per FTE."
+    },
+    "output_signal": {
+      "papers_per_year": [
+        10000,
+        25000
+      ],
+      "source": "Estimate; OpenAlex blocked."
+    },
+    "cost_to_solve_busd": {
+      "low": 20,
+      "central": 80,
+      "high": 400,
+      "reference_class": "Human Genome Project (about $6B in 2026 dollars) for the biomarker atlas plus a decade of large prevention trials like Women's Health Initiative (about $1B+)",
+      "bottom_up": "8,000 FTE x 20 years x $0.4M plus about 10 large outcome trials at $1-3B",
+      "assumptions": "Solved means at least one intervention proven to add 2+ healthy years."
+    },
+    "p_solve": {
+      "by2035_current": 0.05,
+      "by2050_current": 0.25,
+      "by2035_focused": 0.1,
+      "by2050_focused": 0.35,
+      "focused_means": "Tier 3, $10B over 10 years, unless stated",
+      "basis": "Mechanisms promising in animals; human proof needs validated surrogate endpoints that do not yet exist."
+    },
+    "value_if_solved": {
+      "usd_billions": [
+        10000,
+        38000,
+        100000
+      ],
+      "metric": "Value of statistical life-years",
+      "qualitative_only": false,
+      "basis": "Scott, Ellison and Sinclair (Nature Aging 2021): one extra year of US life expectancy from slower aging worth about $38T."
+    },
+    "ai_tractability": {
+      "score_0_5": 3,
+      "checkable_automatically": 2,
+      "data_available": 3,
+      "robotic_labs_possible": 4,
+      "instrument_free": 2,
+      "tau_0_1": 0.35,
+      "note": "AI can mine omics and design reprogramming factors; human lifespan endpoints cannot be compressed without validated biomarkers."
+    },
+    "core_model_params": {
+      "difficulty_researcher_years": {
+        "median": 200000,
+        "p10": 50000,
+        "p90": 1000000
+      },
+      "experiment_ceiling_note": "Human aging trials need years and biomarkers regulators accept.",
+      "max_speedup_from_ai": 2.5
+    },
+    "dependencies": {
+      "upstream": [
+        {
+          "id": "L05",
+          "weight": 0.2,
+          "mechanism": "cell simulation for intervention screening"
+        },
+        {
+          "id": "L02",
+          "weight": 0.2,
+          "mechanism": "genotype-phenotype map"
+        }
+      ],
+      "downstream": [
+        {
+          "id": "D05",
+          "weight": 0.3,
+          "mechanism": "age is the main Alzheimer's risk factor"
+        },
+        {
+          "id": "D01",
+          "weight": 0.2,
+          "mechanism": "cancer incidence rises with age"
+        },
+        {
+          "id": "D06",
+          "weight": 0.2,
+          "mechanism": "neurodegeneration is age-driven"
+        }
+      ]
+    },
+    "program_design": {
+      "best_tier": 3,
+      "org_model": "ARPA-style",
+      "anchor_groups": [
+        "ARPA-H PROSPR",
+        "NIA",
+        "Calico/Altos/Retro/NewLimit"
+      ],
+      "why": "The main gap is a validated surrogate endpoint; a focused program can build it and run platform trials."
+    },
+    "profile": "Aging is the largest risk factor for cancer, dementia, heart disease and most other chronic illness. Animal research shows aging can be slowed, through drugs such as rapamycin or by partially reprogramming cells to a younger state, but no therapy has been shown to slow human aging. The main obstacle is measurement. Without biomarkers that regulators accept, a trial would have to run for decades. In 2026 the Advanced Research Projects Agency for Health (ARPA-H) committed $144 million to PROSPR, a program to build such endpoints and test aging-targeted drugs. Private money is growing fast. NewLimit raised a $435 million Series C, Retro Biosciences is raising about $1 billion, and Altos Labs and Calico are well funded. The National Institute on Aging (NIA) funds most of the basic science, including its Interventions Testing Program in mice. Total US spending is roughly $1.5-3.7 billion a year. The potential value is enormous: one study estimates that adding one year to US life expectancy by slowing aging is worth about $38 trillion. A focused effort should combine an endpoint atlas built from large cohorts with platform trials of the leading drugs. AI can help design reprogramming factors and mine aging datasets, but human proof will still take years.",
+    "gaps": "No RCDC category for basic aging biology; federal and private figures are modeled from announcements."
+  },
+  {
+    "cluster": "Medicine",
+    "id": "D05",
+    "name": "Alzheimer's disease",
+    "statement": "Prevent or halt Alzheimer's disease progression with treatments that preserve function in most patients.",
+    "status": {
+      "state": "partial progress",
+      "detail": "Anti-amyloid antibodies (lecanemab, donanemab) slow decline by about 25-35% with safety limits. Blood tests are now cleared. Roche's brain-shuttle antibody trontinemab is in Phase 3 (TRONTIER 1 and 2), and drug pipelines are growing. NIH FY2026 Alzheimer's and related dementias funding rose by $100M to about $3.9B.",
+      "date_checked": "2026-12-16",
+      "sources": [
+        "https://www.alz.org/news/2026/100-million-dollar-alzheimers-dementia-research-signed-law",
+        "https://www.neurologylive.com/view/examining-trontinemab-early-ad-phase-3-trontier-1-2-trials",
+        "https://www.alz.org/news/2026/alzheimers-disease-drug-development-pipeline-is-growing"
+      ]
+    },
+    "bottleneck": "Experiment, Trials",
+    "year_posed": 1906,
+    "key_us_groups": [
+      {
+        "name": "National Institute on Aging (NIA)",
+        "type": "federal program",
+        "role": "main Alzheimer's research funder"
+      },
+      {
+        "name": "Eisai US, Eli Lilly, Biogen, Genentech",
+        "type": "corporate/AI lab",
+        "role": "antibodies and late-stage trials"
+      },
+      {
+        "name": "Alzheimer's Association, Alzheimer's Drug Discovery Foundation",
+        "type": "nonprofit institute",
+        "role": "philanthropic funding and trials"
+      },
+      {
+        "name": "Alzheimer's Disease Research Centers, ADNI",
+        "type": "university",
+        "role": "cohorts and biomarkers"
+      }
+    ],
+    "annual_us_spend_musd": {
+      "federal": [
+        3700,
+        3900
+      ],
+      "corporate": [
+        4000,
+        7000
+      ],
+      "philanthropic": [
+        150,
+        300
+      ],
+      "ai_lab_compute": [
+        0,
+        30
+      ],
+      "total": [
+        8000,
+        11000
+      ],
+      "year": 2026,
+      "kind": "mixed",
+      "confidence": "medium",
+      "method": "Federal measured: NIH Alzheimer's plus related dementias about $3.8B (FY2025) and $3.9B (FY2026). Corporate modeled from pipeline size (Cummings 2026 pipeline report).",
+      "sources": [
+        "https://www.alz.org/news/2026/100-million-dollar-alzheimers-dementia-research-signed-law",
+        "https://report.nih.gov/funding/categorical-spending",
+        "https://beingpatient.com/alzheimers-research-funding-restored/"
+      ]
+    },
+    "us_fte_researchers": {
+      "range": [
+        15000,
+        30000
+      ],
+      "confidence": "low",
+      "method": "Spend divided by about $0.4M per FTE."
+    },
+    "output_signal": {
+      "papers_per_year": [
+        20000,
+        35000
+      ],
+      "source": "Estimate; OpenAlex blocked."
+    },
+    "cost_to_solve_busd": {
+      "low": 30,
+      "central": 80,
+      "high": 250,
+      "reference_class": "Private Alzheimer's clinical development spending of about $42.5B in 1995-2021 (Cummings et al. 2022), which produced modest benefit",
+      "bottom_up": "20,000 FTE x 10-15 years x $0.4M plus prevention trials",
+      "assumptions": "Solved means prevention or a halt to progression in most patients."
+    },
+    "p_solve": {
+      "by2035_current": 0.12,
+      "by2050_current": 0.45,
+      "by2035_focused": 0.18,
+      "by2050_focused": 0.55,
+      "focused_means": "Tier 3, $10B over 10 years, unless stated",
+      "basis": "Amyloid is validated as a partial target; combination therapy and prevention in presymptomatic people look likely to add more."
+    },
+    "value_if_solved": {
+      "usd_billions": [
+        2000,
+        6000,
+        12000
+      ],
+      "metric": "Avoided care costs plus QALYs",
+      "qualitative_only": false,
+      "basis": "USC-led estimate: dementia costs the US about $818B in 2026; capitalized x15 at 20-100% effectiveness."
+    },
+    "ai_tractability": {
+      "score_0_5": 2,
+      "checkable_automatically": 1,
+      "data_available": 3,
+      "robotic_labs_possible": 2,
+      "instrument_free": 1,
+      "tau_0_1": 0.25,
+      "note": "AI helps with biomarker analysis and trial enrichment; prevention trials take years."
+    },
+    "core_model_params": {
+      "difficulty_researcher_years": {
+        "median": 250000,
+        "p10": 80000,
+        "p90": 800000
+      },
+      "experiment_ceiling_note": "Prevention trials need 3-5+ years of cognitive follow-up.",
+      "max_speedup_from_ai": 1.7
+    },
+    "dependencies": {
+      "upstream": [
+        {
+          "id": "D04",
+          "weight": 0.3,
+          "mechanism": "aging biology"
+        },
+        {
+          "id": "S01",
+          "weight": 0.1,
+          "mechanism": "understanding neural circuits"
+        }
+      ],
+      "downstream": [
+        {
+          "id": "D06",
+          "weight": 0.2,
+          "mechanism": "shared protein-aggregation biology"
+        }
+      ]
+    },
+    "program_design": {
+      "best_tier": 2,
+      "org_model": "open consortium",
+      "anchor_groups": [
+        "NIA",
+        "Alzheimer's Association",
+        "Lilly/Eisai/Roche"
+      ],
+      "why": "Combination and prevention trials need shared cohorts and data across companies."
+    },
+    "profile": "Alzheimer's disease affects about 7 million Americans. A USC-led study estimates that dementia will cost the United States about $818 billion in 2026, counting unpaid care. Anti-amyloid antibodies were the first treatments to change the course of the disease. Lecanemab and donanemab slow decline by roughly a quarter to a third, but they carry risks of brain swelling and bleeding. Blood-based diagnostic tests are now cleared, which makes screening and enrolment in prevention trials easier. Roche's trontinemab, an antibody built to cross into the brain more efficiently, is in Phase 3. The drug pipeline has also broadened beyond amyloid to inflammation, tau and metabolism. Federal funding is unusually high for one disease. The National Institutes of Health (NIH) spends about $3.8-3.9 billion a year, and Congress added $100 million in fiscal 2026. In 2025, however, up-front multi-year awards cut the number of new grants roughly in half. Industry probably spends more again. The most useful focused investment would be shared prevention-trial cohorts of people with amyloid detected by blood test but no symptoms, testing drug combinations. AI is useful for reading biomarkers and choosing patients for trials, but slow decline means trials last years.",
+    "gaps": "Industry spend modeled; exact FY2025 RCDC split between AD and ADRD not refetched."
+  },
+  {
+    "cluster": "Medicine",
+    "id": "D06",
+    "name": "Parkinson's disease and ALS (amyotrophic lateral sclerosis)",
+    "statement": "Find disease-modifying treatments that stop or reverse progression in Parkinson's disease (PD) and ALS.",
+    "status": {
+      "state": "open",
+      "detail": "No approved disease-modifying drug for sporadic PD. Prasinezumab is moving into Phase 3 after mixed Phase 2b results. Genetic ALS has advances: tofersen for SOD1-ALS and, in December 2026, positive Phase 3 data for ulefnersen in FUS-ALS. Sporadic ALS has no effective therapy.",
+      "date_checked": "2026-12-16",
+      "sources": [
+        "https://www.neurologylive.com/view/ulefnersen-hits-function-survival-end-points-phase-3-fus-als-trial",
+        "https://www.businesswire.com/news/home/20250615017119/en",
+        "https://www.neurologylive.com/view/phase-3-valor-data-further-supports-tofersen-impact-als-disease-progression-survival"
+      ]
+    },
+    "bottleneck": "Experiment, Trials",
+    "year_posed": 1817,
+    "key_us_groups": [
+      {
+        "name": "NINDS (National Institute of Neurological Disorders and Stroke)",
+        "type": "federal program",
+        "role": "main federal funder"
+      },
+      {
+        "name": "Michael J. Fox Foundation",
+        "type": "nonprofit institute",
+        "role": "largest PD philanthropy; biomarker cohorts"
+      },
+      {
+        "name": "Ionis, Biogen, Genentech",
+        "type": "corporate/AI lab",
+        "role": "antisense and antibody drugs"
+      },
+      {
+        "name": "Aligning Science Across Parkinson's (ASAP)",
+        "type": "nonprofit institute",
+        "role": "open-science basic research"
+      }
+    ],
+    "annual_us_spend_musd": {
+      "federal": [
+        450,
+        650
+      ],
+      "corporate": [
+        1500,
+        3000
+      ],
+      "philanthropic": [
+        300,
+        500
+      ],
+      "ai_lab_compute": [
+        0,
+        20
+      ],
+      "total": [
+        2300,
+        4200
+      ],
+      "year": 2025,
+      "kind": "mixed",
+      "confidence": "low",
+      "method": "NIH RCDC PD about $250-300M and ALS about $150-200M (recalled tables), plus DoD ALS program; MJFF and ASAP grants; industry modeled.",
+      "sources": [
+        "https://report.nih.gov/funding/categorical-spending",
+        "https://www.michaeljfox.org/index%2ephp/news/what-we-fund-606m-tools-detect-pd-and-therapies-treat-it"
+      ]
+    },
+    "us_fte_researchers": {
+      "range": [
+        6000,
+        12000
+      ],
+      "confidence": "low",
+      "method": "Spend divided by about $0.35-0.4M per FTE."
+    },
+    "output_signal": {
+      "papers_per_year": [
+        15000,
+        25000
+      ],
+      "source": "Estimate; OpenAlex blocked."
+    },
+    "cost_to_solve_busd": {
+      "low": 15,
+      "central": 50,
+      "high": 150,
+      "reference_class": "Alzheimer's development spend scaled by prevalence; tofersen-type genetic programs at about $1-2B each",
+      "bottom_up": "8,000 FTE x 12 years x $0.4M plus trials",
+      "assumptions": "Solved means halting progression in most sporadic patients."
+    },
+    "p_solve": {
+      "by2035_current": 0.08,
+      "by2050_current": 0.35,
+      "by2035_focused": 0.14,
+      "by2050_focused": 0.45,
+      "focused_means": "Tier 3, $10B over 10 years, unless stated",
+      "basis": "Genetic subtypes are yielding; sporadic disease lacks validated targets."
+    },
+    "value_if_solved": {
+      "usd_billions": [
+        300,
+        800,
+        2000
+      ],
+      "metric": "Avoided costs plus QALYs",
+      "qualitative_only": false,
+      "basis": "PD economic burden about $52B per year (2017, Yang et al.) plus ALS and QALY losses, about $100B per year, capitalized x15 at 20-100%."
+    },
+    "ai_tractability": {
+      "score_0_5": 2,
+      "checkable_automatically": 1,
+      "data_available": 3,
+      "robotic_labs_possible": 3,
+      "instrument_free": 1,
+      "tau_0_1": 0.3,
+      "note": "Antisense design and digital biomarkers suit AI; trials limit pace."
+    },
+    "core_model_params": {
+      "difficulty_researcher_years": {
+        "median": 150000,
+        "p10": 50000,
+        "p90": 500000
+      },
+      "experiment_ceiling_note": "Slow progression in PD needs long trials; ALS has small patient numbers.",
+      "max_speedup_from_ai": 1.8
+    },
+    "dependencies": {
+      "upstream": [
+        {
+          "id": "D04",
+          "weight": 0.2,
+          "mechanism": "aging biology"
+        },
+        {
+          "id": "D11",
+          "weight": 0.2,
+          "mechanism": "drugs for hard targets like alpha-synuclein"
+        }
+      ],
+      "downstream": []
+    },
+    "program_design": {
+      "best_tier": 2,
+      "org_model": "open consortium",
+      "anchor_groups": [
+        "NINDS",
+        "Michael J. Fox Foundation",
+        "ASAP"
+      ],
+      "why": "Biomarker cohorts and genetic stratification are the shared assets; MJFF already shows the model."
+    },
+    "profile": "Parkinson's disease (PD) affects about a million Americans, and amyotrophic lateral sclerosis (ALS) kills most patients within two to five years of diagnosis. Neither has a treatment that stops the underlying disease in typical, non-inherited cases. Progress is clearest where a single gene causes the disease. Tofersen, an antisense drug, slows SOD1-linked ALS. In December 2026 Ionis and Otsuka reported positive Phase 3 results for ulefnersen in FUS-linked ALS, a rare and aggressive form. For PD, a skin and spinal-fluid test for alpha-synuclein now allows earlier diagnosis. Roche's prasinezumab antibody is entering Phase 3 after a Phase 2b trial missed its main goal but hinted at slower progression. Federal funding through the National Institutes of Health (NIH) is several hundred million dollars a year, with the Department of Defense adding ALS money. Philanthropy matters more here than for most diseases. The Michael J. Fox Foundation funds hundreds of millions of dollars a year in research and biomarker cohorts, and Aligning Science Across Parkinson's supports open basic science. A focused program would extend this model by stratifying patients by genetics and biomarkers, then running platform trials. AI can design antisense drugs and track progression from wearable sensors, but trial length still limits progress.",
+    "gaps": "RCDC PD and ALS figures are recalled, not refetched; MJFF annual total not confirmed for 2025."
+  },
+  {
+    "cluster": "Medicine",
+    "id": "D07",
+    "name": "Autoimmunity (restoring immune tolerance: type 1 diabetes, lupus, MS)",
+    "statement": "Reset the immune system to induce lasting drug-free remission in autoimmune diseases such as lupus, multiple sclerosis (MS) and type 1 diabetes (T1D).",
+    "status": {
+      "state": "partial progress",
+      "detail": "CD19 CAR-T (chimeric antigen receptor T-cell) therapy has produced drug-free lupus remissions lasting two years or more, and pooled 2026 data show large improvements; allogeneic and in vivo CAR-T are in trials. Vertex's zimislecel stem-cell islets made most T1D patients insulin-independent in Phase 3.",
+      "date_checked": "2026-12-16",
+      "sources": [
+        "https://www.healio.com/news/rheumatology/20261118/pooled-car-tcell-data-show-extraordinary-improvement-in-lupus-disease-activity",
+        "https://www.umassmed.edu/news/articles/2026/09/two-years-later-car-t-cell-therapy-shows-promise-for-life-without-lupus-flares",
+        "https://www.managedhealthcareexecutive.com/view/phase-3-trial-of-vertex-s-islet-cell-therapy-for-type-1-diabetes-in-under-way"
+      ]
+    },
+    "bottleneck": "Experiment, Trials",
+    "year_posed": 1960,
+    "key_us_groups": [
+      {
+        "name": "NIAID and NIDDK, Immune Tolerance Network",
+        "type": "federal program",
+        "role": "tolerance research and trials"
+      },
+      {
+        "name": "Kyverna, Cabaletta Bio, Vertex, Sana",
+        "type": "startup",
+        "role": "CAR-T and cell therapy for autoimmunity and T1D"
+      },
+      {
+        "name": "Breakthrough T1D, Helmsley Charitable Trust",
+        "type": "nonprofit institute",
+        "role": "T1D research funding"
+      }
+    ],
+    "annual_us_spend_musd": {
+      "federal": [
+        1200,
+        1700
+      ],
+      "corporate": [
+        3000,
+        6000
+      ],
+      "philanthropic": [
+        250,
+        450
+      ],
+      "ai_lab_compute": [
+        0,
+        20
+      ],
+      "total": [
+        4500,
+        8200
+      ],
+      "year": 2025,
+      "kind": "mixed",
+      "confidence": "low",
+      "method": "NIH RCDC autoimmune disease about $1.1-1.2B plus T1D (incl. Special Diabetes Program) overlap; industry tolerance and cell-therapy spend modeled (excludes chronic immunosuppressants).",
+      "sources": [
+        "https://report.nih.gov/funding/categorical-spending"
+      ]
+    },
+    "us_fte_researchers": {
+      "range": [
+        10000,
+        20000
+      ],
+      "confidence": "low",
+      "method": "Spend divided by about $0.4M per FTE."
+    },
+    "output_signal": {
+      "papers_per_year": [
+        20000,
+        40000
+      ],
+      "source": "Estimate; OpenAlex blocked."
+    },
+    "cost_to_solve_busd": {
+      "low": 15,
+      "central": 40,
+      "high": 120,
+      "reference_class": "CAR-T oncology development (about $1-3B per product) times several diseases plus T1D cell replacement",
+      "bottom_up": "10,000 FTE x 10 years x $0.4M",
+      "assumptions": "Solved means durable tolerance for the three diseases, with safe, scalable therapy."
+    },
+    "p_solve": {
+      "by2035_current": 0.15,
+      "by2050_current": 0.5,
+      "by2035_focused": 0.25,
+      "by2050_focused": 0.6,
+      "focused_means": "Tier 3, $10B over 10 years, unless stated",
+      "basis": "Immune reset is shown in principle; challenge is making it safe and cheap enough for broad use."
+    },
+    "value_if_solved": {
+      "usd_billions": [
+        500,
+        1500,
+        4000
+      ],
+      "metric": "Avoided costs plus QALYs",
+      "qualitative_only": false,
+      "basis": "Autoimmune disease direct costs often cited above $100B per year in the US; capitalized x15 at 30-100%."
+    },
+    "ai_tractability": {
+      "score_0_5": 3,
+      "checkable_automatically": 2,
+      "data_available": 3,
+      "robotic_labs_possible": 3,
+      "instrument_free": 2,
+      "tau_0_1": 0.35,
+      "note": "Immune receptor modeling and cell engineering suit AI; durability requires years of follow-up."
+    },
+    "core_model_params": {
+      "difficulty_researcher_years": {
+        "median": 100000,
+        "p10": 30000,
+        "p90": 400000
+      },
+      "experiment_ceiling_note": "Durability of remission needs multi-year follow-up; manufacturing scale-up.",
+      "max_speedup_from_ai": 2.0
+    },
+    "dependencies": {
+      "upstream": [
+        {
+          "id": "L06",
+          "weight": 0.4,
+          "mechanism": "predicting immune recognition"
+        },
+        {
+          "id": "D14",
+          "weight": 0.2,
+          "mechanism": "cell replacement for T1D"
+        }
+      ],
+      "downstream": []
+    },
+    "program_design": {
+      "best_tier": 2,
+      "org_model": "ARPA-style",
+      "anchor_groups": [
+        "Immune Tolerance Network",
+        "Breakthrough T1D",
+        "Kyverna/Cabaletta/Vertex"
+      ],
+      "why": "Clear milestones (drug-free remission) and a need to make cell therapy cheap and in vivo."
+    },
+    "profile": "Autoimmune diseases, in which the immune system attacks the body's own tissues, affect tens of millions of Americans. Most patients need lifelong immunosuppressive drugs. The goal is to restore immune tolerance so that the disease goes into lasting remission without ongoing treatment. Since 2021, CAR-T (chimeric antigen receptor T-cell) therapy has done this for some patients. Engineered immune cells wipe out B cells, and the immune system appears to reset. In 2026, pooled data and two-year follow-up showed drug-free lupus remissions in most treated patients. Companies are now testing donor-derived cells and in vivo CAR-T, which reprograms cells inside the body, to cut cost and risk. In type 1 diabetes (T1D), Vertex's lab-grown islet cells have freed most trial patients from insulin injections, though they still need immunosuppression. National Institutes of Health (NIH) spending on autoimmune disease is about $1.1-1.7 billion a year. Industry investment is several times larger, and Breakthrough T1D and the Helmsley Charitable Trust fund T1D research. A focused program should aim at a one-time, outpatient, affordable immune reset and at islet cells that do not need immunosuppression. AI can help engineer immune receptors and cells, but proving remissions last takes years.",
+    "gaps": "RCDC autoimmune, lupus, MS and T1D figures recalled, not refetched; zimislecel regulatory status in late 2026 not confirmed."
+  },
+  {
+    "cluster": "Medicine",
+    "id": "D08",
+    "name": "Antimicrobial resistance (AMR)",
+    "statement": "Keep bacterial infections treatable by producing new antibiotic classes and alternatives faster than resistance spreads, with a working market model.",
+    "status": {
+      "state": "open",
+      "detail": "New approvals are rare: two oral gonorrhea antibiotics (zoliflodacin, gepotidacin) were approved by late 2025. The pipeline for Gram-negative bacteria remains thin. The PASTEUR Act ($6B subscription-style pull incentive) was reintroduced in 2026 and has not passed.",
+      "date_checked": "2026-12-16",
+      "sources": [
+        "https://www.cidrap.umn.edu/antimicrobial-stewardship/fda-approves-2-new-oral-gonorrhea-antibiotics",
+        "https://www.bennet.senate.gov/wp-content/uploads/2026/06/20260628-PASTEUR-Summary-1.pdf",
+        "https://www.govinfo.gov/content/pkg/BILLS-119s4875is/xhtml/BILLS-119s4875is.html"
+      ]
+    },
+    "bottleneck": "Experiment, Economics",
+    "year_posed": 1945,
+    "key_us_groups": [
+      {
+        "name": "NIAID (National Institute of Allergy and Infectious Diseases)",
+        "type": "federal program",
+        "role": "basic AMR research and trials networks"
+      },
+      {
+        "name": "BARDA and CARB-X",
+        "type": "federal program",
+        "role": "push funding for antibiotic development"
+      },
+      {
+        "name": "CDC Antimicrobial Resistance Solutions Initiative",
+        "type": "federal program",
+        "role": "surveillance and prevention"
+      },
+      {
+        "name": "MIT and Broad Institute (Collins lab)",
+        "type": "university",
+        "role": "AI-discovered antibiotics"
+      }
+    ],
+    "annual_us_spend_musd": {
+      "federal": [
+        800,
+        1200
+      ],
+      "corporate": [
+        400,
+        900
+      ],
+      "philanthropic": [
+        20,
+        80
+      ],
+      "ai_lab_compute": [
+        0,
+        20
+      ],
+      "total": [
+        1200,
+        2200
+      ],
+      "year": 2025,
+      "kind": "mixed",
+      "confidence": "low",
+      "method": "NIH RCDC AMR about $550-600M (recalled; ASM asks $608M for NIAID AMR in FY2027) plus BARDA antimicrobials and CARB-X US share, plus CDC ARSI research share; corporate modeled.",
+      "sources": [
+        "https://report.nih.gov/funding/categorical-spending",
+        "https://asm.org/articles/policy/2026/march/asm-requests-increased-fy27-nih-and-cdc-funding",
+        "https://carb-x.org/carb-x-news/carb-x-releases-2025-annual-report-highlighting-portfolio-momentum-and-new-funding/"
+      ]
+    },
+    "us_fte_researchers": {
+      "range": [
+        3000,
+        6000
+      ],
+      "confidence": "low",
+      "method": "Spend divided by about $0.35M per FTE."
+    },
+    "output_signal": {
+      "papers_per_year": [
+        15000,
+        30000
+      ],
+      "source": "Estimate; OpenAlex blocked."
+    },
+    "cost_to_solve_busd": {
+      "low": 10,
+      "central": 25,
+      "high": 60,
+      "reference_class": "PASTEUR Act $6B pull incentive plus BARDA's more than $2.7B since 2010 for antimicrobials",
+      "bottom_up": "Pull incentives for 10-15 new drugs at $1-3B each plus research",
+      "assumptions": "Solved means a sustainable pipeline of new classes; resistance is never permanently beaten."
+    },
+    "p_solve": {
+      "by2035_current": 0.05,
+      "by2050_current": 0.2,
+      "by2035_focused": 0.25,
+      "by2050_focused": 0.5,
+      "focused_means": "Tier 3, $10B over 10 years, used mainly as pull incentives",
+      "basis": "Main barrier is market failure, not science; money fixes much of it."
+    },
+    "value_if_solved": {
+      "usd_billions": [
+        300,
+        1000,
+        5000
+      ],
+      "metric": "VSL lives plus avoided treatment costs",
+      "qualitative_only": false,
+      "basis": "CDC: 2.8M resistant infections and 35k deaths per year; 35k x $14.2M VSL is about $500B per year; plus $4.6B treatment costs; high case covers future growth in resistance."
+    },
+    "ai_tractability": {
+      "score_0_5": 4,
+      "checkable_automatically": 3,
+      "data_available": 3,
+      "robotic_labs_possible": 4,
+      "instrument_free": 3,
+      "tau_0_1": 0.5,
+      "note": "AI-guided discovery (halicin, abaucin) and robotic assays work well; clinical trials and economics remain."
+    },
+    "core_model_params": {
+      "difficulty_researcher_years": {
+        "median": 40000,
+        "p10": 15000,
+        "p90": 150000
+      },
+      "experiment_ceiling_note": "Clinical trials and the market model, not discovery, set the pace.",
+      "max_speedup_from_ai": 3.0
+    },
+    "dependencies": {
+      "upstream": [
+        {
+          "id": "D11",
+          "weight": 0.2,
+          "mechanism": "protein and drug design"
+        },
+        {
+          "id": "L07",
+          "weight": 0.1,
+          "mechanism": "microbiome-sparing therapy"
+        }
+      ],
+      "downstream": [
+        {
+          "id": "D16",
+          "weight": 0.2,
+          "mechanism": "secondary bacterial infections in pandemics"
+        }
+      ]
+    },
+    "program_design": {
+      "best_tier": 2,
+      "org_model": "prize",
+      "anchor_groups": [
+        "BARDA",
+        "CARB-X",
+        "NIAID"
+      ],
+      "why": "A pull incentive (like PASTEUR) addresses the market failure that blocks development."
+    },
+    "profile": "Antimicrobial resistance (AMR) means bacteria evolve to survive the drugs used against them. The Centers for Disease Control and Prevention (CDC) counts more than 2.8 million resistant infections and over 35,000 deaths a year in the United States, and global studies suggest the toll is higher and rising. The science of finding new antibiotics is advancing. AI-guided screening at MIT and the Broad Institute has found new compound classes, and two new oral drugs for drug-resistant gonorrhea were approved by late 2025. The main obstacle is economic. New antibiotics are held in reserve to slow resistance, so they sell poorly, and several developers have gone bankrupt. Federal push funding includes about $550-600 million a year at the National Institutes of Health (NIH), Biomedical Advanced Research and Development Authority (BARDA) programs, and the CARB-X accelerator. The PASTEUR Act, reintroduced in 2026, would pay $75-300 million a year per qualifying drug from a $6 billion pool, but it has not passed. A focused $10 billion program would work best mostly as pull incentives, paired with funding for trial networks. AI has more traction here than in most medical problems because discovery can be done by computers and robots. Trials and market design still limit progress.",
+    "gaps": "RCDC AMR figure recalled not refetched; IHME US attributable deaths not retrieved; corporate spend modeled."
+  }
+]

@@ -1,0 +1,563 @@
+[
+{
+  "id": "L01",
+  "name": "Origin of life (abiogenesis)",
+  "statement": "Find a demonstrated chemical route from plausible geochemistry to a self-replicating, evolving cell-like system, and measure its rate.",
+  "cluster": "Life sciences",
+  "status": {
+    "state": "open",
+    "detail": "No continuous route from geochemistry to a self-replicating, evolving system has been demonstrated. The strongest 2026 step is a small polymerase ribozyme reported (MRC Laboratory of Molecular Biology, UK) that can synthesize both itself and its complementary strand, the closest approach yet to RNA self-replication, but it still needs activated substrates supplied by the experimenter and has error rates far above what open-ended evolution requires. NASA's draft Decadal Astrobiology Research and Exploration Strategy (DARES, June 2026) still lists prebiotic chemistry to origin of life, and the gap between the origin of life and the last universal common ancestor (LUCA), as unsolved research areas and asks for more dedicated origins-of-life funding.",
+    "date_checked": "2026-12-16",
+    "sources": [
+      "https://astrobiology.com/2026/02/16/a-small-polymerase-ribozyme-that-can-synthesize-itself-and-its-complementary-strand/",
+      "https://mrclmb.ac.uk/?p=14716",
+      "https://assets.science.nasa.gov/content/dam/science/psd/astrobiology/for-researchers/dares/NASA-DARES_draft-strategy_02June2026.pdf"
+    ]
+  },
+  "bottleneck": "Experiment",
+  "year_posed": 1924,
+  "key_us_groups": [
+    {"name": "NASA Astrobiology Program (Exobiology; Interdisciplinary Consortia for Astrobiology Research, ICAR)", "type": "federal program", "role": "main federal funder of US origins-of-life chemistry and its planetary context"},
+    {"name": "Scripps Research (Joyce, Krishnamurthy) and The Salk Institute", "type": "nonprofit institute", "role": "ribozyme evolution and nonenzymatic replication chemistry"},
+    {"name": "Harvard University / Howard Hughes Medical Institute (Szostak-lineage protocell groups, now University of Chicago)", "type": "university", "role": "protocell membranes and nonenzymatic RNA copying"},
+    {"name": "Georgia Institute of Technology Center for Chemical Evolution and NSF Understanding the Rules of Life (URoL) awardees", "type": "university", "role": "prebiotic polymer and systems chemistry"},
+    {"name": "Simons Collaboration on the Origins of Life (SCOL)", "type": "nonprofit institute", "role": "largest private US-anchored origins program; page now reads in the past tense, suggesting it has wound down"},
+    {"name": "Blue Marble Space Institute of Science, Carnegie Science, and the Earth-Life Science network", "type": "nonprofit institute", "role": "geochemical and planetary-context modeling"}
+  ],
+  "annual_us_spend_musd": {
+    "federal": [40, 95],
+    "corporate": [0, 5],
+    "philanthropic": [5, 20],
+    "ai_lab_compute": [0, 3],
+    "total": [45, 120],
+    "year": 2025,
+    "kind": "modeled",
+    "confidence": "low",
+    "method": "NASA Astrobiology (Exobiology plus the ICAR consortia and the origins share of planetary Research and Analysis) plus NSF chemistry/URoL plus a modest NIH slice; philanthropy from SCOL-scale collaborations; no line item exists, so this is a reconstruction. FY2025 planetary Research and Analysis was underspent by more than 50 percent per Freedom of Information Act documents, which pushes the realized figure toward the low end.",
+    "sources": [
+      "https://science.nasa.gov/astrobiology/researchers/funded-research/icar",
+      "https://nasawatch.com/2026/09/28/fy-2025-nasa-planetary-research-and-analysis-funding-cut-by-more-than-50/",
+      "https://www.simonsfoundation.org/collaborations/simons-collaboration-on-the-origins-of-life/"
+    ]
+  },
+  "us_fte_researchers": {"range": [300, 900], "confidence": "low", "method": "US-authored origins papers in 2025 (1,048 in OpenAlex) divided by 1.5-3 papers per researcher-year, cross-checked against roughly 25 SCOL principal investigators plus NASA-funded teams."},
+  "output_signal": {"papers_per_year": [900, 1200], "source": "OpenAlex: works 2025 matching \"origin of life\" OR abiogenesis OR \"prebiotic chemistry\", authorships.countries=US, 1,048 of 5,176 worldwide (api.openalex.org, checked 2026-12-16)"},
+  "cost_to_solve_busd": {
+    "low": 3.0,
+    "central": 9.0,
+    "high": 30.0,
+    "reference_class": "Human Genome Project (about $2.7B nominal 1990-2003, roughly $5B in 2026 dollars, approx. CPI-adjusted) plus a decade of a dedicated instrument-and-automation center",
+    "bottom_up": "1,500 researchers x 20 years x $400k fully loaded = $12B, less if automated chemistry cuts the people needed; plus about $1B of robotic prebiotic-chemistry facilities and planetary sample analysis.",
+    "assumptions": "Success defined as one demonstrated, reproducible route from geochemically plausible starting materials to a self-replicating, evolving system, with a rate estimate; not a proof that this was the historical route."
+  },
+  "p_solve": {"by2035_current": 0.05, "by2050_current": 0.20, "by2035_focused": 0.12, "by2050_focused": 0.45, "focused_means": "Tier 3, $10B over 10 years, unless stated", "basis": "A century of effort with slow but real convergence (self-copying ribozymes, nonenzymatic copying, prebiotic nucleotide routes); the binding constraint is wet-lab search over long reaction sequences, which automation can widen but not collapse."},
+  "value_if_solved": {"usd_billions": [10, 60, 300], "metric": "option value plus willingness to pay revealed by public science budgets, plus the downstream value of designed life and biosignature targeting", "qualitative_only": true, "basis": "No market for the answer itself; lower bound anchored on decades of NASA astrobiology and planetary life-detection spending, with option value through synthetic life (L08) and life detection (E07)."},
+  "ai_tractability": {"score_0_5": 2, "checkable_automatically": 1, "data_available": 2, "robotic_labs_possible": 4, "instrument_free": 3, "tau_0_1": 0.35, "note": "AI can propose and triage reaction networks and read the mass-spectrometry output, but the answer is decided by multi-year wet chemistry; closed-loop robotic chemistry is the main lever."},
+  "core_model_params": {"difficulty_researcher_years": {"median": 30000, "p10": 8000, "p90": 120000}, "experiment_ceiling_note": "Long serial chemistry: prebiotic reaction sequences, geological-condition reactors, directed-evolution rounds and analytical chemistry run on wall-clock weeks to months each, and the plausibility of a route depends on planetary data that arrive with missions.", "max_speedup_from_ai": 2.5},
+  "dependencies": {
+    "upstream": [
+      {"id": "L04", "weight": 0.15, "mechanism": "Reaction-network theory says which autocatalytic and oscillatory chemistries are possible at all, pruning the search space."},
+      {"id": "C05", "weight": 0.2, "mechanism": "General-purpose robotics makes closed-loop prebiotic chemistry run thousands of conditions in parallel."},
+      {"id": "C06", "weight": 0.2, "mechanism": "Reliable automated science turns the combinatorial chemistry search from a career into a campaign."}
+    ],
+    "downstream": [
+      {"id": "E07", "weight": 0.45, "mechanism": "A known pathway and its rate convert the Drake-equation term for life arising into a measurable number and tell telescopes which biosignatures to seek."},
+      {"id": "L08", "weight": 0.35, "mechanism": "The same chemistry run forward in the lab is a route to bottom-up synthetic life."},
+      {"id": "L05", "weight": 0.1, "mechanism": "A minimal self-sustaining chemical system defines the simplest thing a whole-cell simulation must reproduce."}
+    ]
+  },
+  "program_design": {"best_tier": 2, "org_model": "ARPA-style", "anchor_groups": ["NASA Astrobiology Program", "Scripps Research", "University of Chicago", "Georgia Institute of Technology Center for Chemical Evolution", "Simons Foundation"], "why": "The field is a search problem over chemistry; an ARPA-style program with milestone-gated robotic chemistry centers buys more than more single-investigator grants, and $1B over 10 years saturates the available wet-lab throughput before $10B does."},
+  "profile": "Abiogenesis asks how non-living chemistry became a self-replicating, evolving system, and how often that happens. In December 2026 no continuous route has been demonstrated. The year's headline result, from the UK's MRC Laboratory of Molecular Biology, is a small polymerase ribozyme (an RNA enzyme) that can synthesize both itself and its complementary strand, the closest approach yet to RNA self-replication; it still depends on activated building blocks supplied by the experimenter and copies too inaccurately for open-ended evolution. NASA's draft Decadal Astrobiology Research and Exploration Strategy (DARES, June 2026) restates prebiotic chemistry and the gap to the last universal common ancestor (LUCA) as open, and asks for more dedicated origins-of-life money. US work runs on roughly $45-120 million a year: NASA's Exobiology program and Interdisciplinary Consortia for Astrobiology Research (ICAR), National Science Foundation (NSF) chemistry and Understanding the Rules of Life awards, and private collaborations such as the Simons Collaboration on the Origins of Life, whose public page now reads in the past tense. A Freedom of Information Act review found NASA underspent planetary research funds by over half in FY2025, so realized spending is probably near the bottom of that range. A focused effort would be ARPA-style: two or three robotic prebiotic-chemistry centers running closed-loop reaction searches, a shared analytical pipeline, and milestone gates on self-replication fidelity, at $1-2 billion over a decade. Artificial intelligence (AI) helps at the proposal and analysis end and can drive automated labs, but the answer is still decided by slow wet chemistry, so expect roughly a two- to three-fold speedup, not a hundred-fold.",
+  "gaps": "Could not get a dollar figure for the NASA Astrobiology Program or Exobiology line (NIH RePORTER and OpenAlex APIs were blocked by this session's network policy; NASA budget documents were not read), nor SCOL's total award size or whether it formally ended. No separate estimate of origins-relevant spending inside NSF or DOE."
+},
+{
+  "id": "L02",
+  "name": "Genotype-phenotype map and morphogenesis",
+  "statement": "Predict an organism's form and traits from its genome, including how a body plan self-organizes during development.",
+  "cluster": "Life sciences",
+  "status": {
+    "state": "open",
+    "detail": "Prediction from sequence to organism-level form remains out of reach. Progress in 2025-2026 is in narrow, data-rich slices: deep-learning models that predict Drosophila (fruit fly) morphogenesis from imaging data (MIT, Dec 2025), AI models of cell-cell communication (MIT, Oct 2026), and perturbation-response models from the Arc Institute Virtual Cell Challenge. Regulatory-variant-to-function consortia (NHGRI's Impact of Genomic Variation on Function) are building the data layer, but the mapping from genotype to multicellular form is not predictive outside trained conditions.",
+    "date_checked": "2026-12-16",
+    "sources": [
+      "https://news.mit.edu/2025/deep-learning-model-predicts-how-fruit-flies-form-1215",
+      "https://news.mit.edu/2026/ai-model-decodes-language-cells-use-communicate-1015",
+      "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up"
+    ]
+  },
+  "bottleneck": "Data, Experiment",
+  "year_posed": 1952,
+  "key_us_groups": [
+    {"name": "Allen Institute for Cell Science", "type": "nonprofit institute", "role": "quantitative cell and tissue imaging at scale"},
+    {"name": "Chan Zuckerberg Initiative / CZ Biohub", "type": "nonprofit institute", "role": "cell atlases and imaging foundation models"},
+    {"name": "Arc Institute", "type": "nonprofit institute", "role": "virtual-cell and perturbation-prediction models"},
+    {"name": "National Human Genome Research Institute (NHGRI), including the Impact of Genomic Variation on Function consortium", "type": "federal program", "role": "variant-to-function data at genome scale"},
+    {"name": "Broad Institute", "type": "nonprofit institute", "role": "perturbation screens and functional genomics"},
+    {"name": "Massachusetts Institute of Technology, Harvard, Stanford, University of California campuses (developmental biology and biophysics labs)", "type": "university", "role": "morphogenesis mechanics and embryo imaging"}
+  ],
+  "annual_us_spend_musd": {
+    "federal": [700, 1800],
+    "corporate": [100, 400],
+    "philanthropic": [150, 400],
+    "ai_lab_compute": [20, 120],
+    "total": [1000, 2600],
+    "year": 2025,
+    "kind": "modeled",
+    "confidence": "low",
+    "method": "Share of NIGMS developmental and cell biology, NICHD, NHGRI functional-genomics and NSF biology grants judged to target the genotype-to-form mapping, plus Allen/CZI/Arc program budgets and a slice of agricultural and plant-breeding genomics; NIH does not publish a category for this and NIH RePORTER was unreachable from this session.",
+    "sources": ["https://report.nih.gov/funding/categorical-spending", "https://arcinstitute.org/virtual-cell-initiative"]
+  },
+  "us_fte_researchers": {"range": [4000, 12000], "confidence": "low", "method": "Developmental biology, functional genomics and quantitative-imaging labs scaled from federal spend at about $250k per researcher-year."},
+  "output_signal": {"papers_per_year": [4000, 9000], "source": "Estimate; the OpenAlex query for morphogenesis and genotype-phenotype was rate-limited before it returned, so this is scaled from neighboring queries."},
+  "cost_to_solve_busd": {
+    "low": 10.0,
+    "central": 35.0,
+    "high": 120.0,
+    "reference_class": "Human Genome Project plus the BRAIN Initiative; a data-generation problem with a theory gap on top",
+    "bottom_up": "8,000 researchers x 20 years x $300k = $48B, plus roughly $5B of imaging, perturbation and organoid facilities.",
+    "assumptions": "Success means predicting, for a chosen model organism, adult form and major trait changes from sequence plus environment, with quantitative accuracy and transfer to at least one other species."
+  },
+  "p_solve": {"by2035_current": 0.05, "by2050_current": 0.30, "by2035_focused": 0.15, "by2050_focused": 0.55, "focused_means": "Tier 3, $10B over 10 years, unless stated", "basis": "Data-rich and AI-friendly, but each prediction has to be checked against a living embryo, and generalization across species has repeatedly failed; the 2035 bar is set by that validation cycle."},
+  "value_if_solved": {"usd_billions": [200, 900, 3000], "metric": "QALYs at $100k-150k from developmental and congenital disease, plus crop-design market value and regenerative-medicine enablement", "qualitative_only": false, "basis": "Congenital anomalies and developmental disorders affect roughly 3 percent of US births; adding crop design and organ engineering (D14) gives the upper range. Modeled, not measured."},
+  "ai_tractability": {"score_0_5": 3, "checkable_automatically": 3, "data_available": 3, "robotic_labs_possible": 3, "instrument_free": 3, "tau_0_1": 0.55, "note": "Imaging and perturbation data are abundant and benchmarks exist (Virtual Cell Challenge), but embryos develop on their own clock and cross-species transfer must be shown in vivo."},
+  "core_model_params": {"difficulty_researcher_years": {"median": 150000, "p10": 40000, "p90": 500000}, "experiment_ceiling_note": "Embryo and organoid development takes days to months per run; germline and multi-generation experiments take years; whole-organism phenotyping cannot be compressed by compute.", "max_speedup_from_ai": 4.0},
+  "dependencies": {
+    "upstream": [
+      {"id": "L05", "weight": 0.2, "mechanism": "A working single-cell simulation is the unit a tissue model is built from."},
+      {"id": "L03", "weight": 0.2, "mechanism": "Signaling networks are the machinery that patterns tissue; knowing them constrains morphogenesis models."},
+      {"id": "C06", "weight": 0.2, "mechanism": "Automated labs run the perturbation-and-imaging cycle that validates each predicted map."}
+    ],
+    "downstream": [
+      {"id": "D14", "weight": 0.45, "mechanism": "Specifying a body plan or tissue from the genome is what organ growth and replacement needs."},
+      {"id": "D04", "weight": 0.15, "mechanism": "Developmental programs set the baseline that aging degrades, and rejuvenation borrows from them."},
+      {"id": "D11", "weight": 0.1, "mechanism": "Trait-level prediction sharpens target selection for hard-to-drug developmental pathways."}
+    ]
+  },
+  "program_design": {"best_tier": 3, "org_model": "national initiative", "anchor_groups": ["Allen Institute for Cell Science", "Chan Zuckerberg Initiative", "Arc Institute", "Broad Institute", "NHGRI"], "why": "The binding constraint is coordinated, standardized data at scale across species, which only a national initiative with shared platforms and mandated data release produces."},
+  "profile": "The genotype-phenotype map asks how a genome specifies an organism: its shape, tissues and traits. Morphogenesis is the hardest part, because form is self-organized by cells reading mechanical and chemical cues rather than written down anywhere in the sequence. In December 2026 the field predicts well only inside narrow, well-measured slices. Deep-learning models now predict fruit-fly (Drosophila) tissue movements from imaging (Massachusetts Institute of Technology, December 2025), AI models interpret cell-cell communication (MIT, October 2026), and the Arc Institute's Virtual Cell Challenge has turned single-cell perturbation response into a benchmarked prediction task. None of this yet maps a genome to a body. US spending is roughly $1.0-2.6 billion a year, almost all of it federal: National Institute of General Medical Sciences and National Institute of Child Health and Human Development developmental biology, National Human Genome Research Institute variant-to-function consortia, and National Science Foundation biology, plus the Allen Institute, Chan Zuckerberg Initiative and Arc Institute on the private side. No agency publishes a budget line for this problem, so the figure is modeled. A focused effort is a Tier 3 national initiative: standardized embryo and organoid imaging at scale across several species, pooled perturbation screens, and a shared predictive model with public benchmarks. AI helps a lot here, maybe a four-fold speedup, because the data are digital and the predictions are scorable; the ceiling is that every claimed map still has to be tested in a living embryo that develops on its own schedule.",
+  "gaps": "No measured spend: NIH RePORTER was blocked, so no classified-award total, and the OpenAlex paper count for morphogenesis was rate-limited. No figure for the Impact of Genomic Variation on Function consortium's award size, nor for private plant-breeding genomics."
+},
+{
+  "id": "L03",
+  "name": "Kinome and signaling networks",
+  "statement": "Map and predict the behavior of the full human kinase-phosphatase signaling network: which kinase acts on which substrate, in which cell state, and what the network does as a dynamical system.",
+  "cluster": "Life sciences",
+  "status": {
+    "state": "partial progress",
+    "detail": "Substrate specificity for most of the roughly 520 human protein kinases has been charted (the serine/threonine and tyrosine kinase substrate atlases, 2023-2024), and about 80-90 small-molecule kinase inhibitors are FDA-approved, so the parts list and some drugs exist. What is missing is predictive network dynamics: given a cell state and a perturbation, what the network does. NCATS's Illuminating the Druggable Genome program, which targeted understudied kinases, has now reached the end of its decade and reports a foundation rather than a finished map; a third of the kinome is still understudied. On the theory side, 2026 brought exact results on when phosphorylation cascades can oscillate: the two-site cycle cannot undergo a Hopf bifurcation under mass-action kinetics (Vassena, arXiv:2608.27081), and a certified supercritical Hopf bifurcation has been exhibited for the three-site cycle in AI-produced, computer-certified work (federicolarumbe/multisite-phosphorylation-hopf-certified), which also independently verifies the two-site theorem in exact integer arithmetic. Neither has been peer reviewed.",
+    "date_checked": "2026-12-16",
+    "sources": [
+      "https://ncats.nih.gov/news-events/news/a-decade-long-program-investigating-understudied-proteins-builds-a-foundation-for-the-future",
+      "https://news.mit.edu/2023/protein-kinases-atlas-0111",
+      "https://github.com/federicolarumbe/multisite-phosphorylation-hopf-certified",
+      "https://arxiv.org/pdf/2608.27081",
+      "https://oncodaily.com/insight/85-fda-approved-drugs-330730"
+    ]
+  },
+  "bottleneck": "Data, Experiment",
+  "year_posed": 1992,
+  "key_us_groups": [
+    {"name": "National Cancer Institute and National Institute of General Medical Sciences", "type": "federal program", "role": "largest funders of kinase and signaling biology"},
+    {"name": "NCATS Illuminating the Druggable Genome (IDG) and the Dark Kinase Knowledgebase (University of North Carolina, University of Miami)", "type": "federal program", "role": "understudied-kinome annotation and reagents; decade-long program now concluded"},
+    {"name": "Massachusetts Institute of Technology / Harvard (Cantley-lineage and Yaffe labs)", "type": "university", "role": "kinase substrate atlases and phosphoproteomic network analysis"},
+    {"name": "Broad Institute and the NIH Library of Integrated Network-Based Cellular Signatures (LINCS) centers", "type": "nonprofit institute", "role": "perturbation signatures across cell lines"},
+    {"name": "Pfizer, Eli Lilly, Genentech/Roche, Novartis US, Bristol Myers Squibb and kinase-focused biotechs", "type": "corporate/AI lab", "role": "kinase inhibitor discovery and clinical development; the money that actually probes the network"},
+    {"name": "Arc Institute, Chan Zuckerberg Initiative, Recursion and Insitro", "type": "corporate/AI lab", "role": "perturbation-response models that treat signaling as a learnable function"},
+    {"name": "Independent certified-dynamics work (F. Larumbe, with an AI agent)", "type": "startup", "role": "exact certificates for Hopf bifurcations in multisite phosphorylation cycles"}
+  ],
+  "annual_us_spend_musd": {
+    "federal": [1200, 3000],
+    "corporate": [4000, 12000],
+    "philanthropic": [100, 400],
+    "ai_lab_compute": [50, 300],
+    "total": [5400, 15700],
+    "year": 2025,
+    "kind": "modeled",
+    "confidence": "low",
+    "method": "Federal from the kinase/signaling share of NCI and NIGMS extramural grants (NIH RePORTER was unreachable from this session, so this is scaled from program size rather than counted); corporate from kinase-inhibitor pipeline R&D, which is a large fraction of oncology discovery spend given roughly 80-90 approved kinase drugs; philanthropic from cancer foundations and institute programs.",
+    "sources": [
+      "https://report.nih.gov/funding/categorical-spending",
+      "https://oncodaily.com/insight/85-fda-approved-drugs-330730",
+      "https://commonfund.nih.gov/lincs"
+    ]
+  },
+  "us_fte_researchers": {"range": [6000, 20000], "confidence": "low", "method": "Academic signaling labs plus industrial kinase discovery teams, scaled at $300-400k per researcher-year on the modeled spend."},
+  "output_signal": {"papers_per_year": [600, 5000], "source": "OpenAlex: 660 US-authored works in 2025 for kinome OR \"kinase signaling network\" OR phosphoproteomics (660 of 2,820 worldwide); the broader \"signaling network\" literature is several thousand US papers a year (api.openalex.org, checked 2026-12-16)"},
+  "cost_to_solve_busd": {
+    "low": 8.0,
+    "central": 25.0,
+    "high": 80.0,
+    "reference_class": "Human Genome Project for the measurement layer plus the BRAIN Initiative for the dynamics layer",
+    "bottom_up": "5,000 researchers x 15 years x $350k = $26B, plus roughly $3B of phosphoproteomics, chemical-probe and automated perturbation infrastructure.",
+    "assumptions": "Success means a model that predicts, for a given human cell type and perturbation, the signaling and phenotypic response well enough to pick drug targets and combinations prospectively, validated out of distribution."
+  },
+  "p_solve": {"by2035_current": 0.10, "by2050_current": 0.40, "by2035_focused": 0.28, "by2050_focused": 0.70, "focused_means": "Tier 3, $10B over 10 years, unless stated", "basis": "The parts list is largely done and perturbation data scale well, so this is the most AI-amenable experiment-bound problem in the cluster; the obstacle is that cell-state dependence forces measurement in many contexts."},
+  "value_if_solved": {"usd_billions": [500, 1500, 4000], "metric": "QALYs at $100k-150k and value of a statistical life at $14.2M (2025) across cancers, autoimmune, metabolic and neurodegenerative disease, plus kinase-drug market value", "qualitative_only": false, "basis": "Murphy and Topel valued a permanent 1 percent cut in US cancer mortality at roughly $500B (approximate, to verify); network-level target selection plausibly affects several such increments across disease areas."},
+  "ai_tractability": {"score_0_5": 4, "checkable_automatically": 3, "data_available": 4, "robotic_labs_possible": 4, "instrument_free": 4, "tau_0_1": 0.65, "note": "Perturbation-response prediction is a scorable benchmark, high-throughput phosphoproteomics is automatable, and the dynamical-systems sub-questions (when a cascade oscillates or switches) are exactly machine-certifiable, as the 2026 multisite phosphorylation Hopf certificates show."},
+  "core_model_params": {"difficulty_researcher_years": {"median": 80000, "p10": 25000, "p90": 250000}, "experiment_ceiling_note": "Mass-spectrometry phosphoproteomics, primary-cell and in vivo validation, and clinical confirmation of predicted targets set a floor of months to years per cycle; cell-state coverage cannot be simulated away.", "max_speedup_from_ai": 5.0},
+  "dependencies": {
+    "upstream": [
+      {"id": "L04", "weight": 0.35, "mechanism": "Reaction-network theory predicts when a pathway switches, oscillates or locks in; the certified Hopf results for the three-site phosphorylation cycle settle a concrete case of exactly this for kinase cascades."},
+      {"id": "C06", "weight": 0.25, "mechanism": "Automated science runs the perturbation-measure-model loop across cell states."},
+      {"id": "D11", "weight": 0.15, "mechanism": "Chemical probes for understudied kinases are the tools that make the network addressable."}
+    ],
+    "downstream": [
+      {"id": "D01", "weight": 0.3, "mechanism": "Shared signaling hubs (for example the mitogen-activated protein kinase, MAPK, pathway) and resistance rewiring govern metastatic progression."},
+      {"id": "D02", "weight": 0.25, "mechanism": "KRAS-driven pancreatic cancer is a signaling-network problem once the direct inhibitors meet resistance."},
+      {"id": "D07", "weight": 0.2, "mechanism": "JAK/STAT and related kinase signaling sets immune activation thresholds in autoimmunity."},
+      {"id": "D05", "weight": 0.1, "mechanism": "Kinase signaling (for example LRRK2, tau kinases) is implicated in neurodegeneration."},
+      {"id": "L05", "weight": 0.2, "mechanism": "A whole-cell simulation of a human cell needs the signaling layer to be right."}
+    ]
+  },
+  "program_design": {"best_tier": 3, "org_model": "AI-lab/university alliance", "anchor_groups": ["National Cancer Institute", "Broad Institute", "MIT and Harvard signaling labs", "Arc Institute", "pharmaceutical kinase discovery groups"], "why": "The work is data generation plus model building in a tight loop, which suits an alliance that pairs automated perturbation centers with an AI lab that owns the model and publishes benchmarks; pure grant funding has already produced the parts list and stalled at dynamics."},
+  "profile": "The kinome is the roughly 520 human protein kinases, the enzymes that attach phosphate groups and so carry most intracellular signaling; the problem is to predict what that network does, not merely to list it. By December 2026 the parts list is largely complete: substrate-specificity atlases cover the serine/threonine and tyrosine kinases, and 80-90 small-molecule kinase inhibitors are approved by the Food and Drug Administration. What is missing is prediction: given a cell type and a perturbation, the network's response. NCATS's Illuminating the Druggable Genome program has finished its decade with roughly a third of the kinome still understudied. Theory moved in 2026: a mass-action proof that the two-site phosphorylation cycle cannot oscillate (Vassena, arXiv:2608.27081) and AI-produced, computer-certified results exhibiting a supercritical Hopf bifurcation in the three-site cycle, which also re-verify the two-site theorem in exact integer arithmetic (federicolarumbe/multisite-phosphorylation-hopf-certified). Neither is peer reviewed, but both are machine-checkable. US spending is dominated by industry: roughly $4-12 billion a year of corporate kinase discovery against $1.2-3 billion federal, mostly National Cancer Institute and National Institute of General Medical Sciences. A focused Tier 3 program would be an alliance between automated perturbation centers and an AI lab, measuring phosphoproteomes across many cell states and scoring one shared predictive model. This is the cluster's most AI-tractable experimental problem: perturbation prediction is benchmarkable and the dynamical sub-questions are exactly certifiable, so a four- to five-fold speedup is plausible.",
+  "gaps": "No counted federal figure: NIH RePORTER's API was blocked by this session's network policy, so the kinase/signaling award total is scaled, not measured. Corporate figure is an allocation of oncology R&D, not a filing-based number. Exact count of approved kinase inhibitors as of late 2026 not confirmed from a primary review."
+},
+{
+  "id": "L04",
+  "name": "Chemical reaction networks (CRNs) and biological network dynamics",
+  "statement": "Determine, from a reaction network's structure alone, what dynamics it can show: multistationarity, oscillations (Hopf bifurcations), switching and robustness.",
+  "cluster": "Life sciences",
+  "status": {
+    "state": "partial progress",
+    "detail": "Structural theory is strong for existence questions (deficiency theory, multistationarity criteria) and weak for oscillations. Two open questions from Banaji, Boros and Hofbauer's 2024 study of three-reaction quadratic mass-action systems were answered in 2026 by AI-produced, computer-certified work: every nondegenerate Andronov-Hopf bifurcation in a quadratic (3 species, 3 reactions, rank 2) network is inherited from a planar network, settling their open question 2, and in their cases 9 and 10 a network without a Hopf bifurcation has no periodic orbit at all (federicolarumbe/three-reaction-networks-certified). A companion repository certifies a supercritical Hopf bifurcation in the three-site phosphorylation cycle and independently verifies Vassena's two-site no-Hopf theorem in exact integer arithmetic. All of this is computer-certified and independently AI-reviewed but not peer reviewed and not formalized in a proof assistant; the trusted base is FLINT and SymPy. The general problem, a structural criterion for oscillation in arbitrary mass-action networks, is open.",
+    "date_checked": "2026-12-16",
+    "sources": [
+      "https://github.com/federicolarumbe/three-reaction-networks-certified",
+      "https://github.com/federicolarumbe/multisite-phosphorylation-hopf-certified",
+      "https://arxiv.org/abs/2304.02303",
+      "https://arxiv.org/pdf/2608.27081"
+    ]
+  },
+  "bottleneck": "Theory, Data",
+  "year_posed": 1972,
+  "key_us_groups": [
+    {"name": "University of Wisconsin-Madison and the Mathematical Biosciences Institute lineage (stochastic and deterministic CRN theory)", "type": "university", "role": "core US reaction-network theory"},
+    {"name": "Texas A&M University, North Carolina State University and Ohio State University applied-algebra groups", "type": "university", "role": "algebraic methods for multistationarity and steady states"},
+    {"name": "NSF Division of Mathematical Sciences (mathematical biology and algebra programs)", "type": "federal program", "role": "nearly all US federal funding for this theory"},
+    {"name": "Simons Foundation / Flatiron Institute", "type": "nonprofit institute", "role": "mathematical-biology fellowships and collaborations"},
+    {"name": "Independent certified-dynamics work (F. Larumbe, with an AI agent)", "type": "startup", "role": "exact, computer-checked answers to open CRN questions; an unusual non-institutional producer"},
+    {"name": "Frontier AI labs (OpenAI, Anthropic, Google DeepMind) as tool providers", "type": "corporate/AI lab", "role": "the agents producing certified proofs in this area"}
+  ],
+  "annual_us_spend_musd": {
+    "federal": [10, 35],
+    "corporate": [0, 10],
+    "philanthropic": [3, 12],
+    "ai_lab_compute": [1, 10],
+    "total": [15, 60],
+    "year": 2025,
+    "kind": "modeled",
+    "confidence": "low",
+    "method": "Counted as a few dozen NSF mathematical-biology and applied-algebra awards at $150-400k a year plus graduate support, cross-checked against 301 US-authored CRN papers in 2025; no agency reports this as a category.",
+    "sources": ["https://api.openalex.org/works?search=%22chemical%20reaction%20network%22%20OR%20%22reaction%20network%20theory%22&filter=publication_year:2025&group_by=authorships.countries"]
+  },
+  "us_fte_researchers": {"range": [80, 300], "confidence": "low", "method": "301 US-authored CRN papers in 2025 at 1.5-3 papers per researcher-year, consistent with a few dozen identifiable US groups."},
+  "output_signal": {"papers_per_year": [250, 400], "source": "OpenAlex: 301 US-authored works in 2025 matching \"chemical reaction network\" OR \"reaction network theory\" (301 of 1,170 worldwide; api.openalex.org, checked 2026-12-16)"},
+  "cost_to_solve_busd": {
+    "low": 0.05,
+    "central": 0.3,
+    "high": 1.5,
+    "reference_class": "A mid-size mathematics program (a Simons Collaboration costs tens of millions over a decade); this is a theory problem with no instruments",
+    "bottom_up": "150 researchers x 15 years x $250k = $560M, minus a large AI discount because the certificates are machine-checkable.",
+    "assumptions": "Success means decidable or near-decidable structural criteria for oscillation and multistationarity in mass-action networks of biologically relevant size, with machine-checkable certificates."
+  },
+  "p_solve": {"by2035_current": 0.20, "by2050_current": 0.45, "by2035_focused": 0.55, "by2050_focused": 0.80, "focused_means": "Tier 3, $10B over 10 years, unless stated; for this problem Tier 1 ($100M) already saturates", "basis": "Calibration case: two open questions from a 2024 paper were answered within two years by an AI agent with exact-arithmetic certificates, at a cost measured in cloud-core-hours, not researcher-decades. The general criterion is harder, but the per-question cost has collapsed."},
+  "value_if_solved": {"usd_billions": [20, 120, 500], "metric": "option value plus the share of kinome, cell-fate and synthetic-biology progress it unlocks (downstream weights to L03, L05, L08, G05)", "qualitative_only": true, "basis": "No direct market; value is almost entirely through downstream biology, especially predicting when signaling pathways switch or oscillate, which bears on cancer and cell-fate control."},
+  "ai_tractability": {"score_0_5": 5, "checkable_automatically": 5, "data_available": 5, "robotic_labs_possible": 1, "instrument_free": 5, "tau_0_1": 0.85, "note": "Pure symbolic mathematics with exact certificates: the 2026 repositories show an AI agent producing results in exact integer arithmetic that a reviewer can re-run in minutes, and a second AI reviewer re-deriving them from scratch. The main caveat is that certificates are not formal proofs; the sign of the first Lyapunov coefficient still rests on multiprecision floating point."},
+  "core_model_params": {"difficulty_researcher_years": {"median": 2000, "p10": 400, "p90": 12000}, "experiment_ceiling_note": "Essentially none for the theory; only the biological validation of predicted oscillations needs a lab, and the compute cost of very large exact polynomial expansions (hundreds of millions of terms, tens of gigabytes) is a real but soft limit.", "max_speedup_from_ai": 30.0},
+  "dependencies": {
+    "upstream": [
+      {"id": "C03", "weight": 0.25, "mechanism": "Verified software and proof assistants would turn computer certificates into formal proofs and remove the FLINT/SymPy trusted base."},
+      {"id": "C01", "weight": 0.1, "mechanism": "Knowing when AI-produced mathematics can be trusted sets how fast the field can absorb machine-generated results."}
+    ],
+    "downstream": [
+      {"id": "L03", "weight": 0.35, "mechanism": "Predicts when a kinase cascade switches, oscillates or locks in; the certified three-site phosphorylation Hopf result is a worked instance."},
+      {"id": "L05", "weight": 0.2, "mechanism": "Whole-cell models need to know which network motifs can produce the dynamics they simulate."},
+      {"id": "L08", "weight": 0.2, "mechanism": "Designing a synthetic cell means choosing networks with guaranteed dynamical behavior."},
+      {"id": "L01", "weight": 0.15, "mechanism": "Autocatalysis and oscillation criteria prune the space of candidate prebiotic chemistries."},
+      {"id": "G05", "weight": 0.1, "mechanism": "Catalytic cycle design for solar fuels is a reaction-network stability question."}
+    ]
+  },
+  "program_design": {"best_tier": 1, "org_model": "prize", "anchor_groups": ["NSF Division of Mathematical Sciences", "Simons Foundation", "University of Wisconsin-Madison and Texas A&M applied-algebra groups", "frontier AI labs"], "why": "The cheapest problem in the cluster and the one where AI output is already decisive: a $100M program of prizes for certified answers to named open questions, plus formalization infrastructure, would buy more than any larger conventional program."},
+  "profile": "Chemical reaction network (CRN) theory asks what dynamics a network of reactions can show, knowing only its structure and that it follows mass-action kinetics: can it have several steady states, can it oscillate, can it switch? Existence questions are well understood; oscillations are not. In 2026 two open questions from Banaji, Boros and Hofbauer's 2024 paper on three-reaction quadratic systems were answered by AI-produced, computer-certified work: every nondegenerate Andronov-Hopf bifurcation in a quadratic (3,3,2) network is inherited from a planar one, and in their cases 9 and 10 the absence of a Hopf bifurcation implies no periodic orbit at all. A companion result certifies a supercritical Hopf bifurcation in the three-site phosphorylation cycle and independently re-verifies, in exact integer arithmetic, the theorem that the two-site cycle cannot oscillate under mass action. These results are machine-checkable in minutes and one was re-derived by a separate AI reviewer, but none is peer reviewed or formalized in a proof assistant. US spending is tiny, roughly $15-60 million a year, almost all National Science Foundation mathematical-biology and applied-algebra grants, supporting perhaps 80-300 researchers and 300 US papers a year. This makes CRN theory the survey's cleanest calibration case for AI tractability: a problem where the marginal cost of an answer has already fallen by one to two orders of magnitude. The right program is a Tier 1 prize structure for certified answers plus funding to formalize them; its value is almost entirely downstream, in signaling (L03), whole-cell models (L05) and synthetic cells (L08).",
+  "gaps": "No measured funding figure; the NSF award search was not queried and NIH RePORTER was blocked. The certified results have not been peer reviewed, so their standing in the field in Dec 2026 is unknown, and no independent assessment of the AI review's thoroughness was attempted."
+},
+{
+  "id": "L05",
+  "name": "Whole-cell simulation",
+  "statement": "Simulate a living cell from molecular mechanism up, accurately enough to predict the effect of unseen genetic and chemical perturbations.",
+  "cluster": "Life sciences",
+  "status": {
+    "state": "partial progress",
+    "detail": "A major advance landed in 2026: a 3D, nanoscale, 4D whole-cell model of the minimal bacterium JCVI-syn3A (fewer than 500 genes) that runs a full 105-minute life cycle including DNA replication, translation, metabolism and division, published in Cell (March 2026) by Luthey-Schulten's group at the University of Illinois Urbana-Champaign with the J. Craig Venter Institute, using about six days of wall-clock time on NSF's Delta supercomputer. That is a minimal cell, not a human one, and the model is mechanistic rather than predictive out of distribution. In parallel the Arc Institute's Virtual Cell Challenge (2025 and 2026 editions) is benchmarking learned models on predicting perturbation responses in unseen cell contexts, where performance remains modest.",
+    "date_checked": "2026-12-16",
+    "sources": [
+      "https://news.illinois.edu/team-simulates-a-living-cell-that-grows-and-divides/",
+      "https://www.jcvi.org/media-center/team-simulates-living-cell-grows-and-divides",
+      "https://arcinstitute.org/news/virtual-cell-challenge-2026"
+    ]
+  },
+  "bottleneck": "Data, Compute",
+  "year_posed": 1997,
+  "key_us_groups": [
+    {"name": "University of Illinois Urbana-Champaign (Luthey-Schulten group) and the NSF Science and Technology Center for Quantitative Cell Biology", "type": "university", "role": "the 4D minimal-cell simulation and its software"},
+    {"name": "J. Craig Venter Institute", "type": "nonprofit institute", "role": "built JCVI-syn3A, the organism being simulated"},
+    {"name": "Arc Institute (Virtual Cell Initiative and Challenge)", "type": "nonprofit institute", "role": "learned virtual-cell models and public benchmarks"},
+    {"name": "Chan Zuckerberg Initiative / CZ Biohub", "type": "nonprofit institute", "role": "cell atlases and biology foundation models"},
+    {"name": "NVIDIA and frontier AI labs", "type": "corporate/AI lab", "role": "compute, model architectures and the 2026 virtual-cell competitions"},
+    {"name": "Department of Energy national laboratories (Argonne, Oak Ridge, Lawrence Berkeley)", "type": "national lab/FFRDC", "role": "exascale computing and microbial systems modeling"}
+  ],
+  "annual_us_spend_musd": {
+    "federal": [60, 200],
+    "corporate": [50, 250],
+    "philanthropic": [100, 350],
+    "ai_lab_compute": [50, 300],
+    "total": [260, 1100],
+    "year": 2025,
+    "kind": "modeled",
+    "confidence": "low",
+    "method": "NSF Science and Technology Center plus NIGMS computational biology and DOE biological systems computing, plus Arc and CZI virtual-cell program budgets and an allocation of AI-lab biology compute; no measured line exists.",
+    "sources": ["https://arcinstitute.org/virtual-cell-initiative", "https://news.illinois.edu/team-simulates-a-living-cell-that-grows-and-divides/"]
+  },
+  "us_fte_researchers": {"range": [500, 2000], "confidence": "low", "method": "Computational cell-biology groups plus virtual-cell teams at Arc, CZI and AI labs; cross-checked against 251 US-authored whole-cell/virtual-cell papers in 2025."},
+  "output_signal": {"papers_per_year": [250, 500], "source": "OpenAlex: 251 US-authored works in 2025 matching \"whole-cell model\" OR \"whole-cell simulation\" OR \"virtual cell\" (251 of 752 worldwide; api.openalex.org, checked 2026-12-16)"},
+  "cost_to_solve_busd": {
+    "low": 5.0,
+    "central": 20.0,
+    "high": 70.0,
+    "reference_class": "BRAIN Initiative scale data generation plus exascale computing investment",
+    "bottom_up": "2,500 researchers x 15 years x $300k = $11B, plus $3-10B of measurement (proteomics, imaging, kinetics) and dedicated compute.",
+    "assumptions": "Success means a simulation of a human cell type that predicts unseen genetic and chemical perturbations at useful accuracy; a minimal bacterium is the stepping stone, not the target."
+  },
+  "p_solve": {"by2035_current": 0.12, "by2050_current": 0.45, "by2035_focused": 0.35, "by2050_focused": 0.75, "focused_means": "Tier 3, $10B over 10 years, unless stated", "basis": "The bacterial case is nearly done; the human case is limited by missing kinetic parameters and by measurement, not by compute. Benchmarks now exist, which historically accelerates such problems."},
+  "value_if_solved": {"usd_billions": [300, 1200, 3000], "metric": "R&D cost avoided across pharma (preclinical attrition) plus QALYs from faster, better-targeted therapeutics", "qualitative_only": false, "basis": "US pharmaceutical R&D runs roughly $100B a year with high preclinical attrition; even a modest fraction avoided compounds over decades. Modeled."},
+  "ai_tractability": {"score_0_5": 4, "checkable_automatically": 4, "data_available": 3, "robotic_labs_possible": 4, "instrument_free": 4, "tau_0_1": 0.7, "note": "Held-out perturbation prediction is directly scorable (Virtual Cell Challenge), and simulation plus learned surrogates is a natural AI target; missing kinetic and proteomic measurements are the binding constraint."},
+  "core_model_params": {"difficulty_researcher_years": {"median": 60000, "p10": 20000, "p90": 200000}, "experiment_ceiling_note": "Measuring rate constants, absolute protein counts and spatial organization in human cells takes instrument time that compute cannot replace; validation requires live-cell experiments per prediction.", "max_speedup_from_ai": 6.0},
+  "dependencies": {
+    "upstream": [
+      {"id": "L03", "weight": 0.25, "mechanism": "The signaling layer must be right for a human-cell simulation to predict anything."},
+      {"id": "L04", "weight": 0.2, "mechanism": "Network theory tells the simulator which dynamics are structurally possible and where numerical artifacts are suspect."},
+      {"id": "C06", "weight": 0.25, "mechanism": "Automated labs generate the parameter measurements and run the validation loop."},
+      {"id": "G07", "weight": 0.05, "mechanism": "Fault-tolerant quantum computing would make exact molecular-level sub-models feasible."}
+    ],
+    "downstream": [
+      {"id": "D11", "weight": 0.3, "mechanism": "In-silico cells let drug effects, including on undruggable targets, be screened before synthesis."},
+      {"id": "L08", "weight": 0.3, "mechanism": "A predictive simulation is the design tool for building a cell from parts."},
+      {"id": "L02", "weight": 0.2, "mechanism": "Tissue-level models are built from validated single-cell models."},
+      {"id": "D16", "weight": 0.05, "mechanism": "Host-pathogen simulation supports pandemic preparedness."}
+    ]
+  },
+  "program_design": {"best_tier": 3, "org_model": "AI-lab/university alliance", "anchor_groups": ["University of Illinois Urbana-Champaign / NSF Center for Quantitative Cell Biology", "Arc Institute", "J. Craig Venter Institute", "Chan Zuckerberg Initiative", "DOE Argonne and Oak Ridge"], "why": "Needs three things that rarely sit together: exascale compute, standardized high-throughput measurement, and a benchmark culture; an alliance of a national lab, a measurement institute and an AI lab supplies all three."},
+  "profile": "Whole-cell simulation means computing a living cell from molecular mechanism up, well enough to predict what an untried mutation or drug will do. The field had its headline year in 2026: a team at the University of Illinois Urbana-Champaign with the J. Craig Venter Institute published in Cell a three-dimensional, nanoscale model of the minimal bacterium JCVI-syn3A that runs a complete 105-minute life cycle, replicating its DNA, making proteins, metabolizing and dividing, in about six days on the National Science Foundation's Delta supercomputer. That is a cell with fewer than 500 genes; a human cell is orders of magnitude harder, and the model is mechanistic rather than predictive on perturbations it has never seen. The complementary push is learned: the Arc Institute's Virtual Cell Challenge (2025, now 2026) scores models on predicting perturbation responses in cell contexts they were not trained on, where accuracy is still modest. US spending is roughly $0.26-1.1 billion a year, split between federal computing and cell-biology grants, Arc and Chan Zuckerberg Initiative programs, and AI-lab compute. A focused Tier 3 program would pair exascale compute with standardized measurement of the parameters that are simply missing, under public benchmarks. Artificial intelligence (AI) helps substantially, perhaps six-fold, because predictions are automatically scorable, but the binding constraint is measurement: rate constants, absolute protein counts and spatial organization in human cells still come from instruments, one cell type at a time.",
+  "gaps": "No measured budget for the NSF Science and Technology Center for Quantitative Cell Biology or for Arc's virtual-cell program; no GPU-hour or dollar cost for the 2026 simulation; no independent read on how far Virtual Cell Challenge accuracy actually is from usefulness."
+},
+{
+  "id": "L06",
+  "name": "The immune system's code (predicting immune recognition and response)",
+  "statement": "Predict from sequence which antigens a given person's T-cell and B-cell receptors will recognize, and what response follows.",
+  "cluster": "Life sciences",
+  "status": {
+    "state": "partial progress",
+    "detail": "T-cell receptor (TCR) and antibody specificity prediction improved markedly in 2026 with transformer-based receptor models and larger paired-chain datasets, and reviews now catalogue a dense field of TCR/BCR modeling and therapeutic-design tools. Prediction remains unreliable for unseen epitopes and unseen HLA (human leukocyte antigen) types, which is exactly the regime vaccines and cancer neoantigen therapy need. NIH continues to invest in AI-driven immunology (for example a $19M renewal at the Institute for Bioscience and Biotechnology Research, University of Maryland), and international efforts such as the Human Immunome Project are building standardized multi-omic immune datasets.",
+    "date_checked": "2026-12-16",
+    "sources": [
+      "https://arxiv.org/html/2601.17138",
+      "https://www.ibbr.umd.edu/news/19-million-nih-award-renewal-advances-ai-driven-immunology-research-at-ibbr",
+      "https://www.sydney.edu.au/infectious-diseases-institute/news-and-events/news/2026/12/13/using-ai-to-decode-tcell-response.html"
+    ]
+  },
+  "bottleneck": "Data",
+  "year_posed": 1987,
+  "key_us_groups": [
+    {"name": "National Institute of Allergy and Infectious Diseases (NIAID)", "type": "federal program", "role": "dominant federal funder of human immunology, including the Immune Epitope Database"},
+    {"name": "La Jolla Institute for Immunology", "type": "nonprofit institute", "role": "Immune Epitope Database and T-cell epitope biology"},
+    {"name": "Fred Hutchinson Cancer Center and Adaptive Biotechnologies", "type": "nonprofit institute", "role": "immune repertoire sequencing at population scale"},
+    {"name": "Broad Institute, Stanford (Human Immune Monitoring Center) and the Allen Institute for Immunology", "type": "nonprofit institute", "role": "systems immunology and standardized deep immune phenotyping"},
+    {"name": "Moderna, Pfizer, BioNTech US, Genentech and neoantigen-vaccine biotechs", "type": "corporate/AI lab", "role": "antigen selection and individualized cancer vaccines; the largest spender"},
+    {"name": "Human Immunome Project", "type": "nonprofit institute", "role": "standardized global immune datasets and AI models"}
+  ],
+  "annual_us_spend_musd": {
+    "federal": [1500, 4000],
+    "corporate": [3000, 9000],
+    "philanthropic": [150, 500],
+    "ai_lab_compute": [30, 200],
+    "total": [4700, 13700],
+    "year": 2025,
+    "kind": "modeled",
+    "confidence": "low",
+    "method": "Share of NIAID's extramural immunology portfolio plus NCI immuno-oncology and NIH immune-data infrastructure, against corporate immuno-oncology and vaccine discovery R&D; NIH RePORTER was unreachable from this session so the federal figure is scaled from institute size rather than counted.",
+    "sources": ["https://report.nih.gov/funding/categorical-spending", "https://www.ibbr.umd.edu/news/19-million-nih-award-renewal-advances-ai-driven-immunology-research-at-ibbr"]
+  },
+  "us_fte_researchers": {"range": [8000, 25000], "confidence": "low", "method": "Immunology labs and industrial immuno-oncology/vaccine teams, scaled at $350k per researcher-year on the modeled spend."},
+  "output_signal": {"papers_per_year": [3000, 8000], "source": "Estimate; the OpenAlex query for TCR specificity and immune repertoire was rate-limited before it returned."},
+  "cost_to_solve_busd": {
+    "low": 8.0,
+    "central": 30.0,
+    "high": 90.0,
+    "reference_class": "Human Genome Project for the data layer plus Operation Warp Speed (about $18B) for the clinical validation layer",
+    "bottom_up": "6,000 researchers x 15 years x $350k = $31B, plus roughly $5B of paired-receptor and HLA-diverse cohort sequencing and functional assays.",
+    "assumptions": "Success means prospective prediction of receptor-antigen recognition and of response magnitude for unseen epitopes across HLA diversity, validated in human cohorts."
+  },
+  "p_solve": {"by2035_current": 0.12, "by2050_current": 0.45, "by2035_focused": 0.30, "by2050_focused": 0.75, "focused_means": "Tier 3, $10B over 10 years, unless stated", "basis": "Data-limited rather than concept-limited: the generalization failure is traceable to sparse coverage of epitope and HLA space, which money and automation can fix, but human-cohort validation sets the clock."},
+  "value_if_solved": {"usd_billions": [600, 2000, 5000], "metric": "VSL at $14.2M (2025) and QALYs at $100k-150k across universal vaccines, cancer immunotherapy and autoimmunity, plus vaccine and immuno-oncology market value", "qualitative_only": false, "basis": "Predictive immune recognition is the upstream enabler for universal vaccines (D13), autoimmunity tolerance (D07) and much of cancer immunotherapy; valued as a fraction of those disease burdens. Modeled."},
+  "ai_tractability": {"score_0_5": 4, "checkable_automatically": 4, "data_available": 3, "robotic_labs_possible": 4, "instrument_free": 4, "tau_0_1": 0.7, "note": "A sequence-to-function prediction task with held-out test sets, structurally like protein structure prediction; limited by data coverage and by the need for functional and human validation rather than by ideas."},
+  "core_model_params": {"difficulty_researcher_years": {"median": 70000, "p10": 25000, "p90": 200000}, "experiment_ceiling_note": "Human immune responses must be measured in people and in cohorts with diverse HLA types; functional T-cell assays and clinical vaccine endpoints take months to years and cannot be simulated.", "max_speedup_from_ai": 6.0},
+  "dependencies": {
+    "upstream": [
+      {"id": "D11", "weight": 0.2, "mechanism": "Protein design and structure prediction supply the receptor-antigen interface models."},
+      {"id": "C06", "weight": 0.2, "mechanism": "Automated labs generate paired-receptor and functional data at the scale the models need."},
+      {"id": "L03", "weight": 0.15, "mechanism": "Signaling thresholds downstream of the receptor determine whether recognition becomes response."}
+    ],
+    "downstream": [
+      {"id": "D13", "weight": 0.5, "mechanism": "Universal influenza and coronavirus vaccines require predicting which epitopes elicit broad, durable protection."},
+      {"id": "D07", "weight": 0.4, "mechanism": "Restoring immune tolerance means knowing which self-antigens are recognized and how to switch the response off."},
+      {"id": "D12", "weight": 0.3, "mechanism": "An HIV cure needs predictable, broad immune control of a mutating reservoir."},
+      {"id": "D01", "weight": 0.25, "mechanism": "Neoantigen selection governs whether immunotherapy controls metastatic disease."},
+      {"id": "D16", "weight": 0.2, "mechanism": "Predicting cross-reactive immunity sharpens pandemic risk assessment and vaccine pre-positioning."}
+    ]
+  },
+  "program_design": {"best_tier": 3, "org_model": "national initiative", "anchor_groups": ["NIAID", "La Jolla Institute for Immunology", "Fred Hutchinson Cancer Center", "Broad Institute", "Human Immunome Project"], "why": "The gap is coverage of epitope and HLA space in humans, which requires cohort recruitment, standardized assays and data sharing at national scale, not a cleverer model."},
+  "profile": "The immune system's code is the mapping from receptor sequence to what it recognizes and what happens next. Each person carries billions of distinct T-cell and B-cell receptors, and which antigens they bind depends on that person's human leukocyte antigen (HLA) type, so the problem is both combinatorial and individual. By December 2026 transformer models trained on paired receptor chains predict well within the regions of epitope space they have seen and poorly outside them, which is precisely where universal vaccines and individualized cancer vaccines live. Reviews of T-cell and B-cell receptor modeling now catalogue a crowded tool landscape, and funders continue to invest, including a $19 million National Institutes of Health renewal for AI-driven immunology at the University of Maryland's Institute for Bioscience and Biotechnology Research. US spending is large and industry-led, roughly $4.7-13.7 billion a year counting corporate immuno-oncology and vaccine discovery against $1.5-4 billion from the National Institute of Allergy and Infectious Diseases and the National Cancer Institute. A focused effort is a Tier 3 national initiative: HLA-diverse human cohorts, standardized functional assays, paired-receptor sequencing at scale, and open benchmarks, so that models are scored on prospective prediction. Artificial intelligence can do most of the modeling work, perhaps a six-fold speedup, since this is a sequence-to-function problem like protein structure prediction; the ceiling is that immune responses must ultimately be measured in people, on clinical timescales.",
+  "gaps": "No measured federal figure (NIH RePORTER blocked); the OpenAlex paper count was rate-limited; no US-specific figure for Human Immunome Project funding, and no assessment of current state-of-the-art accuracy numbers on unseen epitopes."
+},
+{
+  "id": "L07",
+  "name": "Microbiome causality",
+  "statement": "Establish which microbiome changes cause host disease or health, and which are consequences, well enough to intervene predictably.",
+  "cluster": "Life sciences",
+  "status": {
+    "state": "partial progress",
+    "detail": "Causality is established in narrow cases: fecal microbiota-derived therapies for recurrent Clostridioides difficile infection are FDA-approved and their mechanisms have now been published, which is the field's one clean causal win. Beyond that, association studies vastly outnumber causal demonstrations, and commercial momentum has cooled, with the leading live-biotherapeutic company restructuring around earlier-stage immune programs after divesting its approved product. Gnotobiotic (germ-free) mouse work remains the main causal instrument and does not transfer reliably to humans.",
+    "date_checked": "2026-12-16",
+    "sources": [
+      "https://www.barchart.com/story/news/36902118/seres-therapeutics-announces-publications-in-nature-medicine-and-journal-of-infectious-diseases-highlighting-vowst-mechanism-of-action-and-supporting-broader-live-biotherapeutic-strategy",
+      "https://www.barchart.com/story/news/178785/seres-provides-program-and-corporate-updates-and-prioritizes-emerging-programs-in-inflammatory-immune-diseases",
+      "https://commonfund.nih.gov/hmp"
+    ]
+  },
+  "bottleneck": "Experiment",
+  "year_posed": 2007,
+  "key_us_groups": [
+    {"name": "NIH institutes (NIDDK, NIAID, NCI) and the former Common Fund Human Microbiome Project", "type": "federal program", "role": "principal funders; HMP built the reference datasets 2007-2016"},
+    {"name": "Washington University in St. Louis (gnotobiotic facility lineage)", "type": "university", "role": "germ-free mouse causal experiments"},
+    {"name": "Broad Institute and Harvard T.H. Chan School of Public Health", "type": "nonprofit institute", "role": "population cohorts and multi-omic microbiome analysis"},
+    {"name": "Stanford University and University of California San Diego (Center for Microbiome Innovation)", "type": "university", "role": "diet-microbiome intervention trials and methods"},
+    {"name": "Seres Therapeutics, Vedanta Biosciences and live-biotherapeutic developers", "type": "startup", "role": "clinical translation; the only route that tests causality in humans"},
+    {"name": "US Department of Agriculture and DOE biological systems programs", "type": "federal program", "role": "soil, plant and environmental microbiome causality"}
+  ],
+  "annual_us_spend_musd": {
+    "federal": [700, 1600],
+    "corporate": [200, 700],
+    "philanthropic": [50, 200],
+    "ai_lab_compute": [5, 40],
+    "total": [1000, 2500],
+    "year": 2025,
+    "kind": "modeled",
+    "confidence": "low",
+    "method": "Scaled from the 2016 National Microbiome Initiative's $121M of announced federal investment and the Human Microbiome Project's roughly $215M over 2007-2016, grown by a decade of mainstreaming into NIDDK/NIAID/NCI portfolios plus USDA; NIH RePORTER was unreachable so this is not a counted figure.",
+    "sources": [
+      "https://commonfund.nih.gov/hmp",
+      "https://www.healio.com/news/gastroenterology/20160513/white-house-announces-121-million-federal-investment-in-national-microbiome-initiative"
+    ]
+  },
+  "us_fte_researchers": {"range": [3000, 9000], "confidence": "low", "method": "Scaled from modeled federal spend at $250k per researcher-year, cross-checked against 3,899 US-authored microbiome-causality papers in 2025."},
+  "output_signal": {"papers_per_year": [3500, 4500], "source": "OpenAlex: 3,899 US-authored works in 2025 matching microbiome AND (causal OR gnotobiotic OR germ-free) (3,899 of 21,605 worldwide; api.openalex.org, checked 2026-12-16)"},
+  "cost_to_solve_busd": {
+    "low": 5.0,
+    "central": 18.0,
+    "high": 60.0,
+    "reference_class": "Framingham-style long-run cohorts plus a decade of interventional trials; closer to Operation Warp Speed in clinical throughput than to the Human Genome Project",
+    "bottom_up": "3,000 researchers x 15 years x $300k = $13.5B, plus roughly $5B of gnotobiotic facilities, standardized cohort recruitment and randomized intervention trials.",
+    "assumptions": "Success means validated causal models for several major conditions, good enough that a designed microbial or metabolite intervention produces a predicted clinical effect."
+  },
+  "p_solve": {"by2035_current": 0.07, "by2050_current": 0.30, "by2035_focused": 0.18, "by2050_focused": 0.55, "focused_means": "Tier 3, $10B over 10 years, unless stated", "basis": "The bottleneck is causal inference in humans: interventions must be run in people over years, host-microbe-diet interactions are high-dimensional, and mouse results transfer badly."},
+  "value_if_solved": {"usd_billions": [150, 600, 2000], "metric": "QALYs at $100k-150k across inflammatory bowel disease, metabolic disease, C. difficile and immune-mediated conditions, plus agricultural yield effects", "qualitative_only": false, "basis": "Sized from the share of inflammatory, metabolic and infectious disease burden plausibly modifiable through the microbiome; heavily uncertain because the modifiable fraction is exactly what is unknown. Modeled."},
+  "ai_tractability": {"score_0_5": 2, "checkable_automatically": 2, "data_available": 3, "robotic_labs_possible": 3, "instrument_free": 4, "tau_0_1": 0.35, "note": "AI can mine cohort data and design synthetic communities, but causality has to be demonstrated in living hosts, and human trials are the rate-limiting step."},
+  "core_model_params": {"difficulty_researcher_years": {"median": 60000, "p10": 20000, "p90": 200000}, "experiment_ceiling_note": "Gnotobiotic mouse experiments take months per arm, human interventional trials years, and colonization dynamics unfold on biological rather than computational timescales.", "max_speedup_from_ai": 2.5},
+  "dependencies": {
+    "upstream": [
+      {"id": "L06", "weight": 0.25, "mechanism": "Most proposed microbiome effects run through immune recognition; predicting that response disambiguates cause from consequence."},
+      {"id": "S05", "weight": 0.2, "mechanism": "Fixing the replication crisis is a precondition for trusting microbiome association literature."},
+      {"id": "C05", "weight": 0.1, "mechanism": "Robotics raises gnotobiotic and anaerobic culture throughput."}
+    ],
+    "downstream": [
+      {"id": "D07", "weight": 0.25, "mechanism": "Microbial induction of tolerance is a candidate route to switching off autoimmunity."},
+      {"id": "D08", "weight": 0.2, "mechanism": "Colonization resistance is an alternative to antibiotics against resistant pathogens."},
+      {"id": "D09", "weight": 0.1, "mechanism": "Gut-brain mechanisms are a proposed lever in treatment-resistant depression."},
+      {"id": "E06", "weight": 0.15, "mechanism": "Environmental microbiome causality underpins ecosystem-collapse prediction."}
+    ]
+  },
+  "program_design": {"best_tier": 2, "org_model": "ARPA-style", "anchor_groups": ["NIDDK", "Washington University in St. Louis", "Broad Institute", "UC San Diego Center for Microbiome Innovation", "live-biotherapeutic developers"], "why": "The field does not lack data; it lacks disciplined causal tests. An ARPA-style program that pays only for prospective interventional confirmation, with pre-registration and standardized gnotobiotic and human arms, buys more than another atlas."},
+  "profile": "Microbiome causality asks which of the thousands of reported associations between microbial communities and health are causes rather than consequences, and which can be acted on. The field's one clean win remains recurrent Clostridioides difficile infection, where fecal microbiota-derived therapies are approved by the Food and Drug Administration and their mechanisms were published through 2025-2026. Elsewhere, association still dominates: germ-free (gnotobiotic) mice remain the main causal instrument and transfer poorly to humans. Commercial enthusiasm has cooled; the leading live-biotherapeutic company divested its approved product and refocused on earlier-stage immune programs. US spending is roughly $1.0-2.5 billion a year, mostly federal and now dispersed across the National Institute of Diabetes and Digestive and Kidney Diseases, National Institute of Allergy and Infectious Diseases, National Cancer Institute and the Department of Agriculture rather than concentrated as it was in the Common Fund's Human Microbiome Project (about $215 million, 2007-2016) and the 2016 National Microbiome Initiative. US researchers published roughly 3,900 causality-flavored microbiome papers in 2025. A focused effort should be Tier 2 and ARPA-style, paying for prospective interventional confirmation under pre-registration rather than for more atlases. Artificial intelligence helps modestly, maybe two- to three-fold: it can mine cohorts and design synthetic microbial communities, but causality is established in living hosts, and human trials set the pace.",
+  "gaps": "No counted current federal spend (NIH RePORTER blocked; no microbiome RCDC category figure obtained, and NIH withheld FY2026 category estimates). No venture-funding total for microbiome startups in 2025-2026, and no tally of how many causal claims have been prospectively confirmed."
+},
+{
+  "id": "L08",
+  "name": "Synthetic life from non-living parts",
+  "statement": "Build a self-replicating cell from defined, non-living molecular components.",
+  "cluster": "Life sciences",
+  "status": {
+    "state": "partial progress",
+    "detail": "Top-down synthetic genomes exist (JCVI-syn3A/3B and synthetic yeast chromosomes), but no cell has been built bottom-up from defined parts: vesicles that grow and divide, in-vitro translation, and minimal metabolism have each been demonstrated separately, not integrated into a self-replicating whole. The US funding path runs through NSF's Designer Cells solicitation and the Build-a-Cell research coordination network. Governance moved in 2026: a National Academies report on responsible innovation of synthetic cells addressed biosafety, biosecurity and environmental considerations, and a sustained campaign argued for not building mirror-image life at all, which bounds part of the design space.",
+    "date_checked": "2026-12-16",
+    "sources": [
+      "https://www.nationalacademies.org/read/29325/chapter/7",
+      "https://www.nsf.gov/funding/opportunities/designer-cells-designing-synthetic-cells-beyond-bounds-evolution/nsf24-505/solicitation",
+      "https://thebulletin.org/2026/08/mirror-life-is-a-mass-extinction-risk-we-dont-need-to-take/",
+      "https://experts.umn.edu/en/projects/rcn-build-a-cell-an-open-community-considering-advancing-the-cons/"
+    ]
+  },
+  "bottleneck": "Experiment",
+  "year_posed": 2000,
+  "key_us_groups": [
+    {"name": "J. Craig Venter Institute", "type": "nonprofit institute", "role": "minimal genomes (JCVI-syn3A/3B) and the top-down route"},
+    {"name": "Build-a-Cell research coordination network (University of Minnesota and partners)", "type": "nonprofit institute", "role": "community coordination for bottom-up synthetic cells"},
+    {"name": "NSF Designer Cells program and the Understanding the Rules of Life portfolio", "type": "federal program", "role": "main federal funding channel"},
+    {"name": "Massachusetts Institute of Technology, Harvard (Wyss Institute), Stanford and University of California campuses", "type": "university", "role": "in-vitro translation, vesicle division and synthetic metabolism"},
+    {"name": "National Academies of Sciences, Engineering, and Medicine", "type": "nonprofit institute", "role": "2026 biosafety and biosecurity framework for synthetic cells"},
+    {"name": "Synthetic-biology companies (Ginkgo Bioworks and others)", "type": "corporate/AI lab", "role": "DNA synthesis, automation and foundry capacity"}
+  ],
+  "annual_us_spend_musd": {
+    "federal": [60, 180],
+    "corporate": [30, 150],
+    "philanthropic": [20, 80],
+    "ai_lab_compute": [5, 40],
+    "total": [120, 420],
+    "year": 2025,
+    "kind": "modeled",
+    "confidence": "low",
+    "method": "NSF Designer Cells and Understanding the Rules of Life awards plus NIGMS synthetic biology and DOE biosystems design, with a modest corporate allocation for foundry and DNA-synthesis work directed at synthetic cells; no agency category exists.",
+    "sources": ["https://www.nsf.gov/funding/opportunities/designer-cells-designing-synthetic-cells-beyond-bounds-evolution/nsf24-505/solicitation"]
+  },
+  "us_fte_researchers": {"range": [400, 1200], "confidence": "low", "method": "Scaled from modeled federal spend at $250k per researcher-year; consistent with the size of the Build-a-Cell community and 812 US-authored synthetic/minimal cell papers in 2025."},
+  "output_signal": {"papers_per_year": [700, 1000], "source": "OpenAlex: 812 US-authored works in 2025 matching \"synthetic cell\" OR \"minimal cell\" OR protocell (812 of 3,316 worldwide; api.openalex.org, checked 2026-12-16)"},
+  "cost_to_solve_busd": {
+    "low": 2.0,
+    "central": 8.0,
+    "high": 30.0,
+    "reference_class": "Human Genome Project scale for the integration effort, plus a national foundry; the parts are cheap, the integration is not",
+    "bottom_up": "1,200 researchers x 15 years x $350k = $6.3B, plus roughly $1-2B of automated assembly, microfluidics and analytical facilities.",
+    "assumptions": "Success means a cell assembled from defined, non-living components that replicates itself for many generations without being seeded by an existing cell."
+  },
+  "p_solve": {"by2035_current": 0.10, "by2050_current": 0.40, "by2035_focused": 0.30, "by2050_focused": 0.70, "focused_means": "Tier 3, $10B over 10 years, unless stated", "basis": "Every subsystem has been demonstrated separately; the remaining work is integration and coupling of replication, metabolism and division, which is engineering-heavy and parallelizable, but each build-test cycle is wet-lab bound."},
+  "value_if_solved": {"usd_billions": [50, 300, 1200], "metric": "biomanufacturing market value plus option value for medicine and materials; partly qualitative", "qualitative_only": false, "basis": "Chassis organisms designed rather than domesticated would affect the biomanufacturing share of chemicals and pharmaceuticals; the deeper value is scientific (closing the origin-of-life loop) and is option value. Modeled."},
+  "ai_tractability": {"score_0_5": 3, "checkable_automatically": 2, "data_available": 2, "robotic_labs_possible": 5, "instrument_free": 4, "tau_0_1": 0.45, "note": "Design-space search and sequence design are strong AI targets and the work is highly automatable in foundries, but success is a physical cell dividing, which no simulation can certify."},
+  "core_model_params": {"difficulty_researcher_years": {"median": 25000, "p10": 8000, "p90": 90000}, "experiment_ceiling_note": "Each build-test cycle needs synthesis, assembly, encapsulation and observation over days to weeks; selection for sustained replication takes many generations of real time.", "max_speedup_from_ai": 3.5},
+  "dependencies": {
+    "upstream": [
+      {"id": "L05", "weight": 0.35, "mechanism": "A predictive whole-cell simulation turns synthetic-cell construction from trial-and-error into design."},
+      {"id": "L01", "weight": 0.3, "mechanism": "A demonstrated prebiotic route to self-replication is a blueprint for building one."},
+      {"id": "L04", "weight": 0.2, "mechanism": "Network theory guarantees which designed reaction networks can sustain the needed dynamics."},
+      {"id": "C05", "weight": 0.25, "mechanism": "Robotic foundries run the build-test cycles at the scale integration demands."}
+    ],
+    "downstream": [
+      {"id": "D14", "weight": 0.15, "mechanism": "Designed cells and tissues are a route to engineered organs."},
+      {"id": "E07", "weight": 0.15, "mechanism": "Knowing what a minimal living system requires sharpens what counts as a biosignature."},
+      {"id": "G05", "weight": 0.15, "mechanism": "Designed cells are candidate platforms for solar fuels and carbon fixation."}
+    ]
+  },
+  "program_design": {"best_tier": 2, "org_model": "FRO", "anchor_groups": ["J. Craig Venter Institute", "Build-a-Cell network", "Wyss Institute at Harvard", "NSF Designer Cells awardees"], "why": "Integration across subsystems is the whole difficulty, and a focused research organization with one engineering roadmap and shared automation does that better than distributed grants; biosafety governance argues for a small number of accountable centers."},
+  "profile": "Synthetic life from non-living parts means assembling a self-replicating cell from defined components rather than modifying an existing one. The top-down route has succeeded: the J. Craig Venter Institute's JCVI-syn3A/3B minimal bacteria and synthetic yeast chromosomes show that genomes can be written. The bottom-up route has not. Vesicles that grow and divide, cell-free protein synthesis, and minimal metabolism each work in isolation; nobody has coupled them into something that keeps replicating. By December 2026 the US path runs through the National Science Foundation's Designer Cells solicitation and the Build-a-Cell research coordination network, with perhaps $120-420 million a year across federal, corporate and philanthropic sources and roughly 800 US papers in 2025. Governance has caught up: a 2026 National Academies report set out biosafety, biosecurity and environmental considerations for synthetic cells, and a sustained scientific campaign against building mirror-image life has effectively fenced off part of the design space. A focused effort fits a Tier 2 focused research organization: one engineering roadmap, shared automated assembly, and milestones on sustained replication, rather than many separate grants. Artificial intelligence helps at design and search, and foundry automation is unusually applicable here, giving perhaps a three-fold speedup; but the acceptance test is a physical cell dividing for many generations, which no amount of compute can certify in advance.",
+  "gaps": "No counted spend: NSF Award Search was not queried and NIH RePORTER was blocked. No dollar figure for the Designer Cells program or Build-a-Cell network, and no check of whether a bottom-up integration milestone was claimed in late 2026."
+}
+]

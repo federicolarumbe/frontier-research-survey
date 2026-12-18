@@ -1,0 +1,1338 @@
+[
+ {
+  "id": "G01",
+  "name": "Economical fusion power",
+  "statement": "Build fusion power plants that deliver net electricity to the grid reliably at a cost competitive with other firm clean power.",
+  "cluster": "Energy and materials",
+  "status": {
+   "state": "partial progress",
+   "detail": "Scientific ignition achieved at the National Ignition Facility (NIF) in Dec 2022, with a record of about 8.6 MJ yield (target gain ~4) in 2025; no device has yet shown net gain at the plant level. Commonwealth Fusion Systems' SPARC tokamak was expected to begin operating late 2026 or early 2027 with Q>1 targeted in 2027; Helion targets electricity to Microsoft in 2028.",
+   "date_checked": "2026-12-16",
+   "sources": [
+    "https://lasers.llnl.gov/science/pursuit-of-ignition",
+    "https://www.notebookcheck.net/Laser-powered-fusion-NIF-hits-record-8-6-MJ-output.1019076.0.html",
+    "https://techcrunch.com/2026/08/15/every-fusion-startup-that-has-raised-over-100m/"
+   ]
+  },
+  "bottleneck": "Scale-up",
+  "year_posed": 1951,
+  "key_us_groups": [
+   {
+    "name": "DOE Office of Science, Fusion Energy Sciences (FES)",
+    "type": "federal program",
+    "role": "main federal funder; $806M FY2026"
+   },
+   {
+    "name": "Lawrence Livermore National Laboratory (NIF)",
+    "type": "national lab/FFRDC",
+    "role": "inertial fusion ignition (NNSA-funded)"
+   },
+   {
+    "name": "Princeton Plasma Physics Laboratory and General Atomics DIII-D",
+    "type": "national lab/FFRDC",
+    "role": "magnetic confinement research"
+   },
+   {
+    "name": "MIT Plasma Science and Fusion Center",
+    "type": "university",
+    "role": "high-field magnet design behind SPARC"
+   },
+   {
+    "name": "Commonwealth Fusion Systems",
+    "type": "startup",
+    "role": "SPARC tokamak, ARC plant in Virginia; ~$3.9B raised"
+   },
+   {
+    "name": "Helion Energy",
+    "type": "startup",
+    "role": "pulsed FRC; Microsoft PPA for 2028; ~$3.2B raised"
+   },
+   {
+    "name": "TAE Technologies, Pacific Fusion, Zap Energy, Xcimer, Inertia, Thea, Type One",
+    "type": "startup",
+    "role": "alternative concepts"
+   },
+   {
+    "name": "ARPA-E",
+    "type": "federal program",
+    "role": "$135M over 18 months for fusion (2026)"
+   }
+  ],
+  "annual_us_spend_musd": {
+   "federal": [
+    1300,
+    1700
+   ],
+   "corporate": [
+    2500,
+    3500
+   ],
+   "philanthropic": [
+    10,
+    50
+   ],
+   "ai_lab_compute": [
+    5,
+    30
+   ],
+   "total": [
+    3800,
+    5300
+   ],
+   "year": 2026,
+   "kind": "mixed",
+   "confidence": "medium",
+   "method": "Measured: FES $806M FY2026 enacted (~21% to ITER); NNSA inertial confinement fusion ~$0.6-0.7B (approx., not checked this pass); ARPA-E ~$90M/yr. Corporate: FIA global private raise $4.48B in year to mid-2026, US share assumed 60-75% (modeled).",
+   "sources": [
+    "https://www.everycrsreport.com/files/2026-02-27_R48866_f2332ffbe63cd2c9580cf46913b16f940904c970.pdf",
+    "https://www.everycrsreport.com/files/2026-04-17_R48694_8e605289d9a019ab5ec895a2df98f1b2afd93f1f.html",
+    "https://www.eenews.net/articles/fusion-investments-surge-69-percent-as-first-company-goes-public/",
+    "https://www.axios.com/2026/04/08/fusion-power-energy-federal-support-increase",
+    "https://techcrunch.com/2026/08/15/every-fusion-startup-that-has-raised-over-100m/"
+   ]
+  },
+  "us_fte_researchers": {
+   "range": [
+    6000,
+    10000
+   ],
+   "confidence": "low",
+   "method": "FIA reports >16,000 global fusion-company employees (US share assumed ~50%, technical share ~60%) plus ~2,000-3,000 public-sector FTE at labs and universities."
+  },
+  "output_signal": {
+   "papers_per_year": [
+    2500,
+    4500
+   ],
+   "source": "estimate (OpenAlex blocked from this environment); US-affiliated plasma/fusion papers"
+  },
+  "cost_to_solve_busd": {
+   "low": 20,
+   "central": 50,
+   "high": 150,
+   "reference_class": "ITER (~$25-65B total) and fission first-of-a-kind plant programs (Vogtle 3-4 ~$35B)",
+   "bottom_up": "5-10 parallel US concepts x $2-5B each to pilot plant, plus materials test facility (~$1-3B) and fuel-cycle/tritium work",
+   "assumptions": "'Solved' = first US plant selling >100 MWe net to the grid at <~$120/MWh with plausible path to cheaper nth-of-a-kind."
+  },
+  "p_solve": {
+   "by2035_current": 0.1,
+   "by2050_current": 0.45,
+   "by2035_focused": 0.15,
+   "by2050_focused": 0.55,
+   "focused_means": "Tier 3, $10B over 10 years, unless stated",
+   "basis": "Private capital already ~$3B/yr in US; extra $1B/yr mainly buys materials testing and tritium supply; commercial physics and engineering still unproven."
+  },
+  "value_if_solved": {
+   "usd_billions": [
+    200,
+    1000,
+    5000
+   ],
+   "metric": "market size x cost change plus avoided CO2 at EPA social cost of carbon (~$190/t, 2020 estimate at 2% discount)",
+   "qualitative_only": false,
+   "basis": "US power sector ~4,200 TWh/yr; firm clean supply at $10-30/MWh below alternatives on 20-50% of generation for decades, discounted; modeled, low confidence."
+  },
+  "ai_tractability": {
+   "score_0_5": 2,
+   "checkable_automatically": 2,
+   "data_available": 2,
+   "robotic_labs_possible": 1,
+   "instrument_free": 1,
+   "tau_0_1": 0.25,
+   "note": "AI helps plasma control (DeepMind/TCV, CFS-NVIDIA digital twin) and simulation; progress is gated by building and running large machines and by neutron-tolerant materials."
+  },
+  "core_model_params": {
+   "difficulty_researcher_years": {
+    "median": 150000,
+    "p10": 50000,
+    "p90": 500000
+   },
+   "experiment_ceiling_note": "Device construction (5-8 years per generation), neutron irradiation testing of materials, tritium breeding demonstration cannot be compressed by compute.",
+   "max_speedup_from_ai": 1.6
+  },
+  "dependencies": {
+   "upstream": [
+    {
+     "id": "G02",
+     "weight": 0.15,
+     "mechanism": "cheaper, higher-field magnets shrink magnetic-confinement devices"
+    },
+    {
+     "id": "G04",
+     "weight": 0.15,
+     "mechanism": "neutron-tolerant first-wall and blanket materials"
+    },
+    {
+     "id": "P06",
+     "weight": 0.05,
+     "mechanism": "better turbulence/transport prediction for confinement"
+    }
+   ],
+   "downstream": [
+    {
+     "id": "E02",
+     "weight": 0.1,
+     "mechanism": "cheap firm clean power lowers direct-air-capture cost"
+    },
+    {
+     "id": "G06",
+     "weight": 0.05,
+     "mechanism": "cheap power makes electrified ammonia easier"
+    }
+   ]
+  },
+  "program_design": {
+   "best_tier": 3,
+   "org_model": "national initiative",
+   "anchor_groups": [
+    "DOE FES Milestone-Based Fusion Development Program",
+    "LLNL",
+    "PPPL",
+    "MIT PSFC",
+    "Commonwealth Fusion Systems",
+    "Helion"
+   ],
+   "why": "Private money is funding devices; the public gap is shared infrastructure: a fusion prototypic neutron source, tritium supply and licensing, best run as a milestone-based public-private initiative."
+  },
+  "profile": "Economical fusion means a power plant that fuses light nuclei, makes more electricity than it consumes, runs reliably and sells power at a competitive price. Physics milestones have arrived: the National Ignition Facility (NIF) at Lawrence Livermore reached ignition in December 2022 and about 8.6 megajoules of yield in 2025, roughly four times the laser energy on target. But no machine has shown net electricity. In December 2026 the field waits on Commonwealth Fusion Systems' SPARC tokamak, due to start operating around the turn of the year and aiming for more fusion power than heating power (Q>1) in 2027, and on Helion, which promises Microsoft electricity in 2028. Money has shifted to private hands. The Fusion Industry Association counted a record $4.5 billion raised worldwide in the year to mid-2026, most of it by US firms; Commonwealth has raised about $3.9 billion and Helion $3.2 billion. Federal support is around $1.3 to 1.7 billion a year: the Department of Energy (DOE) Fusion Energy Sciences program got $806 million in fiscal 2026, plus inertial-fusion work at the National Nuclear Security Administration and a $135 million ARPA-E (Advanced Research Projects Agency-Energy) commitment. A focused effort would not build another flagship tokamak; it would fund what no single company will: a materials irradiation facility, tritium fuel supply, blanket testing and a clear licensing path, tied to company milestones. AI helps with plasma control, digital twins and design search, but the timeline is set by building and running machines and testing materials under neutrons, so AI speeds the whole effort perhaps 1.5 times.",
+  "gaps": "NNSA inertial confinement fusion budget and DIII-D/NSTX-U operating figures not verified this pass; US share of private fusion funding modeled; SPARC first-plasma status as of mid-Dec 2026 not confirmed; paper counts estimated because OpenAlex was unreachable."
+ },
+ {
+  "id": "G02",
+  "name": "Room-temperature, ambient-pressure superconductors",
+  "statement": "Find a material that conducts electricity with zero resistance at room temperature and ordinary pressure, and can be made in useful form.",
+  "cluster": "Energy and materials",
+  "status": {
+   "state": "open",
+   "detail": "No verified room-temperature, ambient-pressure superconductor exists; hydrides superconduct near room temperature only at megabar pressures, and the 2023 LK-99 and lutetium hydride claims failed replication (the latter's paper was retracted). The University of Houston reported a new ambient-pressure Tc record in March 2026 via pressure-quench methods, still well below room temperature (exact value not verified here).",
+   "date_checked": "2026-12-16",
+   "sources": [
+    "https://www.uh.edu/news-events/stories/2026/march/03102026-ambient-pressure-superconductivity-record.php",
+    "https://www.scientificamerican.com/article/viral-new-superconductivity-claims-leave-many-scientists-skeptical/",
+    "https://www.wikipedia.org/wiki/Room-temperature_superconductor"
+   ]
+  },
+  "bottleneck": "Search, Experiment",
+  "year_posed": 1911,
+  "key_us_groups": [
+   {
+    "name": "DOE Basic Energy Sciences (BES) materials sciences and condensed matter",
+    "type": "federal program",
+    "role": "main federal funder"
+   },
+   {
+    "name": "NSF Division of Materials Research and National High Magnetic Field Laboratory",
+    "type": "federal program",
+    "role": "grants and user facility"
+   },
+   {
+    "name": "University of Houston, Texas Center for Superconductivity",
+    "type": "university",
+    "role": "pressure-quench, high-Tc search"
+   },
+   {
+    "name": "Argonne, Brookhaven, Los Alamos, Ames national labs",
+    "type": "national lab/FFRDC",
+    "role": "synthesis and characterization"
+   },
+   {
+    "name": "Periodic Labs",
+    "type": "startup",
+    "role": "AI plus autonomous lab; superconductors a stated target; $300M seed (2025)"
+   },
+   {
+    "name": "Google DeepMind, Microsoft Research AI for Science",
+    "type": "corporate/AI lab",
+    "role": "ML crystal and property prediction"
+   }
+  ],
+  "annual_us_spend_musd": {
+   "federal": [
+    100,
+    250
+   ],
+   "corporate": [
+    10,
+    60
+   ],
+   "philanthropic": [
+    5,
+    20
+   ],
+   "ai_lab_compute": [
+    10,
+    60
+   ],
+   "total": [
+    125,
+    390
+   ],
+   "year": 2025,
+   "kind": "modeled",
+   "confidence": "low",
+   "method": "Share (~5-10%) of BES $2.68B FY2026 plus NSF DMR condensed-matter grants attributable to superconductivity search; corporate = slice of Periodic Labs and AI-lab materials teams.",
+   "sources": [
+    "https://www.everycrsreport.com/files/2026-04-17_R48694_8e605289d9a019ab5ec895a2df98f1b2afd93f1f.html",
+    "https://techcrunch.com/2025/09/30/former-openai-and-deepmind-researchers-raise-whopping-300m-seed-to-automate-science"
+   ]
+  },
+  "us_fte_researchers": {
+   "range": [
+    800,
+    2000
+   ],
+   "confidence": "low",
+   "method": "US condensed-matter groups working on superconductivity synthesis/theory, estimated from field size."
+  },
+  "output_signal": {
+   "papers_per_year": [
+    2000,
+    3500
+   ],
+   "source": "estimate (OpenAlex blocked); US-affiliated superconductivity papers"
+  },
+  "cost_to_solve_busd": {
+   "low": 0.3,
+   "central": 3,
+   "high": 20,
+   "reference_class": "Discovery of cuprates (1986, small team) vs decades of cuprate/hydride programs",
+   "bottom_up": "1,000-3,000 researchers x 10 years x $0.3M plus autonomous-synthesis labs (~$0.5-1B)",
+   "assumptions": "Assumes such a material exists in reachable chemistry; if not, no spend solves it (high end reflects that)."
+  },
+  "p_solve": {
+   "by2035_current": 0.05,
+   "by2050_current": 0.15,
+   "by2035_focused": 0.08,
+   "by2050_focused": 0.25,
+   "focused_means": "Tier 2, $1B over 10 years (AI-guided autonomous search)",
+   "basis": "Discovery-type problem with heavy tail; no theory guarantees existence; AI search widens coverage but candidate quality is the limit."
+  },
+  "value_if_solved": {
+   "usd_billions": [
+    50,
+    500,
+    3000
+   ],
+   "metric": "option value: transmission losses, magnets (MRI, fusion, motors), electronics",
+   "qualitative_only": true,
+   "basis": "US T&D losses ~5% of ~$500B/yr retail electricity plus cheaper magnets; lower bound if material is brittle or costly; modeled."
+  },
+  "ai_tractability": {
+   "score_0_5": 3,
+   "checkable_automatically": 2,
+   "data_available": 2,
+   "robotic_labs_possible": 3,
+   "instrument_free": 3,
+   "tau_0_1": 0.5,
+   "note": "ML can screen millions of candidates and estimate electron-phonon Tc; unconventional mechanisms remain hard to predict, and synthesis plus transport measurements must be done physically."
+  },
+  "core_model_params": {
+   "difficulty_researcher_years": {
+    "median": 40000,
+    "p10": 5000,
+    "p90": 300000
+   },
+   "experiment_ceiling_note": "Synthesis, phase purity and resistance/Meissner measurements; metastable phases need special processing.",
+   "max_speedup_from_ai": 4.0
+  },
+  "dependencies": {
+   "upstream": [
+    {
+     "id": "P09",
+     "weight": 0.3,
+     "mechanism": "understanding cuprate pairing would guide design"
+    },
+    {
+     "id": "G04",
+     "weight": 0.3,
+     "mechanism": "accurate property prediction narrows search"
+    },
+    {
+     "id": "G07",
+     "weight": 0.05,
+     "mechanism": "quantum simulation of correlated electrons"
+    }
+   ],
+   "downstream": [
+    {
+     "id": "G01",
+     "weight": 0.15,
+     "mechanism": "cheaper high-field magnets"
+    },
+    {
+     "id": "G03",
+     "weight": 0.05,
+     "mechanism": "lossless transmission reduces storage need"
+    },
+    {
+     "id": "C04",
+     "weight": 0.1,
+     "mechanism": "low-loss interconnects and superconducting logic"
+    }
+   ]
+  },
+  "program_design": {
+   "best_tier": 2,
+   "org_model": "ARPA-style",
+   "anchor_groups": [
+    "DOE BES",
+    "NSF MagLab",
+    "University of Houston",
+    "Periodic Labs",
+    "Argonne"
+   ],
+   "why": "A searchable discovery problem suited to a program manager funding AI-guided, autonomous synthesis across several teams with shared validation standards to filter false claims."
+  },
+  "profile": "A room-temperature, ambient-pressure superconductor would carry current with no resistance in ordinary conditions. Known high-temperature superconductors, the cuprates, need cooling below about 140 kelvin at ambient pressure; hydrogen-rich compounds superconduct near room temperature only when squeezed to more than a million atmospheres. As of December 2026 the problem is open. The 2023 claims for LK-99 and a lutetium hydride failed replication, and the University of Houston's March 2026 pressure-quench work set a new ambient-pressure record that remains far below room temperature. US work is spread across the Department of Energy (DOE) Basic Energy Sciences (BES) program, which received $2.68 billion in fiscal 2026 for all of its research, the National Science Foundation (NSF) materials division, national laboratories and university groups. Spending specifically on finding new superconductors is perhaps $125-390 million a year, a modeled estimate. New entrants are AI-first: Periodic Labs, founded by former OpenAI and Google DeepMind researchers with a $300 million seed round, names superconductors as a target for its autonomous labs. A focused effort would be an ARPA-style program of about $1 billion that pairs machine-learning screening with robotic synthesis and a shared, strict verification protocol. AI is well suited to the search, and could make it about four times faster, but every candidate must still be made and measured, and nobody knows whether such a material exists in reachable chemistry. The chance of success by 2050 is low, about 15 to 25 percent.",
+  "gaps": "BES/NSF spend on superconductivity not broken out; UH March 2026 Tc value not read (fetch budget exhausted); Periodic Labs' 2026 results unknown; paper counts estimated."
+ },
+ {
+  "id": "G03",
+  "name": "Grid-scale energy storage",
+  "statement": "Store electricity for hours to days at a cost low enough (about $0.05/kWh levelized for 10+ hour duration) to firm a mostly variable-renewable grid.",
+  "cluster": "Energy and materials",
+  "status": {
+   "state": "partial progress",
+   "detail": "Lithium-ion has solved short-duration (2-4 h) storage: BNEF put stationary pack prices near $70/kWh in Dec 2025 and US deployments are at record levels. Long-duration storage (10-100+ h) at the DOE Long Duration Storage Shot target (90% cost cut, by 2030) is not yet reached; Form Energy's iron-air 100-hour batteries are entering commercial deployment after a $750M raise in Aug 2026.",
+   "date_checked": "2026-12-16",
+   "sources": [
+    "https://about.bnef.com/insights/clean-energy/lithium-ion-battery-pack-prices-fall-to-108-per-kilowatt-hour",
+    "https://techcrunch.com/2026/08/12/form-energy-raises-750m-to-build-more-100-hour-batteries-for-the-grid",
+    "https://www.technologyreview.com/2026/10/06/1145020/2026-climate-tech-companies-to-watch-form-energy-iron-batteries/"
+   ]
+  },
+  "bottleneck": "Cost, Scale-up",
+  "year_posed": 2000,
+  "key_us_groups": [
+   {
+    "name": "DOE Office of Electricity (energy storage program)",
+    "type": "federal program",
+    "role": "grid storage R&D, $235M office FY2026"
+   },
+   {
+    "name": "DOE EERE and ARPA-E",
+    "type": "federal program",
+    "role": "battery and LDES R&D"
+   },
+   {
+    "name": "DOE BES Energy Storage Research Alliance (Argonne-led)",
+    "type": "national lab/FFRDC",
+    "role": "basic battery science hub"
+   },
+   {
+    "name": "Pacific Northwest and Sandia national labs",
+    "type": "national lab/FFRDC",
+    "role": "grid storage testing, flow batteries"
+   },
+   {
+    "name": "Form Energy",
+    "type": "startup",
+    "role": "iron-air 100-hour batteries"
+   },
+   {
+    "name": "Tesla Energy, Fluence, ESS Inc, Eos Energy",
+    "type": "corporate/AI lab",
+    "role": "deployment and alternative chemistries"
+   }
+  ],
+  "annual_us_spend_musd": {
+   "federal": [
+    300,
+    700
+   ],
+   "corporate": [
+    1500,
+    4000
+   ],
+   "philanthropic": [
+    10,
+    50
+   ],
+   "ai_lab_compute": [
+    5,
+    30
+   ],
+   "total": [
+    1800,
+    4800
+   ],
+   "year": 2026,
+   "kind": "mixed",
+   "confidence": "low",
+   "method": "Measured office totals (OE $235M, EERE $3.1B, ARPA-E $350M FY2026) times modeled storage shares; corporate = stationary-storage R&D plus LDES venture rounds (Form $750M 2026).",
+   "sources": [
+    "https://www.everycrsreport.com/files/2026-04-17_R48694_8e605289d9a019ab5ec895a2df98f1b2afd93f1f.html",
+    "https://techcrunch.com/2026/08/12/form-energy-raises-750m-to-build-more-100-hour-batteries-for-the-grid"
+   ]
+  },
+  "us_fte_researchers": {
+   "range": [
+    5000,
+    12000
+   ],
+   "confidence": "low",
+   "method": "Battery and grid-storage R&D staff at labs, universities and companies, estimated."
+  },
+  "output_signal": {
+   "papers_per_year": [
+    8000,
+    15000
+   ],
+   "source": "estimate (OpenAlex blocked); US-affiliated battery/grid storage papers"
+  },
+  "cost_to_solve_busd": {
+   "low": 5,
+   "central": 15,
+   "high": 40,
+   "reference_class": "Lithium-ion cost decline 2010-2025 (~90%), driven by EV scale-up worth hundreds of billions in manufacturing",
+   "bottom_up": "R&D ~$1-2B/yr for 10 years plus first-of-a-kind deployment subsidies for 3-5 LDES chemistries",
+   "assumptions": "'Solved' = 10-100 h storage at ~$0.05/kWh levelized, deployed at GW scale; much of the cost is learning-by-doing, not research."
+  },
+  "p_solve": {
+   "by2035_current": 0.35,
+   "by2050_current": 0.75,
+   "by2035_focused": 0.5,
+   "by2050_focused": 0.85,
+   "focused_means": "Tier 3, $10B over 10 years, unless stated",
+   "basis": "Multiple credible chemistries (iron-air, sodium, flow, thermal) already near commercial; risk is cost and scale, not physics."
+  },
+  "value_if_solved": {
+   "usd_billions": [
+    100,
+    500,
+    1500
+   ],
+   "metric": "system cost savings x market (avoided firm capacity and curtailment) plus avoided CO2 at EPA social cost of carbon",
+   "qualitative_only": false,
+   "basis": "Decarbonization studies find cheap LDES cuts deep-decarbonization system costs by roughly 10-40%; modeled on US power spend ~$500B/yr, low confidence."
+  },
+  "ai_tractability": {
+   "score_0_5": 2,
+   "checkable_automatically": 2,
+   "data_available": 3,
+   "robotic_labs_possible": 3,
+   "instrument_free": 3,
+   "tau_0_1": 0.35,
+   "note": "AI helps electrolyte/electrode screening and battery-life prediction; cycle-life testing and manufacturing scale-up are slow and physical."
+  },
+  "core_model_params": {
+   "difficulty_researcher_years": {
+    "median": 30000,
+    "p10": 10000,
+    "p90": 100000
+   },
+   "experiment_ceiling_note": "Years-long cycle-life and degradation testing; factory scale-up and learning curves.",
+   "max_speedup_from_ai": 2.0
+  },
+  "dependencies": {
+   "upstream": [
+    {
+     "id": "G04",
+     "weight": 0.2,
+     "mechanism": "designing cheap, durable electrode and electrolyte materials"
+    },
+    {
+     "id": "G02",
+     "weight": 0.05,
+     "mechanism": "lossless long-distance transmission reduces storage need"
+    }
+   ],
+   "downstream": [
+    {
+     "id": "E02",
+     "weight": 0.05,
+     "mechanism": "cheap firmed renewables lower carbon-removal energy cost"
+    },
+    {
+     "id": "G06",
+     "weight": 0.05,
+     "mechanism": "enables intermittent-power-driven ammonia synthesis"
+    },
+    {
+     "id": "G05",
+     "weight": 0.05,
+     "mechanism": "chemical-fuel storage competes and complements"
+    }
+   ]
+  },
+  "program_design": {
+   "best_tier": 3,
+   "org_model": "national initiative",
+   "anchor_groups": [
+    "DOE Office of Electricity",
+    "Argonne ESRA",
+    "PNNL",
+    "Form Energy",
+    "Sandia"
+   ],
+   "why": "Science is mostly there; the gap is cost via deployment and manufacturing learning, which needs a demonstration and procurement program rather than pure research."
+  },
+  "profile": "Grid-scale energy storage means storing electricity cheaply enough to keep a grid dominated by wind and solar reliable through nights, calm weeks and seasons. Short-duration storage is largely solved: lithium-ion stationary packs fell to around $70 per kilowatt-hour in BloombergNEF's December 2025 survey, and batteries are now routinely built for two to four hours of output. The open problem is long-duration energy storage (LDES), 10 to 100 hours or more, at about one tenth of 2020 costs, the Department of Energy (DOE) Long Duration Storage Shot target. In 2026 Form Energy, which makes 100-hour iron-air batteries, raised $750 million and signed large contracts, including with data-center developers. Federal support runs through the DOE Office of Electricity ($235 million in fiscal 2026), the Office of Energy Efficiency and Renewable Energy (EERE, $3.1 billion, down from $3.46 billion), ARPA-E (Advanced Research Projects Agency-Energy, cut to $350 million) and the Argonne-led Energy Storage Research Alliance. Total US research spending relevant to storage is roughly $2-5 billion a year, mostly corporate; the figure is modeled. Because several chemistries already work, a focused effort looks like a $10 billion national program that buys demonstrations and drives manufacturing learning, not one that funds basic science. AI can speed materials screening and battery-life prediction, but multi-year cycle testing and factory scale-up limit the gain to about twice as fast. Success by 2050 is likely, at about 75 percent on current trends.",
+  "gaps": "Storage-specific shares of OE/EERE/ARPA-E budgets not measured; corporate R&D (Tesla etc.) not broken out in filings; Earthshot target figure from memory of DOE program, not re-fetched."
+ },
+ {
+  "id": "G04",
+  "name": "First-principles materials design",
+  "statement": "Predict from physics and data, before synthesis, which materials can be made and what properties they will have, reliably enough to design materials to specification.",
+  "cluster": "Energy and materials",
+  "status": {
+   "state": "partial progress",
+   "detail": "ML interatomic potentials and generative models (DeepMind GNoME, Microsoft MatterGen, Meta OMat) predict stability at scale; GNoME (2023) proposed ~380,000 stable crystals but follow-up critiques questioned novelty and A-Lab synthesis claims. Synthesizability, defects and property prediction for correlated materials remain unsolved; well-funded AI-science startups (Periodic Labs, Lila Sciences) launched 2025.",
+   "date_checked": "2026-12-16",
+   "sources": [
+    "https://techcrunch.com/2025/09/30/former-openai-and-deepmind-researchers-raise-whopping-300m-seed-to-automate-science",
+    "https://finance.yahoo.com/news/exclusive-ai-lab-lila-sciences-101645837.html"
+   ]
+  },
+  "bottleneck": "Compute, Data",
+  "year_posed": 1964,
+  "key_us_groups": [
+   {
+    "name": "DOE BES and Advanced Scientific Computing Research; Genesis Mission",
+    "type": "federal program",
+    "role": "materials theory, exascale compute, AI-for-science"
+   },
+   {
+    "name": "Materials Project (Lawrence Berkeley National Lab)",
+    "type": "national lab/FFRDC",
+    "role": "open DFT database and A-Lab autonomous synthesis"
+   },
+   {
+    "name": "NSF Materials Genome Initiative / DMREF",
+    "type": "federal program",
+    "role": "computation-driven materials grants"
+   },
+   {
+    "name": "Google DeepMind (GNoME)",
+    "type": "corporate/AI lab",
+    "role": "graph-network stability prediction"
+   },
+   {
+    "name": "Microsoft Research AI for Science (MatterGen/MatterSim)",
+    "type": "corporate/AI lab",
+    "role": "generative materials models"
+   },
+   {
+    "name": "Periodic Labs",
+    "type": "startup",
+    "role": "AI scientist plus autonomous lab; $300M seed"
+   },
+   {
+    "name": "Lila Sciences",
+    "type": "startup",
+    "role": "'scientific superintelligence' autonomous labs; >$1.3B valuation"
+   }
+  ],
+  "annual_us_spend_musd": {
+   "federal": [
+    300,
+    700
+   ],
+   "corporate": [
+    200,
+    600
+   ],
+   "philanthropic": [
+    10,
+    50
+   ],
+   "ai_lab_compute": [
+    100,
+    400
+   ],
+   "total": [
+    610,
+    1750
+   ],
+   "year": 2026,
+   "kind": "modeled",
+   "confidence": "low",
+   "method": "Share of BES ($2.68B FY2026) and ASCR for materials theory/computation plus NSF DMREF; corporate = AI-lab materials teams plus startup burn (Periodic, Lila partly materials).",
+   "sources": [
+    "https://www.everycrsreport.com/files/2026-04-17_R48694_8e605289d9a019ab5ec895a2df98f1b2afd93f1f.html",
+    "https://techcrunch.com/2025/10/20/top-openai-google-brain-researchers-set-off-a-300m-vc-frenzy-for-their-startup-periodic-labs",
+    "https://finance.yahoo.com/news/exclusive-ai-lab-lila-sciences-101645837.html"
+   ]
+  },
+  "us_fte_researchers": {
+   "range": [
+    3000,
+    7000
+   ],
+   "confidence": "low",
+   "method": "Computational materials scientists in US labs, universities and AI companies, estimated."
+  },
+  "output_signal": {
+   "papers_per_year": [
+    6000,
+    12000
+   ],
+   "source": "estimate (OpenAlex blocked); US-affiliated computational/ML materials papers"
+  },
+  "cost_to_solve_busd": {
+   "low": 2,
+   "central": 6,
+   "high": 20,
+   "reference_class": "AlphaFold/protein structure (PDB data built over ~50 years at ~$1B+ cumulative, model costs small)",
+   "bottom_up": "Generate a 'PDB for materials' via autonomous labs (~$1-3B), 2,000 researchers x 10 years, plus frontier compute ~$0.3B/yr",
+   "assumptions": "'Solved' = routine in-silico prediction of synthesizable materials and key properties with experiment-level accuracy across chemistries."
+  },
+  "p_solve": {
+   "by2035_current": 0.25,
+   "by2050_current": 0.6,
+   "by2035_focused": 0.4,
+   "by2050_focused": 0.75,
+   "focused_means": "Tier 3, $10B over 10 years, unless stated",
+   "basis": "Fast AI progress on stability; synthesis and correlated-electron properties lag; data generation is the main cost."
+  },
+  "value_if_solved": {
+   "usd_billions": [
+    200,
+    1000,
+    3000
+   ],
+   "metric": "option value: faster, cheaper materials R&D across batteries, catalysts, semiconductors",
+   "qualitative_only": true,
+   "basis": "US materials-intensive R&D is tens of $B/yr; halving time-to-material (~15-20 years historically) is worth roughly this range; lower bound."
+  },
+  "ai_tractability": {
+   "score_0_5": 4,
+   "checkable_automatically": 3,
+   "data_available": 3,
+   "robotic_labs_possible": 4,
+   "instrument_free": 4,
+   "tau_0_1": 0.6,
+   "note": "Simulation outputs are checkable and labs automate well; experimental data on synthesis is the scarce input."
+  },
+  "core_model_params": {
+   "difficulty_researcher_years": {
+    "median": 25000,
+    "p10": 8000,
+    "p90": 80000
+   },
+   "experiment_ceiling_note": "Synthesis routes and characterization data must be generated physically; exotic properties need beamline time.",
+   "max_speedup_from_ai": 6.0
+  },
+  "dependencies": {
+   "upstream": [
+    {
+     "id": "C06",
+     "weight": 0.3,
+     "mechanism": "automated science loops generate data and hypotheses"
+    },
+    {
+     "id": "C05",
+     "weight": 0.1,
+     "mechanism": "general-purpose lab robotics"
+    },
+    {
+     "id": "G07",
+     "weight": 0.15,
+     "mechanism": "quantum simulation for strongly correlated materials"
+    }
+   ],
+   "downstream": [
+    {
+     "id": "G02",
+     "weight": 0.3,
+     "mechanism": "targeted superconductor search"
+    },
+    {
+     "id": "G03",
+     "weight": 0.2,
+     "mechanism": "battery materials design"
+    },
+    {
+     "id": "G05",
+     "weight": 0.25,
+     "mechanism": "photocatalyst and absorber design"
+    },
+    {
+     "id": "G06",
+     "weight": 0.25,
+     "mechanism": "nitrogen-reduction catalyst design"
+    },
+    {
+     "id": "C04",
+     "weight": 0.15,
+     "mechanism": "beyond-CMOS device materials"
+    },
+    {
+     "id": "G01",
+     "weight": 0.15,
+     "mechanism": "radiation-tolerant materials"
+    }
+   ]
+  },
+  "program_design": {
+   "best_tier": 3,
+   "org_model": "AI-lab/university alliance",
+   "anchor_groups": [
+    "LBNL Materials Project/A-Lab",
+    "DOE Genesis Mission",
+    "Google DeepMind",
+    "Microsoft Research",
+    "Periodic Labs",
+    "Argonne"
+   ],
+   "why": "Hub problem for the cluster: needs a large open experimental dataset from networked autonomous labs plus frontier models, best built jointly by national labs and AI companies."
+  },
+  "profile": "First-principles materials design means predicting, before anyone goes into the lab, which materials can actually be made and what they will do: conduct, catalyze, store charge or survive radiation. Density functional theory (DFT) made stability predictions routine, and since 2023 machine-learning models have scaled them by orders of magnitude. Google DeepMind's GNoME proposed about 380,000 new stable crystals, and Microsoft's MatterGen generates candidates to order. Critics showed that many GNoME predictions were trivial variants and that early autonomous-synthesis claims were overstated. Synthesizability, defects and the properties of strongly correlated materials remain hard. As of December 2026 the problem shows partial progress. US players include the Department of Energy's (DOE) Basic Energy Sciences and computing programs, the Materials Project and A-Lab at Lawrence Berkeley National Laboratory, National Science Foundation (NSF) Materials Genome grants, and DOE's Genesis Mission for AI-driven science. Since 2025 they have been joined by AI-first startups: Periodic Labs ($300 million seed) and Lila Sciences (valued above $1.3 billion). Annual US spend is a modeled $0.6-1.75 billion. This is the hub of the cluster: better design tools cut the difficulty of superconductors, batteries, solar fuels and nitrogen catalysts. A focused $10 billion alliance between AI labs and national labs would build a 'Protein Data Bank for materials': networked robotic labs that produce standardized synthesis and property data to train and test models. AI tractability is high, but generating the data needs physical experiments, so the realistic speed-up is about six times.",
+  "gaps": "No measured breakout of materials-theory spend; Periodic Labs/Lila 2026 rounds and results not verified; Genesis Mission materials allocation unknown; paper counts estimated."
+ },
+ {
+  "id": "G05",
+  "name": "Artificial photosynthesis and solar fuels",
+  "statement": "Convert sunlight, water and CO2 directly into fuels or chemicals efficiently, durably and cheaply enough to compete with fossil fuels or PV-plus-electrolysis.",
+  "cluster": "Energy and materials",
+  "status": {
+   "state": "partial progress",
+   "detail": "Lab devices exceed ~10-19% solar-to-hydrogen efficiency but last hours to weeks and use costly materials; CO2-to-fuel selectivity and stability remain poor. DOE's two solar-fuels hubs (LiSA, CHASE) continue basic research; no commercial direct solar-fuel product exists, and PV plus electrolysis is the competing path.",
+   "date_checked": "2026-12-16",
+   "sources": [
+    "https://science.osti.gov/bes/Research/DOE-Energy-Innovation-Hubs",
+    "https://cce.caltech.edu/news-and-events/news/caltech-led-research-partnership-lands-60-million-department-energy-project-advance-fuels-sunlight",
+    "https://www.energy.gov/node/4514375"
+   ]
+  },
+  "bottleneck": "Experiment",
+  "year_posed": 1912,
+  "key_us_groups": [
+   {
+    "name": "Liquid Sunlight Alliance (LiSA), Caltech/LBNL-led",
+    "type": "national lab/FFRDC",
+    "role": "DOE BES solar-fuels hub"
+   },
+   {
+    "name": "Center for Hybrid Approaches in Solar Energy to Liquid Fuels (CHASE), UNC-led",
+    "type": "university",
+    "role": "DOE BES solar-fuels hub"
+   },
+   {
+    "name": "DOE BES Solar Photochemistry program",
+    "type": "federal program",
+    "role": "core research grants"
+   },
+   {
+    "name": "NREL",
+    "type": "national lab/FFRDC",
+    "role": "photoelectrochemistry and efficiency records"
+   },
+   {
+    "name": "Twelve, Air Company (CO2 electrolysis)",
+    "type": "startup",
+    "role": "adjacent power-to-fuels commercialization"
+   }
+  ],
+  "annual_us_spend_musd": {
+   "federal": [
+    80,
+    200
+   ],
+   "corporate": [
+    20,
+    100
+   ],
+   "philanthropic": [
+    5,
+    30
+   ],
+   "ai_lab_compute": [
+    1,
+    10
+   ],
+   "total": [
+    106,
+    340
+   ],
+   "year": 2025,
+   "kind": "modeled",
+   "confidence": "low",
+   "method": "Hub awards (~$20M/yr each, from DOE announcements) plus BES photochemistry/catalysis share and NSF CHE grants; corporate only adjacent CO2-electrolysis startups.",
+   "sources": [
+    "https://www.energy.gov/node/4514375",
+    "https://science.osti.gov/bes/Research/DOE-Energy-Innovation-Hubs",
+    "https://www.everycrsreport.com/files/2026-04-17_R48694_8e605289d9a019ab5ec895a2df98f1b2afd93f1f.html"
+   ]
+  },
+  "us_fte_researchers": {
+   "range": [
+    800,
+    2000
+   ],
+   "confidence": "low",
+   "method": "Hub staff plus university photoelectrochemistry groups, estimated."
+  },
+  "output_signal": {
+   "papers_per_year": [
+    2500,
+    5000
+   ],
+   "source": "estimate (OpenAlex blocked)"
+  },
+  "cost_to_solve_busd": {
+   "low": 2,
+   "central": 8,
+   "high": 25,
+   "reference_class": "JCAP (2010-2020, ~$250M) produced records but no durable device; PV module cost-down program (~decades, tens of $B globally)",
+   "bottom_up": "1,500 researchers x 10 years x $0.3M plus pilot plants ~$1-3B",
+   "assumptions": "'Solved' = integrated device >10% solar-to-fuel efficiency, >10-year life, fuel cost competitive with PV-plus-electrolysis."
+  },
+  "p_solve": {
+   "by2035_current": 0.1,
+   "by2050_current": 0.4,
+   "by2035_focused": 0.2,
+   "by2050_focused": 0.55,
+   "focused_means": "Tier 2, $1B over 10 years",
+   "basis": "Decades of slow progress on durability; may be overtaken by cheaper PV+electrolysis which reduces the incentive."
+  },
+  "value_if_solved": {
+   "usd_billions": [
+    20,
+    150,
+    800
+   ],
+   "metric": "cost change x US liquid fuels/chemicals market plus avoided CO2 at EPA social cost of carbon",
+   "qualitative_only": false,
+   "basis": "Value is the margin over PV-plus-electrolysis, not over fossil fuels, so modest unless much cheaper; modeled."
+  },
+  "ai_tractability": {
+   "score_0_5": 3,
+   "checkable_automatically": 2,
+   "data_available": 2,
+   "robotic_labs_possible": 4,
+   "instrument_free": 3,
+   "tau_0_1": 0.4,
+   "note": "Catalyst and absorber screening suit autonomous labs; long-term durability testing is slow."
+  },
+  "core_model_params": {
+   "difficulty_researcher_years": {
+    "median": 25000,
+    "p10": 8000,
+    "p90": 100000
+   },
+   "experiment_ceiling_note": "Durability testing over thousands of hours, outdoor pilot operation.",
+   "max_speedup_from_ai": 2.5
+  },
+  "dependencies": {
+   "upstream": [
+    {
+     "id": "G04",
+     "weight": 0.25,
+     "mechanism": "design of stable absorbers and selective catalysts"
+    },
+    {
+     "id": "G07",
+     "weight": 0.05,
+     "mechanism": "simulation of catalytic intermediates"
+    }
+   ],
+   "downstream": [
+    {
+     "id": "E02",
+     "weight": 0.1,
+     "mechanism": "solar-driven CO2 conversion as a carbon sink or utilization route"
+    },
+    {
+     "id": "G03",
+     "weight": 0.1,
+     "mechanism": "fuels as seasonal storage"
+    }
+   ]
+  },
+  "program_design": {
+   "best_tier": 2,
+   "org_model": "ARPA-style",
+   "anchor_groups": [
+    "LiSA (Caltech/LBNL)",
+    "CHASE (UNC)",
+    "NREL"
+   ],
+   "why": "Clear device targets (efficiency, lifetime, cost) suit milestone-driven program management with autonomous screening labs."
+  },
+  "profile": "Artificial photosynthesis aims to do what leaves do, but better: use sunlight to split water or turn carbon dioxide into fuels and chemicals in a single device. Laboratory devices have shown solar-to-hydrogen efficiencies of about 10 to 19 percent, far above plants, but they degrade within hours or weeks and often use costly materials. Turning CO2 into specific fuels remains poorly selective. As of December 2026 there is no commercial direct solar-fuels product, and the field's main competitor is the simpler route of solar panels powering electrolyzers, whose costs keep falling. The US effort centers on two Department of Energy (DOE) Basic Energy Sciences hubs, the Liquid Sunlight Alliance (LiSA), led by Caltech with Lawrence Berkeley National Laboratory, and the Center for Hybrid Approaches in Solar Energy to Liquid Fuels (CHASE) led by the University of North Carolina, plus the National Renewable Energy Laboratory (NREL) and university groups. Spending is modest, an estimated $100-340 million a year, nearly all federal; CO2-electrolysis startups such as Twelve work on adjacent technology. A focused program would be ARPA-style, at about $1 billion, with hard targets: more than 10 percent efficiency, ten-year lifetime and a fuel cost below photovoltaics plus electrolysis. Autonomous labs could screen catalysts and light absorbers quickly, but durability tests run in real time, so AI speeds the work about 2.5 times. The value depends on beating a fast-improving alternative, which keeps the expected payoff moderate.",
+  "gaps": "LiSA/CHASE current-year budgets and renewal status not confirmed (fetch budget exhausted); efficiency records cited from general knowledge, not re-verified; paper counts estimated."
+ },
+ {
+  "id": "G06",
+  "name": "Ambient-condition nitrogen fixation (a Haber–Bosch alternative)",
+  "statement": "Make ammonia from N2 at near-ambient temperature and pressure (electrochemically, catalytically or biologically) at cost and scale competitive with Haber–Bosch.",
+  "cluster": "Energy and materials",
+  "status": {
+   "state": "open",
+   "detail": "Lithium-mediated electrochemical synthesis (DTU, Monash, Stanford and others) now reaches high Faradaic efficiency at tens to hundreds of mA/cm2 but with low energy efficiency and lithium consumption; many aqueous nitrogen-reduction claims were contamination artifacts. Plasma (Nitricity) and microbial (Pivot Bio) approaches are commercial niches; no route competes with Haber–Bosch at scale.",
+   "date_checked": "2026-12-16",
+   "sources": [
+    "https://www.monash.edu/science/news-events/news/2026/new-electrode-design-breaks-key-barrier-to-greener-ammonia-production",
+    "https://par.nsf.gov/biblio/10618872-sodium-mediated-redox-cascade-electrochemical-ammonia-synthesis",
+    "https://www.energy.gov/node/4861075"
+   ]
+  },
+  "bottleneck": "Experiment",
+  "year_posed": 1913,
+  "key_us_groups": [
+   {
+    "name": "Stanford SUNCAT and Jaramillo group",
+    "type": "university",
+    "role": "lithium-mediated electrochemical synthesis"
+   },
+   {
+    "name": "DOE BES catalysis and EERE Hydrogen/Industrial programs",
+    "type": "federal program",
+    "role": "basic and applied funding"
+   },
+   {
+    "name": "NSF CBET/CHE and NSF Center for Synthetic Organic Electrochemistry-type centers",
+    "type": "federal program",
+    "role": "grants"
+   },
+   {
+    "name": "Nitricity",
+    "type": "startup",
+    "role": "plasma-based nitrogen fertilizer"
+   },
+   {
+    "name": "Pivot Bio",
+    "type": "startup",
+    "role": "engineered nitrogen-fixing soil microbes"
+   },
+   {
+    "name": "Idaho and Pacific Northwest national labs",
+    "type": "national lab/FFRDC",
+    "role": "ammonia process R&D"
+   }
+  ],
+  "annual_us_spend_musd": {
+   "federal": [
+    40,
+    120
+   ],
+   "corporate": [
+    30,
+    120
+   ],
+   "philanthropic": [
+    5,
+    30
+   ],
+   "ai_lab_compute": [
+    1,
+    10
+   ],
+   "total": [
+    76,
+    280
+   ],
+   "year": 2025,
+   "kind": "modeled",
+   "confidence": "low",
+   "method": "Grant-level estimate for electrochemical/biological N2 reduction across BES, NSF, USDA, ARPA-E legacy REFUEL; corporate = startup R&D burn.",
+   "sources": [
+    "https://par.nsf.gov/search/award_ids:2204756",
+    "https://www.everycrsreport.com/files/2026-04-17_R48694_8e605289d9a019ab5ec895a2df98f1b2afd93f1f.html"
+   ]
+  },
+  "us_fte_researchers": {
+   "range": [
+    300,
+    900
+   ],
+   "confidence": "low",
+   "method": "Estimated groups x people."
+  },
+  "output_signal": {
+   "papers_per_year": [
+    800,
+    2000
+   ],
+   "source": "estimate (OpenAlex blocked)"
+  },
+  "cost_to_solve_busd": {
+   "low": 1,
+   "central": 4,
+   "high": 15,
+   "reference_class": "Haber–Bosch development (BASF, 1909-1913, ~small team, then industrial scale-up)",
+   "bottom_up": "500 researchers x 10 years x $0.3M plus pilot plants ~$1-2B",
+   "assumptions": "'Solved' = ambient process at <~$600/t NH3 with renewable power, or cereal crops fixing their own nitrogen, deployable at scale."
+  },
+  "p_solve": {
+   "by2035_current": 0.15,
+   "by2050_current": 0.45,
+   "by2035_focused": 0.25,
+   "by2050_focused": 0.6,
+   "focused_means": "Tier 2, $1B over 10 years",
+   "basis": "Credible electrochemical and biological routes exist but energy efficiency and scale-up unproven."
+  },
+  "value_if_solved": {
+   "usd_billions": [
+    30,
+    200,
+    600
+   ],
+   "metric": "cost change x ammonia market plus avoided CO2 at EPA social cost of carbon (~$190/t)",
+   "qualitative_only": false,
+   "basis": "Haber–Bosch emits ~1% of global CO2 (~450 Mt/yr); US ~17 Mt NH3/yr; distributed production also cuts transport; modeled."
+  },
+  "ai_tractability": {
+   "score_0_5": 3,
+   "checkable_automatically": 2,
+   "data_available": 2,
+   "robotic_labs_possible": 4,
+   "instrument_free": 3,
+   "tau_0_1": 0.4,
+   "note": "Catalyst and electrolyte screening automate well; rigorous isotope-labeled verification and stability tests are physical."
+  },
+  "core_model_params": {
+   "difficulty_researcher_years": {
+    "median": 12000,
+    "p10": 3000,
+    "p90": 50000
+   },
+   "experiment_ceiling_note": "15N isotope controls against contamination, long-duration electrolysis, field trials for microbial routes (one crop season per year).",
+   "max_speedup_from_ai": 2.5
+  },
+  "dependencies": {
+   "upstream": [
+    {
+     "id": "G04",
+     "weight": 0.25,
+     "mechanism": "catalyst/electrolyte design"
+    },
+    {
+     "id": "G07",
+     "weight": 0.1,
+     "mechanism": "quantum simulation of nitrogenase FeMo cofactor, a flagship FTQC application"
+    },
+    {
+     "id": "G03",
+     "weight": 0.05,
+     "mechanism": "cheap storage enables flexible renewable-driven synthesis"
+    }
+   ],
+   "downstream": [
+    {
+     "id": "E02",
+     "weight": 0.05,
+     "mechanism": "lower fertilizer emissions and energy demand"
+    }
+   ]
+  },
+  "program_design": {
+   "best_tier": 2,
+   "org_model": "ARPA-style",
+   "anchor_groups": [
+    "Stanford SUNCAT",
+    "DOE BES",
+    "Pivot Bio",
+    "Nitricity",
+    "INL"
+   ],
+   "why": "Well-defined techno-economic targets and multiple competing routes suit a program-manager portfolio with strict verification protocols."
+  },
+  "profile": "Nearly all synthetic nitrogen fertilizer comes from the Haber–Bosch process, which combines nitrogen and hydrogen at about 400 degrees Celsius and 150 to 300 atmospheres. It feeds roughly half of humanity, and it accounts for about 1 percent of global carbon dioxide emissions, mostly from the natural gas used to make hydrogen. The goal is to fix nitrogen near room temperature and pressure: electrochemically, with catalysts, or biologically by engineering microbes or crops. As of December 2026 the problem is open. Lithium-mediated electrochemistry has become reproducible, with high selectivity at useful current densities, but energy efficiency is low and it consumes lithium. Many earlier aqueous claims turned out to be contamination. US work is small: Stanford groups, Department of Energy (DOE) Basic Energy Sciences catalysis grants, National Science Foundation (NSF) awards, and startups such as Nitricity (plasma-made fertilizer) and Pivot Bio (nitrogen-fixing soil microbes). Total spending is a modeled $76-280 million a year. A focused ARPA-style program of about $1 billion, with strict isotope-labeled verification and clear cost targets, could fund electrochemical, plasma and biological routes side by side. Fault-tolerant quantum computers are often cited for simulating nitrogenase, the enzyme that fixes nitrogen in nature, which links this problem to quantum computing. AI can speed catalyst screening, but verification and field trials limit the speed-up to about 2.5 times.",
+  "gaps": "No measured federal breakout; Monash 2026 result not read in detail; Pivot Bio and Nitricity finances not verified; paper counts estimated."
+ },
+ {
+  "id": "G07",
+  "name": "Fault-tolerant quantum computing",
+  "statement": "Build quantum computers whose error-corrected logical qubits run long algorithms reliably and deliver useful results beyond classical computers at a cost below their value.",
+  "cluster": "Energy and materials",
+  "status": {
+   "state": "partial progress",
+   "detail": "2026 brought logical-qubit demonstrations: Quantinuum Helios showed below-threshold logical memory and real-time GPU decoding (8 logical qubits in 30 physical, Dec 2026), Infleqtion entangled 30 logical qubits on 80 neutral atoms (Sep 2026), following Google Willow's below-threshold surface code (Dec 2024). DARPA's Quantum Benchmarking Initiative (QBI) moved six teams (Atom Computing, Diraq, IBM, IonQ, Microsoft, PsiQuantum) into Stage C, aiming to judge utility-scale feasibility by 2033. No useful fault-tolerant computation yet.",
+   "date_checked": "2026-12-16",
+   "sources": [
+    "https://interestingengineering.com/ai-robotics/7-quantum-computing-breakthroughs-that-made-headlines-in-2026",
+    "https://www.darpa.mil/news/2026/four-more-teams-enter-quantum-benchmarking-initiative-final-stage",
+    "https://www.hpcwire.com/2026/10/07/atom-computing-diraq-ibm-and-ionq-advance-to-darpa-qbi-stage-c/"
+   ]
+  },
+  "bottleneck": "Scale-up",
+  "year_posed": 1995,
+  "key_us_groups": [
+   {
+    "name": "National Quantum Initiative agencies (DOE, NSF, NIST, DoD)",
+    "type": "federal program",
+    "role": "~$1B/yr QIS research, DOE quantum centers"
+   },
+   {
+    "name": "DARPA Quantum Benchmarking Initiative",
+    "type": "federal program",
+    "role": "independent test and evaluation to 2033"
+   },
+   {
+    "name": "Google Quantum AI",
+    "type": "corporate/AI lab",
+    "role": "superconducting surface-code, Willow"
+   },
+   {
+    "name": "IBM Quantum",
+    "type": "corporate/AI lab",
+    "role": "qLDPC-code roadmap to Starling (2029)"
+   },
+   {
+    "name": "Microsoft Azure Quantum",
+    "type": "corporate/AI lab",
+    "role": "topological qubits, partnerships with Atom Computing/Quantinuum"
+   },
+   {
+    "name": "Quantinuum",
+    "type": "corporate/AI lab",
+    "role": "trapped ions; IPO 2026 (~$14B valuation)"
+   },
+   {
+    "name": "PsiQuantum",
+    "type": "startup",
+    "role": "photonic utility-scale plants"
+   },
+   {
+    "name": "IonQ, Rigetti, D-Wave, Infleqtion, QuEra, Atom Computing",
+    "type": "startup",
+    "role": "public and private hardware companies"
+   }
+  ],
+  "annual_us_spend_musd": {
+   "federal": [
+    1100,
+    1600
+   ],
+   "corporate": [
+    3000,
+    6500
+   ],
+   "philanthropic": [
+    10,
+    50
+   ],
+   "ai_lab_compute": [
+    10,
+    50
+   ],
+   "total": [
+    4100,
+    8200
+   ],
+   "year": 2026,
+   "kind": "mixed",
+   "confidence": "low",
+   "method": "Federal: NQI supplement reports ~$1.0B/yr QIS R&D (FY2023-25) plus DARPA QBI; corporate: big-tech quantum labs (modeled $0.3-1B each for Google, IBM, Microsoft, AWS) plus public-company opex (IonQ FY2025 revenue $130M with much larger opex) and record VC (>$4B in 2026, global).",
+   "sources": [
+    "https://www.quantum.gov/the-national-quantum-initiative-supplement-to-the-presidents-fy-2025-budget-released/",
+    "https://investors.ionq.com/news/news-details/2026/IonQ-Announces-Fourth-Quarter-and-Full-Year-2025-Financial-Results/default.aspx",
+    "https://www.globenewswire.com/news-release/2026/03/04/3249723/0/en/rigetti-computing-reports-fourth-quarter-and-full-year-2025-financial-results.html",
+    "https://news.crunchbase.com/venture/quantum-computing-startup-investment-data-quantinuum-ipo/",
+    "https://pitchbook.brightspotcdn.com/09/70/b62bfd94428194b7dd4ee728f116/q2-2026-bit-by-qubit-global-quantum-computing-funding-hits-new-records-and-is-accelerating.pdf"
+   ]
+  },
+  "us_fte_researchers": {
+   "range": [
+    6000,
+    12000
+   ],
+   "confidence": "low",
+   "method": "Hardware/theory staff at big-tech labs and ~20 US hardware firms plus academic QIS groups, estimated."
+  },
+  "output_signal": {
+   "papers_per_year": [
+    3000,
+    6000
+   ],
+   "source": "estimate (OpenAlex blocked); US-affiliated quantum computing/error-correction papers"
+  },
+  "cost_to_solve_busd": {
+   "low": 10,
+   "central": 25,
+   "high": 60,
+   "reference_class": "Leading-edge semiconductor fab (~$20B) and PsiQuantum's planned utility-scale sites (~$1B+ each with public support)",
+   "bottom_up": "3-5 serious US contenders x $3-10B each to a ~100-1,000 logical-qubit machine, plus cryogenics, photonics and control supply chains",
+   "assumptions": "'Solved' = >=100 logical qubits at <=1e-6 logical error running a commercially useful algorithm (DARPA QBI 'utility-scale' sense)."
+  },
+  "p_solve": {
+   "by2035_current": 0.45,
+   "by2050_current": 0.85,
+   "by2035_focused": 0.6,
+   "by2050_focused": 0.9,
+   "focused_means": "Tier 3, $10B over 10 years, unless stated",
+   "basis": "Below-threshold error correction now shown on several platforms; remaining problem is engineering scale-up with multiple funded paths and QBI oversight."
+  },
+  "value_if_solved": {
+   "usd_billions": [
+    100,
+    500,
+    2000
+   ],
+   "metric": "market size x cost change in chemistry, materials, optimization and cryptanalysis",
+   "qualitative_only": false,
+   "basis": "Industry estimates of up to ~$1-2T global economic value by 2035-2040 (McKinsey Quantum Monitor), US share ~30-40%, discounted; modeled, low confidence; excludes security costs of breaking RSA."
+  },
+  "ai_tractability": {
+   "score_0_5": 3,
+   "checkable_automatically": 3,
+   "data_available": 3,
+   "robotic_labs_possible": 2,
+   "instrument_free": 2,
+   "tau_0_1": 0.4,
+   "note": "AI already speeds decoding, calibration and circuit compilation (Google DeepMind 2026 cut fusion-algorithm cost ~12x); fabrication and cryogenic hardware scale-up are physical."
+  },
+  "core_model_params": {
+   "difficulty_researcher_years": {
+    "median": 80000,
+    "p10": 30000,
+    "p90": 250000
+   },
+   "experiment_ceiling_note": "Chip fabrication cycles, cryostat and laser/photonic hardware build-out, device yield learning.",
+   "max_speedup_from_ai": 2.5
+  },
+  "dependencies": {
+   "upstream": [
+    {
+     "id": "G04",
+     "weight": 0.1,
+     "mechanism": "lower-loss qubit materials and interfaces"
+    },
+    {
+     "id": "G02",
+     "weight": 0.05,
+     "mechanism": "higher-temperature superconducting qubits/wiring"
+    }
+   ],
+   "downstream": [
+    {
+     "id": "G04",
+     "weight": 0.15,
+     "mechanism": "quantum simulation of correlated materials"
+    },
+    {
+     "id": "G06",
+     "weight": 0.1,
+     "mechanism": "nitrogenase FeMoco simulation"
+    },
+    {
+     "id": "P09",
+     "weight": 0.15,
+     "mechanism": "simulating Hubbard-type models of cuprates"
+    },
+    {
+     "id": "G02",
+     "weight": 0.05,
+     "mechanism": "correlated-electron screening"
+    }
+   ]
+  },
+  "program_design": {
+   "best_tier": 3,
+   "org_model": "national initiative",
+   "anchor_groups": [
+    "DARPA QBI",
+    "DOE National QIS Research Centers",
+    "Google Quantum AI",
+    "IBM Quantum",
+    "Quantinuum",
+    "PsiQuantum"
+   ],
+   "why": "Several companies already spend billions; the public role is independent benchmarking (QBI), shared supply chain and early-application procurement, which a national initiative organizes."
+  },
+  "profile": "A fault-tolerant quantum computer uses error-correcting codes to combine many fragile physical qubits into reliable 'logical' qubits, so that long algorithms, for chemistry, materials or code-breaking, can run without errors piling up. The physics milestone, error rates that fall as codes grow, was shown by Google in late 2024, and 2026 extended it. Quantinuum's Helios trapped-ion machine showed logical memory with about five uncorrectable errors per million rounds and decoded errors in real time on a graphics processor (GPU); Infleqtion entangled 30 logical qubits on 80 neutral atoms. DARPA's Quantum Benchmarking Initiative (QBI) advanced six teams to its final Stage C, to judge by 2033 whether any design can reach 'utility scale'. No fault-tolerant machine has yet done useful work. Money is mostly private. The National Quantum Initiative (NQI) agencies spend about $1 billion a year; Google, IBM, Microsoft and Amazon run large in-house programs; Quantinuum went public in 2026 at about $14 billion; IonQ reported $130 million in 2025 revenue; venture funding set records in 2026. Total US spend is a modeled $4-8 billion a year. Because many funded paths already exist, a focused $10 billion national effort would add independent testing, supply chains (cryogenics, lasers, photonics) and guaranteed early purchases rather than another hardware bet. AI already helps with decoding, calibration and compiling circuits, but fabrication and hardware scale-up keep the speed-up near 2.5 times. On current trends a useful fault-tolerant machine by 2035 is close to a coin flip.",
+  "gaps": "NQI FY2025/26 actuals and QBI Stage C award sizes not read; IonQ/Rigetti/D-Wave R&D lines not extracted (fetch budget exhausted); big-tech quantum budgets undisclosed and modeled; paper counts estimated."
+ }
+]

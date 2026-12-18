@@ -1,0 +1,2128 @@
+[
+ {
+  "id": "M01",
+  "name": "Riemann Hypothesis (RH) and generalized RH for Dirichlet L-functions",
+  "statement": "All nontrivial zeros of the Riemann zeta function, and of every Dirichlet L-function, have real part 1/2.",
+  "status": {
+   "state": "claimed solution",
+   "detail": "Alpöge (Anthropic) with Claude released a Lean proof of RH for all Dirichlet L-functions on Nov 20, 2026 (about 17.4M lines). Lean FRO and Mathlib certified kernel acceptance Nov 21, and independent kernels (nanoda and others) accept it. A human audit that the formal statement matches the intended one is still pending, and there is no refereed human-readable paper. Clay relabelled RH 'Active'. OpenAI's Dec 12 manuscript claims the extended RH (Dedekind zeta), and Rubinstein's Lean re-check passed. Masullo's all-human 940-page draft (Nov 20) has reported problems.",
+   "date_checked": "2026-12-16",
+   "sources": [
+    "https://arxiv.org/pdf/2612.09198",
+    "https://arxiv.org/pdf/2612.08225",
+    "https://papex.org/blog/has-ai-solved-a-millennium-prize-problem",
+    "https://the-decoder.com/hours-after-anthropic-claims-a-claude-proof-of-the-riemann-hypothesis-stanford-releases-an-all-human-competing-draft/",
+    "https://www.bbntimes.com/science/levent-alpoge-s-riemann-hypothesis-proof-how-claude-17-million-lines-of-lean-and-a-48-hour-verification-ended-a-167-year-wait",
+    "https://cellcog.ai/blog/openai-abc-riemann-proofs/",
+    "https://forklog.com/hub/en/ai/openai-posts-12-math-preprints-a-lean-proof-passes-independent-checks/"
+   ]
+  },
+  "bottleneck": "Proof",
+  "year_posed": 1859,
+  "key_us_groups": [
+   {
+    "name": "Anthropic (Levent Alpöge, Luke Sernau)",
+    "type": "corporate/AI lab",
+    "role": "Claude-assisted Lean proof, Nov 2026"
+   },
+   {
+    "name": "OpenAI",
+    "type": "corporate/AI lab",
+    "role": "extended RH manuscript and quasi-RH zero-free regions"
+   },
+   {
+    "name": "American Institute of Mathematics (AIM)",
+    "type": "nonprofit institute",
+    "role": "long-running RH focus, workshops"
+   },
+   {
+    "name": "Stanford University (Conrad, Vakil; Masullo draft)",
+    "type": "university",
+    "role": "competing all-human proof attempt"
+   },
+   {
+    "name": "MIT (Andrew Sutherland)",
+    "type": "university",
+    "role": "independent Lean kernel checks"
+   },
+   {
+    "name": "Lean FRO and Mathlib Initiative",
+    "type": "nonprofit institute",
+    "role": "formal certification"
+   }
+  ],
+  "annual_us_spend_musd": {
+   "federal": [
+    3,
+    8
+   ],
+   "corporate": [
+    0,
+    1
+   ],
+   "philanthropic": [
+    1,
+    4
+   ],
+   "ai_lab_compute": [
+    5,
+    50
+   ],
+   "total": [
+    9,
+    63
+   ],
+   "year": 2026,
+   "kind": "modeled",
+   "confidence": "low",
+   "method": "MODELED: NSF DMS (~$200-260M/yr, FY2024-25, medium confidence, not re-fetched: NSF budget host blocked) and CISE theory programs allocated by subfield share; Simons ($312M/yr total grantmaking, fact sheet) allocated by share; AI-lab compute is a 2026 run-rate inferred from NPR's $15-20M token cost for OpenAI's Navier-Stokes searches; analytic number theory share ~1.5-3% of DMS",
+   "sources": [
+    "https://www.nsf.gov/about/budget/fy2026",
+    "https://www.scientificamerican.com/article/can-u-s-math-research-survive-nsf-funding-cuts/",
+    "https://www.simonsfoundation.org/wp-content/uploads/2026/07/Simons-Foundation-Fact-Sheet.pdf",
+    "https://www.npr.org/2026/09/22/nx-s1-5968588/openai-navier-stokes-problem-mathematicians-learn-little"
+   ]
+  },
+  "us_fte_researchers": {
+   "range": [
+    150,
+    400
+   ],
+   "confidence": "low",
+   "method": "US analytic number theorists plus AI-lab math staff; estimate from department counts"
+  },
+  "output_signal": {
+   "papers_per_year": [
+    300,
+    700
+   ],
+   "source": "estimate (global papers on zeta and L-function zeros); OpenAlex API was blocked from this session"
+  },
+  "cost_to_solve_busd": {
+   "low": 0.002,
+   "central": 0.01,
+   "high": 0.5,
+   "reference_class": "2026 AI-lab proof campaigns (OpenAI Navier-Stokes: $6-10M in tokens); Perelman-Poincaré verification (~3 years, a few teams)",
+   "bottom_up": "remaining cost is verification: 20-60 expert-years x $0.3M plus checking compute; high case = claim fails and a renewed AI-plus-human campaign is needed",
+   "assumptions": "Lean kernel acceptance holds; the open question is mainly statement fidelity and human understanding"
+  },
+  "p_solve": {
+   "by2035_current": 0.85,
+   "by2050_current": 0.92,
+   "by2035_focused": 0.9,
+   "by2050_focused": 0.95,
+   "focused_means": "Tier 1-2: funded audit and exposition program, not Tier 3",
+   "basis": "kernel-checked by six independent checkers; residual risk is a mis-stated formal theorem"
+  },
+  "value_if_solved": {
+   "usd_billions": [
+    0.5,
+    3,
+    20
+   ],
+   "metric": "option value (knowledge, downstream number theory, results conditional on GRH become unconditional, e.g. deterministic Miller primality test)",
+   "qualitative_only": true,
+   "basis": "lower bound; willingness-to-pay proxy = cumulative US funding of analytic number theory plus prize; not a market estimate"
+  },
+  "ai_tractability": {
+   "score_0_5": 5,
+   "checkable_automatically": 5,
+   "data_available": 4,
+   "robotic_labs_possible": 0,
+   "instrument_free": 5,
+   "tau_0_1": 0.95,
+   "note": "Demonstrated: the proof was found largely by Claude and certified in Lean; the human bottleneck is now understanding it"
+  },
+  "core_model_params": {
+   "difficulty_researcher_years": {
+    "median": 40,
+    "p10": 10,
+    "p90": 3000
+   },
+   "experiment_ceiling_note": "No experiments. The limits are human refereeing, checking that the formal statement matches the intended one, and absorbing the ideas into the field.",
+   "max_speedup_from_ai": 50
+  },
+  "dependencies": {
+   "upstream": [
+    {
+     "id": "C03",
+     "weight": 0.3,
+     "mechanism": "large-scale Lean verification made the 17M-line proof checkable"
+    }
+   ],
+   "downstream": [
+    {
+     "id": "M09",
+     "weight": 0.1,
+     "mechanism": "GRH-type zero control strengthens prime-distribution inputs"
+    },
+    {
+     "id": "M10",
+     "weight": 0.1,
+     "mechanism": "GRH-conditional Goldbach-type results become unconditional"
+    },
+    {
+     "id": "M06",
+     "weight": 0.05,
+     "mechanism": "techniques for L-function zeros may transfer"
+    },
+    {
+     "id": "C06",
+     "weight": 0.2,
+     "mechanism": "calibration case for end-to-end AI research"
+    }
+   ]
+  },
+  "program_design": {
+   "best_tier": 1,
+   "org_model": "open consortium",
+   "anchor_groups": [
+    "Lean FRO / Mathlib",
+    "AIM",
+    "Anthropic",
+    "Clay Mathematics Institute"
+   ],
+   "why": "what is left is audit, exposition and absorbing the ideas into the field; a $10-50M verification and exposition consortium is enough"
+  },
+  "profile": "The Riemann Hypothesis (RH), posed by Bernhard Riemann in 1859, says that every nontrivial zero of the zeta function lies on the line with real part 1/2. The generalized version (GRH) says the same for Dirichlet L-functions. It controls how regularly the primes are spread out, and thousands of theorems are proved 'assuming GRH'. On November 20, 2026, Anthropic mathematician Levent Alpöge released a proof made with Claude, the company's AI model. It came only as Lean code, about 17.4 million lines in 175,187 files; Lean is a proof assistant that checks every step mechanically. The Lean Focused Research Organization (FRO) and Mathlib certified kernel acceptance the next day, and five or more independent checkers agree. Two things are still missing: a human audit that the formal statement says exactly what RH says, and a refereed human-readable paper. The Clay Mathematics Institute relabelled the problem 'Active'. On December 12, OpenAI posted a separate claimed proof of the extended RH, and an independent Lean re-check passed. Before 2026, US work was small: perhaps 150 to 400 researchers in analytic number theory, funded mainly by the National Science Foundation (NSF) Division of Mathematical Sciences (DMS), the Simons Foundation and the American Institute of Mathematics, at a modeled $5-15M a year. Human effort since 1859 is plausibly 5,000-20,000 researcher-years (modeled), or about $1-5B in 2026 dollars. The AI effort is undisclosed. In August, Anthropic's partial result raised the proven share of zeros on the critical line from 41.6% to 67.2%, and the full proof followed about three months later. Our modeled estimate of the decisive phase is 1-3 humans and $1-30M of compute. A focused effort now means paying for verification and exposition, not discovery.",
+  "gaps": "Anthropic has not disclosed compute, tokens, wall-clock time, team size or cost, so the AI-effort figures are modeled by analogy with OpenAI's Navier-Stokes run. One secondary source mentions a Nov 23 'Stupid things I did' post by Alpöge described as a retraction; its scope is unclear and should be checked against the primary source. Status of the formal-statement audit after Dec 4 is unknown. NSF DMS budget documents and OpenAlex could not be fetched, so spend and paper counts are estimates. The human-effort cumulative figure (5k-20k researcher-years since 1859) is a rough analogy, not measured.",
+  "cluster": "Mathematics and theoretical computer science"
+ },
+ {
+  "id": "M02",
+  "name": "Navier–Stokes existence and smoothness",
+  "statement": "Prove that smooth 3D incompressible Navier-Stokes solutions exist for all time, or exhibit finite-time blowup (any of Clay's statements A-D).",
+  "status": {
+   "state": "claimed solution",
+   "detail": "OpenAI claimed finite-time blowup with smooth forcing (Clay statements C/D) on Sep 8, 2026, with a 166-page proof and a Lean formalization. Clay said on Sep 11 that the problem 'has apparently been settled' and relabelled it 'Active'; its prize process needs publication plus two years. Disputes: whether the Lean statement matches Fefferman's (Hales; Bastounis-Circelli-Hansen arXiv:2610.08144), and whether forcing near the singularity is essential (Constantin-Ignatova-Vicol). The unforced problem remains open, and priority with Córdoba, Martínez-Zoroa and Buckmaster is disputed.",
+   "date_checked": "2026-12-16",
+   "sources": [
+    "https://www.quantamagazine.org/ai-has-solved-one-of-maths-1-million-millennium-prize-problems-20260908/",
+    "https://www.npr.org/2026/09/22/nx-s1-5968588/openai-navier-stokes-problem-mathematicians-learn-little",
+    "https://papex.org/blog/has-ai-solved-a-millennium-prize-problem"
+   ]
+  },
+  "bottleneck": "Proof",
+  "year_posed": 1934,
+  "key_us_groups": [
+   {
+    "name": "OpenAI",
+    "type": "corporate/AI lab",
+    "role": "claimed blowup proof via ~10,000 agents"
+   },
+   {
+    "name": "New York University, Courant Institute (Tristan Buckmaster)",
+    "type": "university",
+    "role": "human blowup program, near-simultaneous result"
+   },
+   {
+    "name": "Princeton University (Fefferman, Constantin)",
+    "type": "university",
+    "role": "official problem statement; critique of forcing"
+   },
+   {
+    "name": "Caltech (Thomas Hou)",
+    "type": "university",
+    "role": "computer-assisted Euler blowup (2022)"
+   },
+   {
+    "name": "Brown University (Javier Gómez-Serrano)",
+    "type": "university",
+    "role": "computer-assisted singularities; Google DeepMind collaboration"
+   }
+  ],
+  "annual_us_spend_musd": {
+   "federal": [
+    5,
+    15
+   ],
+   "corporate": [
+    0,
+    1
+   ],
+   "philanthropic": [
+    1,
+    4
+   ],
+   "ai_lab_compute": [
+    6,
+    30
+   ],
+   "total": [
+    12,
+    50
+   ],
+   "year": 2026,
+   "kind": "modeled",
+   "confidence": "low",
+   "method": "MODELED: NSF DMS (~$200-260M/yr, FY2024-25, medium confidence, not re-fetched: NSF budget host blocked) and CISE theory programs allocated by subfield share; Simons ($312M/yr total grantmaking, fact sheet) allocated by share; AI-lab compute is a 2026 run-rate inferred from NPR's $15-20M token cost for OpenAI's Navier-Stokes searches; fluid PDE share ~2-5% of DMS; AI figure from NPR $6-10M for the NS run itself",
+   "sources": [
+    "https://www.nsf.gov/about/budget/fy2026",
+    "https://www.scientificamerican.com/article/can-u-s-math-research-survive-nsf-funding-cuts/",
+    "https://www.simonsfoundation.org/wp-content/uploads/2026/07/Simons-Foundation-Fact-Sheet.pdf",
+    "https://www.npr.org/2026/09/22/nx-s1-5968588/openai-navier-stokes-problem-mathematicians-learn-little"
+   ]
+  },
+  "us_fte_researchers": {
+   "range": [
+    150,
+    400
+   ],
+   "confidence": "low",
+   "method": "US analysts working on fluid PDE and singularities; estimate"
+  },
+  "output_signal": {
+   "papers_per_year": [
+    500,
+    1200
+   ],
+   "source": "estimate (global papers on Navier-Stokes regularity/blowup); OpenAlex blocked"
+  },
+  "cost_to_solve_busd": {
+   "low": 0.003,
+   "central": 0.02,
+   "high": 0.3,
+   "reference_class": "OpenAI NS campaign: 10,000 agents, 88h + 17h formalization, ~130B output tokens, $6-10M (NPR, list price)",
+   "bottom_up": "remaining: statement-fidelity audit and rewrite 20-50 expert-years x $0.3M; unforced case would need a new campaign ($50-300M)",
+   "assumptions": "forced blowup meets Clay's statement C/D; unforced case counted only in high case"
+  },
+  "p_solve": {
+   "by2035_current": 0.85,
+   "by2050_current": 0.92,
+   "by2035_focused": 0.9,
+   "by2050_focused": 0.95,
+   "focused_means": "Tier 1: audit plus unforced-case program",
+   "basis": "Clay describes it as apparently settled; specialists think the proof is technically correct (NPR); risk sits in the formal statement"
+  },
+  "value_if_solved": {
+   "usd_billions": [
+    0.3,
+    2,
+    10
+   ],
+   "metric": "option value (insight into turbulence and numerical methods)",
+   "qualitative_only": true,
+   "basis": "lower bound; the claimed proof teaches little so far (Gómez-Serrano, Maynard, NPR), so near-term practical value is low"
+  },
+  "ai_tractability": {
+   "score_0_5": 5,
+   "checkable_automatically": 5,
+   "data_available": 4,
+   "robotic_labs_possible": 0,
+   "instrument_free": 5,
+   "tau_0_1": 0.95,
+   "note": "Demonstrated: agents produced and formalized the proof in about 105 hours, building on human computer-assisted constructions"
+  },
+  "core_model_params": {
+   "difficulty_researcher_years": {
+    "median": 40,
+    "p10": 10,
+    "p90": 1500
+   },
+   "experiment_ceiling_note": "No experiments. The limits are human refereeing, checking that the formal statement matches the intended one, and absorbing the ideas into the field.",
+   "max_speedup_from_ai": 100
+  },
+  "dependencies": {
+   "upstream": [
+    {
+     "id": "C03",
+     "weight": 0.3,
+     "mechanism": "Lean formalization of analysis at scale"
+    }
+   ],
+   "downstream": [
+    {
+     "id": "P06",
+     "weight": 0.1,
+     "mechanism": "rigorous singularity theory informs turbulence modeling"
+    },
+    {
+     "id": "C06",
+     "weight": 0.2,
+     "mechanism": "calibration case for agentic AI research"
+    }
+   ]
+  },
+  "program_design": {
+   "best_tier": 1,
+   "org_model": "open consortium",
+   "anchor_groups": [
+    "Clay Mathematics Institute",
+    "Courant Institute",
+    "Princeton",
+    "Lean FRO"
+   ],
+   "why": "what is left is audit, a human-readable rewrite and the unforced case, which suits a small consortium or prize"
+  },
+  "profile": "The Navier–Stokes problem asks whether the equations for an incompressible viscous fluid in three dimensions always keep smooth solutions, or whether a solution can blow up in finite time. Jean Leray framed it in 1934, and the Clay Mathematics Institute made it a Millennium Prize problem in 2000. On September 8, 2026, OpenAI claimed a blowup construction with smooth forcing, which corresponds to Clay's statements C and D. The proof was formally checked in Lean, a proof assistant. About 10,000 AI agents worked for 88 hours and exchanged nearly 5 million messages, then a model spent 17 more hours on the formalization. NPR reports about 130 billion output tokens, costing $6-10M at list price, and $15-20M across all of OpenAI's searches. Clay said the problem 'has apparently been settled' but keeps its slow prize process. Critics question whether the Lean statement matches the official one and note that the unforced case is still open. Specialists say the 166-page paper is correct but hard to learn from. Human work since 1934 plausibly totals 1,000-3,000 researcher-years (modeled), roughly $0.3-0.8B. The AI run relied on human computer-assisted blowup work by Hou, Córdoba and Martínez-Zoroa, Buckmaster and Gómez-Serrano. US funding is mainly NSF DMS and the Simons Foundation, a modeled $6-20M a year before the AI-lab compute. What remains is a funded audit, a readable rewrite and a program on the unforced case. AI tractability is the highest in this survey.",
+  "gaps": "OpenAI team size and hardware were not disclosed; the token cost is at list price, and internal cost is likely lower. Human cumulative effort is modeled. Whether Clay will treat the forced construction as a full solution is not yet decided. The status of the Lean-fidelity dispute after October was not re-checked because the search budget ran out.",
+  "cluster": "Mathematics and theoretical computer science"
+ },
+ {
+  "id": "M03",
+  "name": "P vs NP",
+  "statement": "Decide whether every problem whose solutions can be verified in polynomial time can also be solved in polynomial time.",
+  "status": {
+   "state": "open",
+   "detail": "No claim on P vs NP itself. OpenAI (Oct 17, revised Oct 25) and Anthropic (Oct 26) each claim a subexponential-time 3-SAT algorithm (2^{εn}·poly for every ε>0), which would refute the Exponential Time Hypothesis (ETH). Kintali posted a simplification on Oct 26, and a comment says the Lean statement is slightly weaker than the paper. Not independently confirmed as of late October. Even if true, it leaves P vs NP open.",
+   "date_checked": "2026-12-16",
+   "sources": [
+    "https://www.johndcook.com/blog/2026/10/27/eth-false/",
+    "https://papex.org/blog/has-ai-solved-a-millennium-prize-problem",
+    "https://en.wikipedia.org/wiki/Millennium_Prize_Problems"
+   ]
+  },
+  "bottleneck": "Proof",
+  "year_posed": 1971,
+  "key_us_groups": [
+   {
+    "name": "Simons Institute for the Theory of Computing (UC Berkeley)",
+    "type": "nonprofit institute",
+    "role": "main US complexity-theory hub"
+   },
+   {
+    "name": "MIT, Princeton, IAS, CMU, Stanford theory groups",
+    "type": "university",
+    "role": "circuit lower bounds, meta-complexity"
+   },
+   {
+    "name": "NSF CISE Algorithmic Foundations",
+    "type": "federal program",
+    "role": "core theory funding"
+   },
+   {
+    "name": "OpenAI and Anthropic",
+    "type": "corporate/AI lab",
+    "role": "claimed ETH refutations, Oct 2026"
+   }
+  ],
+  "annual_us_spend_musd": {
+   "federal": [
+    10,
+    25
+   ],
+   "corporate": [
+    0,
+    2
+   ],
+   "philanthropic": [
+    3,
+    8
+   ],
+   "ai_lab_compute": [
+    1,
+    20
+   ],
+   "total": [
+    14,
+    55
+   ],
+   "year": 2026,
+   "kind": "modeled",
+   "confidence": "low",
+   "method": "MODELED: NSF DMS (~$200-260M/yr, FY2024-25, medium confidence, not re-fetched: NSF budget host blocked) and CISE theory programs allocated by subfield share; Simons ($312M/yr total grantmaking, fact sheet) allocated by share; AI-lab compute is a 2026 run-rate inferred from NPR's $15-20M token cost for OpenAI's Navier-Stokes searches; complexity-theory share of NSF CCF; Simons Institute",
+   "sources": [
+    "https://www.nsf.gov/about/budget/fy2026",
+    "https://www.scientificamerican.com/article/can-u-s-math-research-survive-nsf-funding-cuts/",
+    "https://www.simonsfoundation.org/wp-content/uploads/2026/07/Simons-Foundation-Fact-Sheet.pdf",
+    "https://www.npr.org/2026/09/22/nx-s1-5968588/openai-navier-stokes-problem-mathematicians-learn-little"
+   ]
+  },
+  "us_fte_researchers": {
+   "range": [
+    300,
+    700
+   ],
+   "confidence": "low",
+   "method": "US complexity theorists; estimate from theory group sizes"
+  },
+  "output_signal": {
+   "papers_per_year": [
+    800,
+    2000
+   ],
+   "source": "estimate (computational complexity, ECCC plus conferences); OpenAlex blocked"
+  },
+  "cost_to_solve_busd": {
+   "low": 0.5,
+   "central": 5,
+   "high": 50,
+   "reference_class": "unsolved after ~55 years with known barriers (relativization, natural proofs, algebrization); compare Fermat (358 years)",
+   "bottom_up": "5,000-50,000 researcher-years x $0.3M, plus AI compute of the same order",
+   "assumptions": "needs a new conceptual framework; AI speedup partly offset by the known barriers"
+  },
+  "p_solve": {
+   "by2035_current": 0.07,
+   "by2050_current": 0.25,
+   "by2035_focused": 0.12,
+   "by2050_focused": 0.35,
+   "focused_means": "Tier 3, $10B over 10 years, AI-lab/university alliance",
+   "basis": "2026 AI pace raises odds above historical base rate, but barrier results remain"
+  },
+  "value_if_solved": {
+   "usd_billions": [
+    5,
+    50,
+    5000
+   ],
+   "metric": "option value: P=NP (unlikely) would transform optimization and break much cryptography; P≠NP confirms crypto foundations",
+   "qualitative_only": true,
+   "basis": "lower bound; the high tail reflects the small probability that P=NP with a practical algorithm"
+  },
+  "ai_tractability": {
+   "score_0_5": 4,
+   "checkable_automatically": 5,
+   "data_available": 3,
+   "robotic_labs_possible": 0,
+   "instrument_free": 5,
+   "tau_0_1": 0.9,
+   "note": "Fully checkable in Lean, but no known proof route; AI search must find new ideas"
+  },
+  "core_model_params": {
+   "difficulty_researcher_years": {
+    "median": 15000,
+    "p10": 1500,
+    "p90": 200000
+   },
+   "experiment_ceiling_note": "No experiments. The limits are human refereeing, checking that the formal statement matches the intended one, and absorbing the ideas into the field.",
+   "max_speedup_from_ai": 30
+  },
+  "dependencies": {
+   "upstream": [
+    {
+     "id": "M13",
+     "weight": 0.05,
+     "mechanism": "hardness-of-approximation techniques"
+    },
+    {
+     "id": "M12",
+     "weight": 0.03,
+     "mechanism": "algebraic complexity lower bounds"
+    }
+   ],
+   "downstream": [
+    {
+     "id": "C03",
+     "weight": 0.05,
+     "mechanism": "complexity of verification"
+    },
+    {
+     "id": "C02",
+     "weight": 0.02,
+     "mechanism": "limits of verifying AI behaviour"
+    }
+   ]
+  },
+  "program_design": {
+   "best_tier": 2,
+   "org_model": "AI-lab/university alliance",
+   "anchor_groups": [
+    "Simons Institute",
+    "IAS",
+    "MIT",
+    "OpenAI",
+    "Anthropic"
+   ],
+   "why": "needs new ideas plus massive AI search; theorists to steer and judge, labs to provide compute"
+  },
+  "profile": "P vs NP, posed by Stephen Cook in 1971, asks whether every problem whose answer can be checked quickly can also be solved quickly. Most researchers expect P ≠ NP. A proof would put modern cryptography on firm ground, and a surprise P = NP would change optimization and break much of today's encryption. As of December 2026 the problem is open. The closest event of the year was a related claim: in October, OpenAI and then Anthropic each posted an algorithm that would solve 3-SAT in time 2^{εn} for every ε > 0. That would refute the Exponential Time Hypothesis (ETH), a standard assumption that 3-SAT needs exponential time. Shiva Kintali posted a simplification, and a reader noted that the Lean-formalized statement is slightly weaker than the paper's. No independent confirmation was found. A refuted ETH would overturn many fine-grained hardness results but would not decide P vs NP. US complexity theory has perhaps 300-700 researchers, funded through the NSF Computer and Information Science and Engineering (CISE) Algorithmic Foundations program, the Simons Institute at Berkeley and university budgets: a modeled $15-55M a year. Known barriers (relativization, natural proofs, algebrization) rule out most current techniques. A focused Tier 3 effort would pair top theorists with AI-lab compute and formal verification, and even then the odds by 2050 stay well below one half. AI tractability is high in principle, because proofs can be checked automatically, but no route to a proof is known.",
+  "gaps": "ETH-refutation status after late October not re-checked (search budget exhausted); compute and team size for the ETH claims not disclosed. All spend figures modeled; OpenAlex blocked.",
+  "cluster": "Mathematics and theoretical computer science"
+ },
+ {
+  "id": "M04",
+  "name": "Yang–Mills existence and mass gap",
+  "statement": "Construct quantum Yang-Mills theory on R^4 for any compact simple gauge group satisfying standard axioms, and prove a positive mass gap.",
+  "status": {
+   "state": "partial progress",
+   "detail": "OpenAI claimed (Oct 26, 2026) 'a proof of the existence of pure Yang-Mills theory', without the mass gap. A panel chaired by David Gross published OpenAI's Lean code and an assessment on Nov 10: the submission builds a quantum field theory (QFT) satisfying the Wightman axioms as a lattice limit, but does not prove that the infinite-volume limit is unique or that there is a mass gap. Clay lists it as unsolved.",
+   "date_checked": "2026-12-16",
+   "sources": [
+    "https://papex.org/blog/has-ai-solved-a-millennium-prize-problem",
+    "https://en.wikipedia.org/wiki/Millennium_Prize_Problems"
+   ]
+  },
+  "bottleneck": "Proof",
+  "year_posed": 2000,
+  "key_us_groups": [
+   {
+    "name": "OpenAI",
+    "type": "corporate/AI lab",
+    "role": "claimed existence construction, Oct 2026"
+   },
+   {
+    "name": "Stanford University (Sourav Chatterjee)",
+    "type": "university",
+    "role": "probabilistic lattice gauge theory"
+   },
+   {
+    "name": "Harvard, Princeton, IAS mathematical physics",
+    "type": "university",
+    "role": "constructive QFT"
+   },
+   {
+    "name": "KITP, UC Santa Barbara (David Gross)",
+    "type": "university",
+    "role": "chaired the assessment panel"
+   }
+  ],
+  "annual_us_spend_musd": {
+   "federal": [
+    2,
+    6
+   ],
+   "corporate": [
+    0,
+    1
+   ],
+   "philanthropic": [
+    1,
+    3
+   ],
+   "ai_lab_compute": [
+    1,
+    15
+   ],
+   "total": [
+    4,
+    25
+   ],
+   "year": 2026,
+   "kind": "modeled",
+   "confidence": "low",
+   "method": "MODELED: NSF DMS (~$200-260M/yr, FY2024-25, medium confidence, not re-fetched: NSF budget host blocked) and CISE theory programs allocated by subfield share; Simons ($312M/yr total grantmaking, fact sheet) allocated by share; AI-lab compute is a 2026 run-rate inferred from NPR's $15-20M token cost for OpenAI's Navier-Stokes searches; mathematical physics share of DMS plus small DOE HEP theory share",
+   "sources": [
+    "https://www.nsf.gov/about/budget/fy2026",
+    "https://www.scientificamerican.com/article/can-u-s-math-research-survive-nsf-funding-cuts/",
+    "https://www.simonsfoundation.org/wp-content/uploads/2026/07/Simons-Foundation-Fact-Sheet.pdf",
+    "https://www.npr.org/2026/09/22/nx-s1-5968588/openai-navier-stokes-problem-mathematicians-learn-little"
+   ]
+  },
+  "us_fte_researchers": {
+   "range": [
+    50,
+    150
+   ],
+   "confidence": "low",
+   "method": "constructive QFT and lattice gauge probabilists; estimate"
+  },
+  "output_signal": {
+   "papers_per_year": [
+    100,
+    300
+   ],
+   "source": "estimate; OpenAlex blocked"
+  },
+  "cost_to_solve_busd": {
+   "low": 0.05,
+   "central": 0.5,
+   "high": 5,
+   "reference_class": "Navier-Stokes 2026 AI campaign ($6-20M) at the low end; constructive QFT history (Glimm-Jaffe, 1970s-80s) at the high end",
+   "bottom_up": "500-10,000 researcher-years x $0.3M plus AI compute",
+   "assumptions": "existence part may be near; the mass gap needs new ideas"
+  },
+  "p_solve": {
+   "by2035_current": 0.3,
+   "by2050_current": 0.6,
+   "by2035_focused": 0.45,
+   "by2050_focused": 0.75,
+   "focused_means": "Tier 2-3 AI-lab/university alliance",
+   "basis": "partial existence claim in hand; mass gap is the core difficulty"
+  },
+  "value_if_solved": {
+   "usd_billions": [
+    0.2,
+    1,
+    10
+   ],
+   "metric": "option value (rigorous foundation for the Standard Model's QCD sector)",
+   "qualitative_only": true,
+   "basis": "lower bound; little direct market value"
+  },
+  "ai_tractability": {
+   "score_0_5": 4,
+   "checkable_automatically": 4,
+   "data_available": 3,
+   "robotic_labs_possible": 0,
+   "instrument_free": 5,
+   "tau_0_1": 0.85,
+   "note": "formalizable, but the analysis is deep and statement fidelity is hard to check"
+  },
+  "core_model_params": {
+   "difficulty_researcher_years": {
+    "median": 2000,
+    "p10": 200,
+    "p90": 20000
+   },
+   "experiment_ceiling_note": "No experiments. The limits are human refereeing, checking that the formal statement matches the intended one, and absorbing the ideas into the field.",
+   "max_speedup_from_ai": 40
+  },
+  "dependencies": {
+   "upstream": [
+    {
+     "id": "M02",
+     "weight": 0.05,
+     "mechanism": "analytic techniques from the NS campaign"
+    }
+   ],
+   "downstream": [
+    {
+     "id": "P08",
+     "weight": 0.05,
+     "mechanism": "rigorous QFT foundations"
+    },
+    {
+     "id": "P01",
+     "weight": 0.03,
+     "mechanism": "mathematical QFT tools"
+    }
+   ]
+  },
+  "program_design": {
+   "best_tier": 2,
+   "org_model": "AI-lab/university alliance",
+   "anchor_groups": [
+    "IAS",
+    "Stanford",
+    "KITP",
+    "OpenAI"
+   ],
+   "why": "needs deep human-steered AI search plus expert assessment panels"
+  },
+  "profile": "The Yang–Mills problem asks for a mathematically rigorous construction of the quantum gauge theory behind the strong nuclear force, and a proof of the 'mass gap': the lightest particle has strictly positive mass. Clay posed it in 2000, with a statement by Arthur Jaffe and Edward Witten. On October 26, 2026, OpenAI claimed a proof that pure Yang–Mills theory exists, but not the mass gap. On November 10, a panel chaired by David Gross released OpenAI's Lean code and an assessment. The panel found that the submission builds a quantum field theory satisfying the Wightman axioms as a limit of lattice models, but does not prove that the infinite-volume limit is unique and does not touch the mass gap. Clay lists the problem as unsolved. US work is small: perhaps 50-150 researchers in constructive quantum field theory (QFT) and probabilistic lattice gauge theory, at Stanford, Princeton, the Institute for Advanced Study (IAS) and Harvard. Funding is a modeled $3-10M a year from NSF DMS, the Department of Energy and the Simons Foundation, plus AI-lab compute. A focused program would combine an AI-lab campaign like the one used for Navier–Stokes with standing expert panels to judge formal statements. That judging step proved essential here, because the Lean code did not prove what was first described. AI should speed up the analytic work a great deal, but the mass gap still seems to need a conceptual advance.",
+  "gaps": "OpenAI's compute, team size and time for the Yang-Mills claim were not disclosed; the AI materials were not released by OpenAI itself. No update after Nov 10 checked. Spend modeled.",
+  "cluster": "Mathematics and theoretical computer science"
+ },
+ {
+  "id": "M05",
+  "name": "Hodge conjecture",
+  "statement": "On a projective complex manifold, every rational Hodge class is a rational combination of classes of algebraic cycles.",
+  "status": {
+   "state": "open",
+   "detail": "OpenAI's October 2026 manuscripts claim special cases only: CM abelian varieties, certain abelian sixfolds, a K3 quadratic locus, and Jacobians of abelian covers. Three related papers were withdrawn on Oct 6 over a sign error. None has a Lean formalization. OpenAI's Dec 12 family includes Mumford-Tate for abelian varieties (unverified). General conjecture unsolved.",
+   "date_checked": "2026-12-16",
+   "sources": [
+    "https://papex.org/blog/has-ai-solved-a-millennium-prize-problem",
+    "https://cellcog.ai/blog/openai-abc-riemann-proofs/"
+   ]
+  },
+  "bottleneck": "Proof",
+  "year_posed": 1950,
+  "key_us_groups": [
+   {
+    "name": "IAS, Princeton, Harvard, MIT, Columbia algebraic geometry",
+    "type": "university",
+    "role": "Hodge theory and algebraic cycles"
+   },
+   {
+    "name": "OpenAI",
+    "type": "corporate/AI lab",
+    "role": "special-case claims, Oct 2026"
+   },
+   {
+    "name": "Simons Foundation",
+    "type": "nonprofit institute",
+    "role": "investigator and collaboration grants"
+   }
+  ],
+  "annual_us_spend_musd": {
+   "federal": [
+    4,
+    10
+   ],
+   "corporate": [
+    0,
+    1
+   ],
+   "philanthropic": [
+    1,
+    4
+   ],
+   "ai_lab_compute": [
+    1,
+    10
+   ],
+   "total": [
+    6,
+    25
+   ],
+   "year": 2026,
+   "kind": "modeled",
+   "confidence": "low",
+   "method": "MODELED: NSF DMS (~$200-260M/yr, FY2024-25, medium confidence, not re-fetched: NSF budget host blocked) and CISE theory programs allocated by subfield share; Simons ($312M/yr total grantmaking, fact sheet) allocated by share; AI-lab compute is a 2026 run-rate inferred from NPR's $15-20M token cost for OpenAI's Navier-Stokes searches; algebraic geometry share of DMS",
+   "sources": [
+    "https://www.nsf.gov/about/budget/fy2026",
+    "https://www.scientificamerican.com/article/can-u-s-math-research-survive-nsf-funding-cuts/",
+    "https://www.simonsfoundation.org/wp-content/uploads/2026/07/Simons-Foundation-Fact-Sheet.pdf",
+    "https://www.npr.org/2026/09/22/nx-s1-5968588/openai-navier-stokes-problem-mathematicians-learn-little"
+   ]
+  },
+  "us_fte_researchers": {
+   "range": [
+    100,
+    300
+   ],
+   "confidence": "low",
+   "method": "US algebraic geometers working on cycles and Hodge theory; estimate"
+  },
+  "output_signal": {
+   "papers_per_year": [
+    200,
+    500
+   ],
+   "source": "estimate; OpenAlex blocked"
+  },
+  "cost_to_solve_busd": {
+   "low": 0.3,
+   "central": 3,
+   "high": 30,
+   "reference_class": "Weil conjectures (1949-1974, ~25 years, Grothendieck school)",
+   "bottom_up": "1,000-50,000 researcher-years x $0.3M",
+   "assumptions": "may be false in general; formalization of the needed algebraic geometry is immature, which limits AI checking"
+  },
+  "p_solve": {
+   "by2035_current": 0.12,
+   "by2050_current": 0.35,
+   "by2035_focused": 0.2,
+   "by2050_focused": 0.45,
+   "focused_means": "Tier 2-3",
+   "basis": "no general strategy known; special-case progress accelerating with AI"
+  },
+  "value_if_solved": {
+   "usd_billions": [
+    0.1,
+    1,
+    5
+   ],
+   "metric": "option value (structure of algebraic geometry)",
+   "qualitative_only": true,
+   "basis": "lower bound; no direct market"
+  },
+  "ai_tractability": {
+   "score_0_5": 3,
+   "checkable_automatically": 3,
+   "data_available": 2,
+   "robotic_labs_possible": 0,
+   "instrument_free": 5,
+   "tau_0_1": 0.8,
+   "note": "Mathlib lacks much of the needed Hodge theory, so automatic checking is limited; the withdrawn papers show the risk"
+  },
+  "core_model_params": {
+   "difficulty_researcher_years": {
+    "median": 8000,
+    "p10": 800,
+    "p90": 100000
+   },
+   "experiment_ceiling_note": "No experiments. The limits are human refereeing, checking that the formal statement matches the intended one, and absorbing the ideas into the field. Here the library of formalized algebraic geometry is also a limit.",
+   "max_speedup_from_ai": 20
+  },
+  "dependencies": {
+   "upstream": [
+    {
+     "id": "M08",
+     "weight": 0.1,
+     "mechanism": "motives and Galois representations"
+    },
+    {
+     "id": "C03",
+     "weight": 0.2,
+     "mechanism": "formalized algebraic geometry needed for checking"
+    }
+   ],
+   "downstream": [
+    {
+     "id": "M06",
+     "weight": 0.05,
+     "mechanism": "motivic tools for L-functions"
+    }
+   ]
+  },
+  "program_design": {
+   "best_tier": 2,
+   "org_model": "AI-lab/university alliance",
+   "anchor_groups": [
+    "IAS",
+    "Harvard",
+    "Mathlib community"
+   ],
+   "why": "first build the formal library, then AI search over special cases"
+  },
+  "profile": "The Hodge conjecture, which W. V. D. Hodge stated around 1950, says that certain topological features of smooth complex algebraic varieties, called rational Hodge classes, always come from geometry, meaning combinations of subvarieties. It sits at the centre of the theory of motives. The conjecture is open as of December 2026. In October, OpenAI released manuscripts that claim special cases: abelian varieties with complex multiplication (CM), certain abelian sixfolds, a locus of K3 surfaces, and Jacobians of abelian covers. Three related papers were withdrawn after a sign error was found, and none of the remaining ones has been formalized in Lean. Its December 12 release adds a Mumford–Tate claim for abelian varieties, which is also unverified. A few hundred US algebraic geometers work near the problem, at IAS, Princeton, Harvard, MIT and Columbia, funded by NSF DMS and Simons Foundation grants: a modeled $6-25M a year. Unlike the analytic problems, much of the algebraic geometry needed here is not yet in Lean's Mathlib library. AI output is therefore much harder to check automatically, as the withdrawn papers show. A focused program would first pay for formalizing Hodge theory, then run large AI searches on special families. AI tractability is moderate, and the main risk is volume: plausible but wrong manuscripts.",
+  "gaps": "Post-October reviews of the special-case claims not found. Spend modeled; OpenAlex blocked.",
+  "cluster": "Mathematics and theoretical computer science"
+ },
+ {
+  "id": "M06",
+  "name": "Birch and Swinnerton-Dyer (BSD) conjecture",
+  "statement": "The rank of an elliptic curve over Q equals the order of vanishing of its L-function at s=1, with a formula for the leading coefficient.",
+  "status": {
+   "state": "partial progress",
+   "detail": "Known for analytic rank 0 and 1 (Gross-Zagier, Kolyvagin, 1980s) up to the full leading-term formula. OpenAI (Oct 7, 2026) claims the leading-term formula for curves with q-Selmer corank 0 or 1; Burungale says correctness is under investigation, and Calegari calls it technical with 'no genuine progress' on higher rank.",
+   "date_checked": "2026-12-16",
+   "sources": [
+    "https://papex.org/blog/has-ai-solved-a-millennium-prize-problem"
+   ]
+  },
+  "bottleneck": "Proof",
+  "year_posed": 1965,
+  "key_us_groups": [
+   {
+    "name": "Princeton, Harvard, Columbia, Caltech number theory",
+    "type": "university",
+    "role": "Iwasawa theory, Euler systems"
+   },
+   {
+    "name": "University of Chicago (Frank Calegari)",
+    "type": "university",
+    "role": "assessment of AI claims"
+   },
+   {
+    "name": "Simons Collaboration on Arithmetic Geometry, Number Theory and Computation",
+    "type": "nonprofit institute",
+    "role": "computation and LMFDB data"
+   },
+   {
+    "name": "OpenAI",
+    "type": "corporate/AI lab",
+    "role": "rank 0/1 leading-term claim"
+   }
+  ],
+  "annual_us_spend_musd": {
+   "federal": [
+    3,
+    8
+   ],
+   "corporate": [
+    0,
+    1
+   ],
+   "philanthropic": [
+    1,
+    4
+   ],
+   "ai_lab_compute": [
+    1,
+    10
+   ],
+   "total": [
+    5,
+    23
+   ],
+   "year": 2026,
+   "kind": "modeled",
+   "confidence": "low",
+   "method": "MODELED: NSF DMS (~$200-260M/yr, FY2024-25, medium confidence, not re-fetched: NSF budget host blocked) and CISE theory programs allocated by subfield share; Simons ($312M/yr total grantmaking, fact sheet) allocated by share; AI-lab compute is a 2026 run-rate inferred from NPR's $15-20M token cost for OpenAI's Navier-Stokes searches; arithmetic geometry share of DMS",
+   "sources": [
+    "https://www.nsf.gov/about/budget/fy2026",
+    "https://www.scientificamerican.com/article/can-u-s-math-research-survive-nsf-funding-cuts/",
+    "https://www.simonsfoundation.org/wp-content/uploads/2026/07/Simons-Foundation-Fact-Sheet.pdf",
+    "https://www.npr.org/2026/09/22/nx-s1-5968588/openai-navier-stokes-problem-mathematicians-learn-little"
+   ]
+  },
+  "us_fte_researchers": {
+   "range": [
+    100,
+    250
+   ],
+   "confidence": "low",
+   "method": "estimate"
+  },
+  "output_signal": {
+   "papers_per_year": [
+    150,
+    400
+   ],
+   "source": "estimate; OpenAlex blocked"
+  },
+  "cost_to_solve_busd": {
+   "low": 0.3,
+   "central": 3,
+   "high": 30,
+   "reference_class": "Fermat's Last Theorem via modularity (1986-1995 Wiles; plus decades of groundwork)",
+   "bottom_up": "1,000-30,000 researcher-years x $0.3M",
+   "assumptions": "higher-rank case lacks any known method"
+  },
+  "p_solve": {
+   "by2035_current": 0.12,
+   "by2050_current": 0.35,
+   "by2035_focused": 0.2,
+   "by2050_focused": 0.45,
+   "focused_means": "Tier 2-3",
+   "basis": "rank ≥2 has no known approach"
+  },
+  "value_if_solved": {
+   "usd_billions": [
+    0.1,
+    1,
+    5
+   ],
+   "metric": "option value (arithmetic of elliptic curves, cryptography background)",
+   "qualitative_only": true,
+   "basis": "lower bound"
+  },
+  "ai_tractability": {
+   "score_0_5": 3,
+   "checkable_automatically": 3,
+   "data_available": 4,
+   "robotic_labs_possible": 0,
+   "instrument_free": 5,
+   "tau_0_1": 0.8,
+   "note": "large numerical data (LMFDB, the L-functions and Modular Forms Database); formal libraries for elliptic-curve arithmetic are partial"
+  },
+  "core_model_params": {
+   "difficulty_researcher_years": {
+    "median": 6000,
+    "p10": 600,
+    "p90": 80000
+   },
+   "experiment_ceiling_note": "No experiments. The limits are human refereeing, checking that the formal statement matches the intended one, and absorbing the ideas into the field.",
+   "max_speedup_from_ai": 20
+  },
+  "dependencies": {
+   "upstream": [
+    {
+     "id": "M08",
+     "weight": 0.3,
+     "mechanism": "modularity and Langlands tools underpin all known BSD results"
+    },
+    {
+     "id": "M11",
+     "weight": 0.03,
+     "mechanism": "Diophantine height bounds"
+    }
+   ],
+   "downstream": [
+    {
+     "id": "M11",
+     "weight": 0.02,
+     "mechanism": "elliptic-curve arithmetic"
+    }
+   ]
+  },
+  "program_design": {
+   "best_tier": 2,
+   "org_model": "AI-lab/university alliance",
+   "anchor_groups": [
+    "Princeton",
+    "Harvard",
+    "Simons collaboration",
+    "LMFDB"
+   ],
+   "why": "data-rich problem suited to AI-guided conjecture plus proof search"
+  },
+  "profile": "The Birch and Swinnerton-Dyer (BSD) conjecture, formulated in the 1960s from early computer experiments, links the number of independent rational points on an elliptic curve (its rank) to the behaviour of its L-function at one point. A refined version predicts the exact leading coefficient. The conjecture has been known since the 1980s for curves of analytic rank 0 and 1 (Gross–Zagier and Kolyvagin), apart from parts of the leading-term formula. On October 7, 2026, OpenAI claimed the full leading-term formula for curves with Selmer corank 0 or 1. Ashay Burungale says its correctness is still under investigation, and Frank Calegari calls it technical, with no genuine progress on higher rank. The status is partial progress, and rank 2 and above remains open, with no known method. About 100-250 US number theorists work on this area, mainly at Princeton, Harvard, Columbia, Caltech and Chicago, funded by NSF DMS and a Simons Foundation collaboration that also supports the L-functions and Modular Forms Database (LMFDB): a modeled $5-20M a year. Because the problem started from computation and comes with large datasets, AI can help both in proposing conjectures and in searching for proofs. A focused program would extend formal libraries for elliptic curves and Iwasawa theory and set AI search on the higher-rank case.",
+  "gaps": "No post-October update on OpenAI's BSD claim found; spend modeled; OpenAlex blocked.",
+  "cluster": "Mathematics and theoretical computer science"
+ },
+ {
+  "id": "M07",
+  "name": "Hilbert's 16th problem, second part",
+  "statement": "Bound the number (and describe positions) of limit cycles of planar polynomial vector fields of degree n; Smale's version asks for H(n) ≤ C·n^q.",
+  "status": {
+   "state": "partial progress",
+   "detail": "An OpenAI manuscript ('Uniform bounds for planar polynomial limit cycles', dated Sep 24, released Oct 6, 2026) claims H(d) is finite for every d, without an explicit bound. Only a companion quintic Liénard result was Lean-verified. Alex Gerko posted a Lean formalization of the uniform bound on Dec 14 (not audited). Gulkanov (Rice, arXiv 2612.11525, Dec 6) builds on it for the Hilbert-Arnold problem. No specialist review yet, and H(2) is still unknown.",
+   "date_checked": "2026-12-16",
+   "sources": [
+    "https://postcutoff.com/e/2026-10-06-openai-hilbert-sixteenth-uniform-limit-cycle-bound-claim/",
+    "https://arxiv.org/pdf/2612.11525"
+   ]
+  },
+  "bottleneck": "Proof",
+  "year_posed": 1900,
+  "key_us_groups": [
+   {
+    "name": "OpenAI",
+    "type": "corporate/AI lab",
+    "role": "claimed finiteness of H(d)"
+   },
+   {
+    "name": "Rice University (A. Gulkanov)",
+    "type": "university",
+    "role": "Hilbert-Arnold follow-up"
+   },
+   {
+    "name": "US dynamical-systems groups (small)",
+    "type": "university",
+    "role": "limit cycles, Melnikov theory"
+   }
+  ],
+  "annual_us_spend_musd": {
+   "federal": [
+    0.5,
+    2
+   ],
+   "corporate": [
+    0,
+    0.5
+   ],
+   "philanthropic": [
+    0,
+    0.5
+   ],
+   "ai_lab_compute": [
+    0.5,
+    5
+   ],
+   "total": [
+    1.0,
+    8.0
+   ],
+   "year": 2026,
+   "kind": "modeled",
+   "confidence": "low",
+   "method": "MODELED: NSF DMS (~$200-260M/yr, FY2024-25, medium confidence, not re-fetched: NSF budget host blocked) and CISE theory programs allocated by subfield share; Simons ($312M/yr total grantmaking, fact sheet) allocated by share; AI-lab compute is a 2026 run-rate inferred from NPR's $15-20M token cost for OpenAI's Navier-Stokes searches; most active groups are outside the US (Spain, Russia, Israel, China)",
+   "sources": [
+    "https://www.nsf.gov/about/budget/fy2026",
+    "https://www.scientificamerican.com/article/can-u-s-math-research-survive-nsf-funding-cuts/",
+    "https://www.simonsfoundation.org/wp-content/uploads/2026/07/Simons-Foundation-Fact-Sheet.pdf",
+    "https://www.npr.org/2026/09/22/nx-s1-5968588/openai-navier-stokes-problem-mathematicians-learn-little"
+   ]
+  },
+  "us_fte_researchers": {
+   "range": [
+    10,
+    40
+   ],
+   "confidence": "low",
+   "method": "estimate; field is mostly non-US"
+  },
+  "output_signal": {
+   "papers_per_year": [
+    100,
+    250
+   ],
+   "source": "estimate (global limit-cycle literature); OpenAlex blocked"
+  },
+  "cost_to_solve_busd": {
+   "low": 0.01,
+   "central": 0.2,
+   "high": 3,
+   "reference_class": "Écalle/Ilyashenko individual finiteness (1991-92) after Dulac's gap (1923)",
+   "bottom_up": "verification of the finiteness claim (20-50 expert-years) plus explicit bounds (500-10,000 researcher-years)",
+   "assumptions": "'solved' = finiteness plus an explicit bound; exact H(2) may take much longer"
+  },
+  "p_solve": {
+   "by2035_current": 0.35,
+   "by2050_current": 0.6,
+   "by2035_focused": 0.45,
+   "by2050_focused": 0.7,
+   "focused_means": "Tier 1-2",
+   "basis": "finiteness claim could hold; explicit bounds and positions remain"
+  },
+  "value_if_solved": {
+   "usd_billions": [
+    0.05,
+    0.3,
+    2
+   ],
+   "metric": "option value (dynamical systems, control theory)",
+   "qualitative_only": true,
+   "basis": "lower bound"
+  },
+  "ai_tractability": {
+   "score_0_5": 4,
+   "checkable_automatically": 4,
+   "data_available": 3,
+   "robotic_labs_possible": 0,
+   "instrument_free": 5,
+   "tau_0_1": 0.85,
+   "note": "analytic, formalizable; Lean formalization already attempted"
+  },
+  "core_model_params": {
+   "difficulty_researcher_years": {
+    "median": 1500,
+    "p10": 50,
+    "p90": 30000
+   },
+   "experiment_ceiling_note": "No experiments. The limits are human refereeing, checking that the formal statement matches the intended one, and absorbing the ideas into the field.",
+   "max_speedup_from_ai": 40
+  },
+  "dependencies": {
+   "upstream": [
+    {
+     "id": "C03",
+     "weight": 0.2,
+     "mechanism": "formal checking"
+    }
+   ],
+   "downstream": [
+    {
+     "id": "L04",
+     "weight": 0.05,
+     "mechanism": "limit-cycle bounds for polynomial ODEs bear on oscillations in reaction networks"
+    }
+   ]
+  },
+  "program_design": {
+   "best_tier": 1,
+   "org_model": "prize",
+   "anchor_groups": [
+    "Lean community",
+    "international limit-cycle groups"
+   ],
+   "why": "small field; a verification prize plus targeted grants is enough"
+  },
+  "profile": "Hilbert's 16th problem, second part, posed in 1900, asks how many limit cycles a planar polynomial vector field of degree n can have, and how they can be arranged. A limit cycle is an isolated periodic orbit. It is not even known whether the maximum number, H(n), is finite for quadratic fields (n = 2). Écalle and Ilyashenko proved around 1991 only that each single field has finitely many. In October 2026, OpenAI released a 160-page manuscript claiming that H(d) is finite for every degree d, with no explicit formula. Only a companion result on quintic Liénard systems was checked in Lean. On December 14, Alex Gerko posted a Lean formalization of the uniform bound, which has not been audited yet. A Rice University preprint already uses the claim to settle the related Hilbert–Arnold problem. No specialist in planar dynamics has publicly assessed it. If the claim holds, it settles the core finiteness question, but not the exact count or the positions, so the status is partial progress. The field is small and mostly outside the US: a modeled 10-40 US researchers and $1-8M a year. The human effort since 1900 is perhaps 1,000-3,000 researcher-years, including Dulac's flawed 1923 proof and the 1990s work. A prize for independent verification plus grants for explicit bounds would be a cheap Tier 1 program. AI is well suited to the analytic casework.",
+  "gaps": "OpenAI compute/team for this result undisclosed; Gerko Lean formalization unaudited; no specialist review located. Human-effort figure modeled.",
+  "cluster": "Mathematics and theoretical computer science"
+ },
+ {
+  "id": "M08",
+  "name": "Langlands program",
+  "statement": "Establish the conjectured correspondences (reciprocity and functoriality) between automorphic forms and Galois representations.",
+  "status": {
+   "state": "partial progress",
+   "detail": "Geometric Langlands conjecture (unramified, de Rham) proved 2024 by Gaitsgory, Raskin and collaborators. Global functoriality and reciprocity over number fields remain largely open, with major partial results (modularity theorems, potential automorphy). OpenAI's Dec 12 release includes related claims (Leopoldt, Gross-Kuz'min) but none on functoriality that this pass could find.",
+   "date_checked": "2026-12-16",
+   "sources": [
+    "https://cellcog.ai/blog/openai-abc-riemann-proofs/",
+    "https://people.mpim-bonn.mpg.de/gaitsgde/GLC/"
+   ]
+  },
+  "bottleneck": "Proof",
+  "year_posed": 1967,
+  "key_us_groups": [
+   {
+    "name": "Yale (Sam Raskin), Harvard, IAS, Princeton, UChicago",
+    "type": "university",
+    "role": "geometric and arithmetic Langlands"
+   },
+   {
+    "name": "Institute for Advanced Study",
+    "type": "nonprofit institute",
+    "role": "historic home of Langlands"
+   },
+   {
+    "name": "Simons Foundation",
+    "type": "nonprofit institute",
+    "role": "Simons Investigators and collaborations"
+   },
+   {
+    "name": "Breakthrough Prize Foundation",
+    "type": "nonprofit institute",
+    "role": "2025 prize to Gaitsgory"
+   }
+  ],
+  "annual_us_spend_musd": {
+   "federal": [
+    6,
+    15
+   ],
+   "corporate": [
+    0,
+    1
+   ],
+   "philanthropic": [
+    3,
+    10
+   ],
+   "ai_lab_compute": [
+    1,
+    10
+   ],
+   "total": [
+    10,
+    36
+   ],
+   "year": 2026,
+   "kind": "modeled",
+   "confidence": "low",
+   "method": "MODELED: NSF DMS (~$200-260M/yr, FY2024-25, medium confidence, not re-fetched: NSF budget host blocked) and CISE theory programs allocated by subfield share; Simons ($312M/yr total grantmaking, fact sheet) allocated by share; AI-lab compute is a 2026 run-rate inferred from NPR's $15-20M token cost for OpenAI's Navier-Stokes searches; representation theory and automorphic forms share of DMS; IAS School of Math",
+   "sources": [
+    "https://www.nsf.gov/about/budget/fy2026",
+    "https://www.scientificamerican.com/article/can-u-s-math-research-survive-nsf-funding-cuts/",
+    "https://www.simonsfoundation.org/wp-content/uploads/2026/07/Simons-Foundation-Fact-Sheet.pdf",
+    "https://www.npr.org/2026/09/22/nx-s1-5968588/openai-navier-stokes-problem-mathematicians-learn-little"
+   ]
+  },
+  "us_fte_researchers": {
+   "range": [
+    200,
+    500
+   ],
+   "confidence": "low",
+   "method": "estimate"
+  },
+  "output_signal": {
+   "papers_per_year": [
+    400,
+    900
+   ],
+   "source": "estimate; OpenAlex blocked"
+  },
+  "cost_to_solve_busd": {
+   "low": 1,
+   "central": 10,
+   "high": 100,
+   "reference_class": "geometric Langlands proof: ~30 years, ~10 core people, ~1,000 pages",
+   "bottom_up": "10,000-300,000 researcher-years x $0.3M",
+   "assumptions": "'solved' = functoriality over number fields; this is a research program, not a single conjecture"
+  },
+  "p_solve": {
+   "by2035_current": 0.05,
+   "by2050_current": 0.2,
+   "by2035_focused": 0.1,
+   "by2050_focused": 0.3,
+   "focused_means": "Tier 3",
+   "basis": "vast program; partial results will keep arriving"
+  },
+  "value_if_solved": {
+   "usd_billions": [
+    0.5,
+    3,
+    20
+   ],
+   "metric": "option value (unifies number theory; feeds BSD, RH-type results)",
+   "qualitative_only": true,
+   "basis": "lower bound"
+  },
+  "ai_tractability": {
+   "score_0_5": 3,
+   "checkable_automatically": 2,
+   "data_available": 2,
+   "robotic_labs_possible": 0,
+   "instrument_free": 5,
+   "tau_0_1": 0.75,
+   "note": "enormous prerequisites not yet formalized; AI helps with sub-lemmas"
+  },
+  "core_model_params": {
+   "difficulty_researcher_years": {
+    "median": 50000,
+    "p10": 5000,
+    "p90": 500000
+   },
+   "experiment_ceiling_note": "No experiments. The limits are human refereeing, checking that the formal statement matches the intended one, and absorbing the ideas into the field. The unformalized prerequisites are a large extra limit.",
+   "max_speedup_from_ai": 15
+  },
+  "dependencies": {
+   "upstream": [
+    {
+     "id": "C03",
+     "weight": 0.15,
+     "mechanism": "formal libraries"
+    }
+   ],
+   "downstream": [
+    {
+     "id": "M06",
+     "weight": 0.3,
+     "mechanism": "modularity is the route to BSD"
+    },
+    {
+     "id": "M05",
+     "weight": 0.1,
+     "mechanism": "motives"
+    },
+    {
+     "id": "M01",
+     "weight": 0.05,
+     "mechanism": "automorphic L-functions"
+    }
+   ]
+  },
+  "program_design": {
+   "best_tier": 2,
+   "org_model": "national initiative",
+   "anchor_groups": [
+    "IAS",
+    "Harvard",
+    "Yale",
+    "Simons Foundation"
+   ],
+   "why": "a broad program; long-term institute funding plus formalization of the needed theory"
+  },
+  "profile": "The Langlands program, which Robert Langlands began in 1967, is a web of conjectures linking automorphic forms (from harmonic analysis) to Galois representations (from number theory). Wiles's proof of Fermat's Last Theorem was one case of it. It is a research program rather than one statement, so 'solved' here means global functoriality and reciprocity over number fields. In 2024, Dennis Gaitsgory, Sam Raskin and collaborators proved the geometric Langlands conjecture in roughly 1,000 pages after 30 years of work, the program's biggest recent milestone. The arithmetic core remains largely open. OpenAI's December 2026 release includes claims on nearby conjectures (Leopoldt, Gross–Kuz'min) that have not been checked, and this pass found no AI claim on functoriality itself. Perhaps 200-500 US researchers work in this area, at IAS, Harvard, Yale, Princeton and Chicago, funded by NSF DMS, the Simons Foundation and IAS endowment funds: a modeled $10-35M a year. Much of the needed theory has not been formalized in Lean, so AI help is currently limited to sub-problems and automatic checking is weak. A focused program would be long-term institute funding plus a large formalization effort, and it would raise the odds for BSD and related problems downstream.",
+  "gaps": "Did not search 2026 Langlands-specific AI claims (search budget exhausted). Spend modeled.",
+  "cluster": "Mathematics and theoretical computer science"
+ },
+ {
+  "id": "M09",
+  "name": "Twin prime conjecture",
+  "statement": "There are infinitely many primes p such that p+2 is also prime.",
+  "status": {
+   "state": "partial progress",
+   "detail": "Bounded gaps since Zhang (2013); the Polymath/Maynard record of 246 stood from 2014. In 2026 Stadlmann (UIUC) reported 240, Axiom Math 212, and OpenAI (GPT-6 Astra, Sep 3) 186; the new bounds were not independently verified as of the Sep 11 report. The conjecture itself is open; the parity barrier blocks gap 2.",
+   "date_checked": "2026-12-16",
+   "sources": [
+    "https://www.sciencenews.org/article/human-math-record-twin-primes-openai"
+   ]
+  },
+  "bottleneck": "Proof",
+  "year_posed": 1849,
+  "key_us_groups": [
+   {
+    "name": "University of Illinois Urbana-Champaign (Julia Stadlmann)",
+    "type": "university",
+    "role": "240 bound"
+   },
+   {
+    "name": "Axiom Math",
+    "type": "startup",
+    "role": "AI improvement to 212; Lean formalization of 246"
+   },
+   {
+    "name": "OpenAI",
+    "type": "corporate/AI lab",
+    "role": "186 bound"
+   },
+   {
+    "name": "UCLA (Terence Tao)",
+    "type": "university",
+    "role": "Polymath leadership"
+   }
+  ],
+  "annual_us_spend_musd": {
+   "federal": [
+    1,
+    3
+   ],
+   "corporate": [
+    0,
+    2
+   ],
+   "philanthropic": [
+    0.5,
+    2
+   ],
+   "ai_lab_compute": [
+    0.5,
+    5
+   ],
+   "total": [
+    2.0,
+    12
+   ],
+   "year": 2026,
+   "kind": "modeled",
+   "confidence": "low",
+   "method": "MODELED: NSF DMS (~$200-260M/yr, FY2024-25, medium confidence, not re-fetched: NSF budget host blocked) and CISE theory programs allocated by subfield share; Simons ($312M/yr total grantmaking, fact sheet) allocated by share; AI-lab compute is a 2026 run-rate inferred from NPR's $15-20M token cost for OpenAI's Navier-Stokes searches; sieve theory share of DMS; Axiom Math venture spend partial",
+   "sources": [
+    "https://www.nsf.gov/about/budget/fy2026",
+    "https://www.scientificamerican.com/article/can-u-s-math-research-survive-nsf-funding-cuts/",
+    "https://www.simonsfoundation.org/wp-content/uploads/2026/07/Simons-Foundation-Fact-Sheet.pdf",
+    "https://www.npr.org/2026/09/22/nx-s1-5968588/openai-navier-stokes-problem-mathematicians-learn-little"
+   ]
+  },
+  "us_fte_researchers": {
+   "range": [
+    30,
+    100
+   ],
+   "confidence": "low",
+   "method": "US sieve and analytic number theorists; estimate"
+  },
+  "output_signal": {
+   "papers_per_year": [
+    50,
+    150
+   ],
+   "source": "estimate; OpenAlex blocked"
+  },
+  "cost_to_solve_busd": {
+   "low": 0.1,
+   "central": 1,
+   "high": 10,
+   "reference_class": "bounded gaps (Zhang 2013) after ~150 years; parity problem open since Selberg (1940s)",
+   "bottom_up": "500-30,000 researcher-years x $0.3M",
+   "assumptions": "needs a way past the parity barrier; GRH (M01) alone does not give it"
+  },
+  "p_solve": {
+   "by2035_current": 0.2,
+   "by2050_current": 0.45,
+   "by2035_focused": 0.3,
+   "by2050_focused": 0.55,
+   "focused_means": "Tier 2",
+   "basis": "2026 AI pace raises odds; parity barrier remains"
+  },
+  "value_if_solved": {
+   "usd_billions": [
+    0.05,
+    0.3,
+    2
+   ],
+   "metric": "option value",
+   "qualitative_only": true,
+   "basis": "lower bound; no market"
+  },
+  "ai_tractability": {
+   "score_0_5": 4,
+   "checkable_automatically": 5,
+   "data_available": 4,
+   "robotic_labs_possible": 0,
+   "instrument_free": 5,
+   "tau_0_1": 0.9,
+   "note": "AI already improved gap bounds within days"
+  },
+  "core_model_params": {
+   "difficulty_researcher_years": {
+    "median": 3000,
+    "p10": 300,
+    "p90": 50000
+   },
+   "experiment_ceiling_note": "No experiments. The limits are human refereeing, checking that the formal statement matches the intended one, and absorbing the ideas into the field.",
+   "max_speedup_from_ai": 40
+  },
+  "dependencies": {
+   "upstream": [
+    {
+     "id": "M01",
+     "weight": 0.1,
+     "mechanism": "zero-density and distribution inputs"
+    },
+    {
+     "id": "M10",
+     "weight": 0.2,
+     "mechanism": "shared parity barrier; a breakthrough for one likely transfers"
+    }
+   ],
+   "downstream": [
+    {
+     "id": "M10",
+     "weight": 0.2,
+     "mechanism": "shared sieve methods"
+    }
+   ]
+  },
+  "program_design": {
+   "best_tier": 1,
+   "org_model": "prize",
+   "anchor_groups": [
+    "UCLA",
+    "UIUC",
+    "Axiom Math",
+    "AIM"
+   ],
+   "why": "small field; prize plus AI-lab collaboration"
+  },
+  "profile": "The twin prime conjecture says there are infinitely many pairs of primes that differ by 2, such as 11 and 13. It goes back at least to de Polignac in 1849. Yitang Zhang proved in 2013 that some bounded gap repeats infinitely often, and the Polymath project and James Maynard brought the bound down to 246 by 2014. In 2026 the bound moved for the first time in 12 years. Julia Stadlmann at the University of Illinois Urbana–Champaign reported 240 at the end of August. Within three days, the AI startup Axiom Math reached 212, and OpenAI's model reached 186 in a paper released September 3. The new bounds had not been independently verified when Science News reported them on September 11, and mathematicians criticized how OpenAI handled credit. The conjecture itself, gap 2, is still blocked by the 'parity barrier' of sieve methods. US work involves perhaps 30-100 researchers, at UCLA, UIUC and elsewhere, funded by NSF DMS and Simons Foundation grants, now with startup and AI-lab activity: a modeled $2-12M a year. This is the clearest 2026 example of AI rapidly improving a human result. A Tier 1-2 program would be a prize for gap 2 plus funded collaboration between AI labs and analytic number theorists.",
+  "gaps": "Verification status of 212/186 after September unknown; Goldbach/twin-prime AI claims after Oct not searched. Spend modeled.",
+  "cluster": "Mathematics and theoretical computer science"
+ },
+ {
+  "id": "M10",
+  "name": "Goldbach conjecture (strong form)",
+  "statement": "Every even integer greater than 2 is the sum of two primes.",
+  "status": {
+   "state": "open",
+   "detail": "Weak (ternary) Goldbach proved by Helfgott in 2013; strong form verified numerically to 4×10^18 and open. No 2026 AI claim on the strong form was found in this pass.",
+   "date_checked": "2026-12-16",
+   "sources": [
+    "https://arxiv.org/abs/1312.7748",
+    "https://en.wikipedia.org/wiki/Goldbach%27s_conjecture"
+   ]
+  },
+  "bottleneck": "Proof",
+  "year_posed": 1742,
+  "key_us_groups": [
+   {
+    "name": "US analytic number theory groups (UCLA, Stanford, Rutgers)",
+    "type": "university",
+    "role": "sieve methods, circle method"
+   },
+   {
+    "name": "AI labs (OpenAI, Anthropic, Google DeepMind US)",
+    "type": "corporate/AI lab",
+    "role": "possible targets of AI search"
+   }
+  ],
+  "annual_us_spend_musd": {
+   "federal": [
+    0.3,
+    1.5
+   ],
+   "corporate": [
+    0,
+    0.5
+   ],
+   "philanthropic": [
+    0.1,
+    1
+   ],
+   "ai_lab_compute": [
+    0.1,
+    3
+   ],
+   "total": [
+    0.5,
+    6.0
+   ],
+   "year": 2026,
+   "kind": "modeled",
+   "confidence": "low",
+   "method": "MODELED: NSF DMS (~$200-260M/yr, FY2024-25, medium confidence, not re-fetched: NSF budget host blocked) and CISE theory programs allocated by subfield share; Simons ($312M/yr total grantmaking, fact sheet) allocated by share; AI-lab compute is a 2026 run-rate inferred from NPR's $15-20M token cost for OpenAI's Navier-Stokes searches; small share of sieve theory",
+   "sources": [
+    "https://www.nsf.gov/about/budget/fy2026",
+    "https://www.scientificamerican.com/article/can-u-s-math-research-survive-nsf-funding-cuts/",
+    "https://www.simonsfoundation.org/wp-content/uploads/2026/07/Simons-Foundation-Fact-Sheet.pdf",
+    "https://www.npr.org/2026/09/22/nx-s1-5968588/openai-navier-stokes-problem-mathematicians-learn-little"
+   ]
+  },
+  "us_fte_researchers": {
+   "range": [
+    10,
+    40
+   ],
+   "confidence": "low",
+   "method": "estimate"
+  },
+  "output_signal": {
+   "papers_per_year": [
+    30,
+    100
+   ],
+   "source": "estimate; OpenAlex blocked"
+  },
+  "cost_to_solve_busd": {
+   "low": 0.1,
+   "central": 1,
+   "high": 10,
+   "reference_class": "weak Goldbach (Vinogradov 1937 to Helfgott 2013)",
+   "bottom_up": "500-30,000 researcher-years x $0.3M",
+   "assumptions": "same parity barrier as twin primes"
+  },
+  "p_solve": {
+   "by2035_current": 0.2,
+   "by2050_current": 0.45,
+   "by2035_focused": 0.3,
+   "by2050_focused": 0.55,
+   "focused_means": "Tier 2",
+   "basis": "analogous to M09"
+  },
+  "value_if_solved": {
+   "usd_billions": [
+    0.01,
+    0.1,
+    1
+   ],
+   "metric": "option value",
+   "qualitative_only": true,
+   "basis": "lower bound; little downstream dependence"
+  },
+  "ai_tractability": {
+   "score_0_5": 4,
+   "checkable_automatically": 5,
+   "data_available": 4,
+   "robotic_labs_possible": 0,
+   "instrument_free": 5,
+   "tau_0_1": 0.9,
+   "note": "same tools as twin primes"
+  },
+  "core_model_params": {
+   "difficulty_researcher_years": {
+    "median": 3000,
+    "p10": 300,
+    "p90": 50000
+   },
+   "experiment_ceiling_note": "No experiments. The limits are human refereeing, checking that the formal statement matches the intended one, and absorbing the ideas into the field.",
+   "max_speedup_from_ai": 40
+  },
+  "dependencies": {
+   "upstream": [
+    {
+     "id": "M01",
+     "weight": 0.1,
+     "mechanism": "GRH inputs"
+    },
+    {
+     "id": "M09",
+     "weight": 0.2,
+     "mechanism": "parity barrier shared"
+    }
+   ],
+   "downstream": [
+    {
+     "id": "M09",
+     "weight": 0.2,
+     "mechanism": "parity barrier shared"
+    }
+   ]
+  },
+  "program_design": {
+   "best_tier": 1,
+   "org_model": "prize",
+   "anchor_groups": [
+    "AIM",
+    "UCLA"
+   ],
+   "why": "low downstream value; only a prize is justified"
+  },
+  "profile": "Goldbach's conjecture, from Christian Goldbach's 1742 letter to Euler, says that every even number greater than 2 is the sum of two primes. The weak form, that every odd number greater than 5 is a sum of three primes, was proved by Harald Helfgott in 2013, completing Vinogradov's 1937 method. Computers have checked the strong form up to 4×10^18. As of December 2026, the strong form is open. This pass found no AI claim on it, although AI labs have targeted nearby problems in analytic number theory, including prime gaps. Like the twin prime conjecture, it is blocked by the parity barrier: sieve methods cannot tell numbers with an odd number of prime factors from those with an even number. A breakthrough on one problem would likely carry over to the other. Few US researchers work directly on it, perhaps 10-40 analytic number theorists, at a modeled $0.5-6M a year from NSF DMS and the Simons Foundation. The problem passes only two of the survey's admission tests and has little downstream dependence. It stays on the list because the P0 list names it. A prize, plus the general growth of AI-assisted analytic number theory, is the right level of investment. AI tractability is high because candidate proofs can be checked in Lean.",
+  "gaps": "Did not search specifically for 2026 Goldbach AI claims (budget). Spend modeled.",
+  "cluster": "Mathematics and theoretical computer science"
+ },
+ {
+  "id": "M11",
+  "name": "abc conjecture",
+  "statement": "For any ε>0, only finitely many coprime triples a+b=c have c > rad(abc)^{1+ε}.",
+  "status": {
+   "state": "claimed solution",
+   "detail": "Mochizuki's 2012 inter-universal Teichmüller (IUT) proof is still not accepted by most experts. Alpöge (Anthropic, with Claude) announced abc plus effective Roth/Mordell on Dec 7, 2026, but released only Lean statements with 'sorry' placeholders. OpenAI's Dec 12 manuscript claims abc over every number field with an explicit (tower-of-twos) constant, with a Lean proof of more than 100,000 lines. Sutherland (MIT) reports that the classical and explicit parts pass his checks; whether the statements match the paper is unreviewed.",
+   "date_checked": "2026-12-16",
+   "sources": [
+    "https://www.matweb.cz/en/abc-conjecture-proved-by-ai-two-claims-in-one-week/",
+    "https://cellcog.ai/blog/openai-abc-riemann-proofs/",
+    "https://forklog.com/hub/en/ai/openai-posts-12-math-preprints-a-lean-proof-passes-independent-checks/"
+   ]
+  },
+  "bottleneck": "Proof",
+  "year_posed": 1985,
+  "key_us_groups": [
+   {
+    "name": "OpenAI",
+    "type": "corporate/AI lab",
+    "role": "Lean-formalized explicit abc claim"
+   },
+   {
+    "name": "Anthropic (Levent Alpöge)",
+    "type": "corporate/AI lab",
+    "role": "announced abc and effective Mordell"
+   },
+   {
+    "name": "MIT (Andrew Sutherland)",
+    "type": "university",
+    "role": "independent Lean checks"
+   },
+   {
+    "name": "US Diophantine geometry groups",
+    "type": "university",
+    "role": "review"
+   }
+  ],
+  "annual_us_spend_musd": {
+   "federal": [
+    0.5,
+    2
+   ],
+   "corporate": [
+    0,
+    0.5
+   ],
+   "philanthropic": [
+    0.2,
+    1
+   ],
+   "ai_lab_compute": [
+    1,
+    10
+   ],
+   "total": [
+    1.7,
+    13.5
+   ],
+   "year": 2026,
+   "kind": "modeled",
+   "confidence": "low",
+   "method": "MODELED: NSF DMS (~$200-260M/yr, FY2024-25, medium confidence, not re-fetched: NSF budget host blocked) and CISE theory programs allocated by subfield share; Simons ($312M/yr total grantmaking, fact sheet) allocated by share; AI-lab compute is a 2026 run-rate inferred from NPR's $15-20M token cost for OpenAI's Navier-Stokes searches; Diophantine share of DMS",
+   "sources": [
+    "https://www.nsf.gov/about/budget/fy2026",
+    "https://www.scientificamerican.com/article/can-u-s-math-research-survive-nsf-funding-cuts/",
+    "https://www.simonsfoundation.org/wp-content/uploads/2026/07/Simons-Foundation-Fact-Sheet.pdf",
+    "https://www.npr.org/2026/09/22/nx-s1-5968588/openai-navier-stokes-problem-mathematicians-learn-little"
+   ]
+  },
+  "us_fte_researchers": {
+   "range": [
+    20,
+    60
+   ],
+   "confidence": "low",
+   "method": "estimate"
+  },
+  "output_signal": {
+   "papers_per_year": [
+    50,
+    150
+   ],
+   "source": "estimate; OpenAlex blocked"
+  },
+  "cost_to_solve_busd": {
+   "low": 0.002,
+   "central": 0.02,
+   "high": 1,
+   "reference_class": "2026 AI-lab proof campaigns ($6-20M compute)",
+   "bottom_up": "remaining: statement audit plus exposition (20-50 expert-years); high case = both claims fail",
+   "assumptions": "Lean proof sound; fidelity of statement is the open issue"
+  },
+  "p_solve": {
+   "by2035_current": 0.75,
+   "by2050_current": 0.88,
+   "by2035_focused": 0.85,
+   "by2050_focused": 0.92,
+   "focused_means": "Tier 1 audit",
+   "basis": "kernel checks passed on one machine; two independent labs claim it"
+  },
+  "value_if_solved": {
+   "usd_billions": [
+    0.1,
+    1,
+    5
+   ],
+   "metric": "option value (effective Mordell: algorithms to find all rational points)",
+   "qualitative_only": true,
+   "basis": "lower bound; effective versions have algorithmic value"
+  },
+  "ai_tractability": {
+   "score_0_5": 5,
+   "checkable_automatically": 5,
+   "data_available": 3,
+   "robotic_labs_possible": 0,
+   "instrument_free": 5,
+   "tau_0_1": 0.95,
+   "note": "two AI-lab claims within a week; one Lean-formalized"
+  },
+  "core_model_params": {
+   "difficulty_researcher_years": {
+    "median": 50,
+    "p10": 10,
+    "p90": 5000
+   },
+   "experiment_ceiling_note": "No experiments. The limits are human refereeing, checking that the formal statement matches the intended one, and absorbing the ideas into the field.",
+   "max_speedup_from_ai": 50
+  },
+  "dependencies": {
+   "upstream": [
+    {
+     "id": "C03",
+     "weight": 0.3,
+     "mechanism": "formal verification at scale"
+    }
+   ],
+   "downstream": [
+    {
+     "id": "M06",
+     "weight": 0.03,
+     "mechanism": "Szpiro-type bounds on elliptic curves"
+    }
+   ]
+  },
+  "program_design": {
+   "best_tier": 1,
+   "org_model": "open consortium",
+   "anchor_groups": [
+    "MIT",
+    "Lean FRO",
+    "Clay/AIM-style audit"
+   ],
+   "why": "remaining work is audit and exposition"
+  },
+  "profile": "The abc conjecture, posed by Joseph Oesterlé and David Masser in 1985, says that if a + b = c for coprime integers, then c can rarely be much larger than the product of the distinct primes dividing a, b and c. It implies strong forms of many theorems about integer equations, including an effective version of Mordell's theorem, which would let one compute all rational points on many curves. Shinichi Mochizuki's 2012 claimed proof, using inter-universal Teichmüller (IUT) theory, is still not accepted by most experts. In December 2026, two AI-lab claims arrived within a week. On December 7, Levent Alpöge of Anthropic announced abc and effective Roth and Mordell theorems, made with Claude, but released only Lean statements without proofs. On December 12, OpenAI posted a manuscript proving abc over every number field with an explicit, astronomically large constant, together with a Lean proof of more than 100,000 lines. Andrew Sutherland at MIT reports that its classical and explicit parts pass his kernel checks. No mathematician has yet vouched that the statements match the paper. The US field is small, perhaps 20-60 researchers at a modeled $2-13M a year including AI-lab compute. Human effort since 1985 is roughly 300-1,000 researcher-years, Mochizuki's decade of work included (modeled). The AI campaigns took weeks to months, at undisclosed cost. A Tier 1 audit consortium is what is needed now.",
+  "gaps": "Compute, time and team for both AI claims undisclosed. Mochizuki's status is from background knowledge. Alpöge's proofs had not been released as of the source date.",
+  "cluster": "Mathematics and theoretical computer science"
+ },
+ {
+  "id": "M12",
+  "name": "Optimal matrix multiplication (exponent ω = 2)",
+  "statement": "Determine the exponent ω of n×n matrix multiplication; conjecture ω = 2.",
+  "status": {
+   "state": "claimed solution",
+   "detail": "OpenAI preprint (Nov 24, 2026) claims ω = 9/4 exactly over every field. Its lower bound says any formal arithmetic circuit needs ≥ n^{9/4}/2 multiplications or divisions, which would refute ω = 2. The matching 9/4 upper bound (down from about 2.371 in 2024) was independently reproduced by humans (Pass; Lü; Amanov-van den Berg-Zuiddam). The lower bound is Lean-formalized (the formal model excludes division), but no independent Comparator run or specialist assessment had been reported by Nov 30.",
+   "date_checked": "2026-12-16",
+   "sources": [
+    "https://akmaier.substack.com/p/matrix-multiplication-has-an-exponent",
+    "https://arxiv.org/pdf/2611.09716",
+    "https://arxiv.org/pdf/2404.16349"
+   ]
+  },
+  "bottleneck": "Proof, Compute",
+  "year_posed": 1969,
+  "key_us_groups": [
+   {
+    "name": "OpenAI",
+    "type": "corporate/AI lab",
+    "role": "claimed ω = 9/4"
+   },
+   {
+    "name": "MIT (Virginia Vassilevska Williams), Harvard",
+    "type": "university",
+    "role": "laser-method upper bounds"
+   },
+   {
+    "name": "Cornell Tech (Rafael Pass)",
+    "type": "university",
+    "role": "constructive 9/4 proof"
+   },
+   {
+    "name": "Google DeepMind (AlphaEvolve; partly US)",
+    "type": "corporate/AI lab",
+    "role": "AI search for tensor decompositions"
+   }
+  ],
+  "annual_us_spend_musd": {
+   "federal": [
+    2,
+    5
+   ],
+   "corporate": [
+    1,
+    5
+   ],
+   "philanthropic": [
+    0.5,
+    2
+   ],
+   "ai_lab_compute": [
+    1,
+    10
+   ],
+   "total": [
+    4.5,
+    22
+   ],
+   "year": 2026,
+   "kind": "modeled",
+   "confidence": "low",
+   "method": "MODELED: NSF DMS (~$200-260M/yr, FY2024-25, medium confidence, not re-fetched: NSF budget host blocked) and CISE theory programs allocated by subfield share; Simons ($312M/yr total grantmaking, fact sheet) allocated by share; AI-lab compute is a 2026 run-rate inferred from NPR's $15-20M token cost for OpenAI's Navier-Stokes searches; algebraic complexity share of NSF CCF",
+   "sources": [
+    "https://www.nsf.gov/about/budget/fy2026",
+    "https://www.scientificamerican.com/article/can-u-s-math-research-survive-nsf-funding-cuts/",
+    "https://www.simonsfoundation.org/wp-content/uploads/2026/07/Simons-Foundation-Fact-Sheet.pdf",
+    "https://www.npr.org/2026/09/22/nx-s1-5968588/openai-navier-stokes-problem-mathematicians-learn-little"
+   ]
+  },
+  "us_fte_researchers": {
+   "range": [
+    30,
+    80
+   ],
+   "confidence": "low",
+   "method": "estimate"
+  },
+  "output_signal": {
+   "papers_per_year": [
+    50,
+    150
+   ],
+   "source": "estimate; OpenAlex blocked"
+  },
+  "cost_to_solve_busd": {
+   "low": 0.002,
+   "central": 0.02,
+   "high": 1,
+   "reference_class": "2026 AI-lab proof campaigns",
+   "bottom_up": "audit of lower bound 10-40 expert-years; high case = lower bound fails and search continues",
+   "assumptions": "upper bound 9/4 already human-reproduced"
+  },
+  "p_solve": {
+   "by2035_current": 0.75,
+   "by2050_current": 0.88,
+   "by2035_focused": 0.85,
+   "by2050_focused": 0.93,
+   "focused_means": "Tier 1 audit",
+   "basis": "upper bound confirmed; lower bound claimed and formalized"
+  },
+  "value_if_solved": {
+   "usd_billions": [
+    0.1,
+    1,
+    10
+   ],
+   "metric": "option value: knowing ω bounds the limits of linear-algebra speedups for AI and scientific computing",
+   "qualitative_only": true,
+   "basis": "lower bound; laser-method algorithms are not practical (galactic constants)"
+  },
+  "ai_tractability": {
+   "score_0_5": 5,
+   "checkable_automatically": 5,
+   "data_available": 4,
+   "robotic_labs_possible": 0,
+   "instrument_free": 5,
+   "tau_0_1": 0.95,
+   "note": "tensor search plus proof; both sides now AI-driven"
+  },
+  "core_model_params": {
+   "difficulty_researcher_years": {
+    "median": 40,
+    "p10": 10,
+    "p90": 3000
+   },
+   "experiment_ceiling_note": "No experiments. The limits are human refereeing, checking that the formal statement matches the intended one, and absorbing the ideas into the field.",
+   "max_speedup_from_ai": 60
+  },
+  "dependencies": {
+   "upstream": [],
+   "downstream": [
+    {
+     "id": "M03",
+     "weight": 0.03,
+     "mechanism": "first superlinear-exponent algebraic lower bound technique"
+    },
+    {
+     "id": "C04",
+     "weight": 0.02,
+     "mechanism": "limits on arithmetic cost of linear algebra"
+    },
+    {
+     "id": "C01",
+     "weight": 0.02,
+     "mechanism": "compute cost of training"
+    }
+   ]
+  },
+  "program_design": {
+   "best_tier": 1,
+   "org_model": "open consortium",
+   "anchor_groups": [
+    "MIT",
+    "Cornell",
+    "Simons Institute"
+   ],
+   "why": "audit the lower bound; then practical algorithms"
+  },
+  "profile": "Matrix multiplication sits at the core of scientific computing and AI training. Its exponent ω measures how cost grows with matrix size: the schoolbook method gives 3, Strassen's 1969 algorithm about 2.81, and by 2024 laser-method work had reached about 2.371. The standard conjecture was ω = 2. In 2026 the problem may have been settled in an unexpected direction. Human researchers, including Rafael Pass, Houxi Lü, and Amanov, van den Berg and Zuiddam, independently reproduced an upper bound of 9/4 = 2.25 and showed it is the limit of the method. On November 24, OpenAI posted a preprint claiming a matching lower bound: any formal arithmetic circuit needs at least n^{9/4}/2 multiplications. That would make ω = 9/4 exactly and refute the ω = 2 conjecture. The lower bound is formalized in Lean, but the formal model excludes division, and as of November 30 no independent check or specialist review had been reported. US work involves perhaps 30-80 researchers, at MIT, Harvard, Cornell and in industry, at a modeled $5-22M a year. Human effort since 1969 is roughly 500-1,500 researcher-years (modeled). The practical payoff is limited, because these algorithms have enormous constants. The result matters mainly as the first strong algebraic lower bound, which could open new lines of attack in complexity theory.",
+  "gaps": "OpenAI compute/team undisclosed; dates of the 9/4 upper bound papers not fully established (arXiv 2610.10593, 2611.09716). Spend modeled.",
+  "cluster": "Mathematics and theoretical computer science"
+ },
+ {
+  "id": "M13",
+  "name": "Unique Games Conjecture and hardness of approximation",
+  "statement": "For every ε>0 it is NP-hard to distinguish unique-games instances that are (1-ε)-satisfiable from ε-satisfiable ones.",
+  "status": {
+   "state": "claimed solution",
+   "detail": "OpenAI released a claimed proof ('The unique games theorem') on Oct 6, 2026, with a Lean formalization reported by secondary sources, plus unconditional optimal hardness for Max-Cut and Vertex Cover. Humans raced to post related results (Quanta, Oct 7). Moshkovitz (ECCC TR26-353, Nov 28) gives a detailed exposition but no verdict on correctness. Not yet accepted by the field.",
+   "date_checked": "2026-12-16",
+   "sources": [
+    "https://eccc.weizmann.ac.il/report/2026/353/download/",
+    "https://www.quantamagazine.org/as-ai-closed-in-on-unique-games-proof-researchers-raced-to-beat-the-machines-20261007/",
+    "https://postcutoff.com/e/2026-10-06-unique-games-conjecture-openai/"
+   ]
+  },
+  "bottleneck": "Proof",
+  "year_posed": 2002,
+  "key_us_groups": [
+   {
+    "name": "NYU Courant (Subhash Khot)",
+    "type": "university",
+    "role": "posed UGC; 2-to-2 theorem"
+   },
+   {
+    "name": "UT Austin (Dana Moshkovitz)",
+    "type": "university",
+    "role": "exposition and review"
+   },
+   {
+    "name": "OpenAI",
+    "type": "corporate/AI lab",
+    "role": "claimed proof"
+   },
+   {
+    "name": "Simons Institute (UC Berkeley)",
+    "type": "nonprofit institute",
+    "role": "hardness-of-approximation programs"
+   }
+  ],
+  "annual_us_spend_musd": {
+   "federal": [
+    3,
+    8
+   ],
+   "corporate": [
+    0,
+    1
+   ],
+   "philanthropic": [
+    1,
+    4
+   ],
+   "ai_lab_compute": [
+    1,
+    10
+   ],
+   "total": [
+    5,
+    23
+   ],
+   "year": 2026,
+   "kind": "modeled",
+   "confidence": "low",
+   "method": "MODELED: NSF DMS (~$200-260M/yr, FY2024-25, medium confidence, not re-fetched: NSF budget host blocked) and CISE theory programs allocated by subfield share; Simons ($312M/yr total grantmaking, fact sheet) allocated by share; AI-lab compute is a 2026 run-rate inferred from NPR's $15-20M token cost for OpenAI's Navier-Stokes searches; share of NSF CCF Algorithmic Foundations",
+   "sources": [
+    "https://www.nsf.gov/about/budget/fy2026",
+    "https://www.scientificamerican.com/article/can-u-s-math-research-survive-nsf-funding-cuts/",
+    "https://www.simonsfoundation.org/wp-content/uploads/2026/07/Simons-Foundation-Fact-Sheet.pdf",
+    "https://www.npr.org/2026/09/22/nx-s1-5968588/openai-navier-stokes-problem-mathematicians-learn-little"
+   ]
+  },
+  "us_fte_researchers": {
+   "range": [
+    50,
+    150
+   ],
+   "confidence": "low",
+   "method": "estimate"
+  },
+  "output_signal": {
+   "papers_per_year": [
+    100,
+    300
+   ],
+   "source": "estimate; OpenAlex blocked"
+  },
+  "cost_to_solve_busd": {
+   "low": 0.002,
+   "central": 0.02,
+   "high": 0.5,
+   "reference_class": "2-to-2 theorem (2018, ~6 core researchers, ~3 years)",
+   "bottom_up": "audit 20-50 expert-years; high case = claim fails",
+   "assumptions": "Lean formalization holds"
+  },
+  "p_solve": {
+   "by2035_current": 0.8,
+   "by2050_current": 0.9,
+   "by2035_focused": 0.88,
+   "by2050_focused": 0.94,
+   "focused_means": "Tier 1 audit",
+   "basis": "detailed expert exposition exists; formalized"
+  },
+  "value_if_solved": {
+   "usd_billions": [
+    0.05,
+    0.5,
+    3
+   ],
+   "metric": "option value (settles optimal approximation ratios for many optimization problems)",
+   "qualitative_only": true,
+   "basis": "lower bound"
+  },
+  "ai_tractability": {
+   "score_0_5": 5,
+   "checkable_automatically": 5,
+   "data_available": 3,
+   "robotic_labs_possible": 0,
+   "instrument_free": 5,
+   "tau_0_1": 0.95,
+   "note": "combinatorial, formalizable; AI produced the claimed proof"
+  },
+  "core_model_params": {
+   "difficulty_researcher_years": {
+    "median": 40,
+    "p10": 10,
+    "p90": 2000
+   },
+   "experiment_ceiling_note": "No experiments. The limits are human refereeing, checking that the formal statement matches the intended one, and absorbing the ideas into the field.",
+   "max_speedup_from_ai": 60
+  },
+  "dependencies": {
+   "upstream": [],
+   "downstream": [
+    {
+     "id": "M03",
+     "weight": 0.05,
+     "mechanism": "PCP and hardness machinery"
+    }
+   ]
+  },
+  "program_design": {
+   "best_tier": 1,
+   "org_model": "open consortium",
+   "anchor_groups": [
+    "Simons Institute",
+    "NYU",
+    "UT Austin"
+   ],
+   "why": "audit and absorb; small cost"
+  },
+  "profile": "The Unique Games Conjecture (UGC), posed by Subhash Khot in 2002, says that a particular constraint-satisfaction problem is hard to approximate. If true, it pins down the best possible approximation ratio for many optimization problems, including Max-Cut and Vertex Cover. The 2-to-2 theorem of 2018 proved a weaker version. On October 6, 2026, OpenAI released a claimed proof, reported to be formalized in Lean, as part of a release of about 372 mathematical results. It also included unconditional optimal hardness results for Max-Cut and Vertex Cover. Quanta reported that human researchers rushed to post related work before the announcement. On November 28, Dana Moshkovitz posted a detailed exposition of the proof, singling out a rounded Hadamard code with a noise test as its new idea, but she did not give a verdict on correctness. US theory groups at NYU, UT Austin, Berkeley's Simons Institute and elsewhere, perhaps 50-150 researchers, are funded mainly by NSF CISE Algorithmic Foundations and the Simons Foundation: a modeled $5-23M a year. Human effort since 2002 is roughly 300-800 researcher-years (modeled), and the AI campaign's compute and time were not disclosed. A small audit and exposition effort is what remains.",
+  "gaps": "Lean formalization reported only by secondary sources; no community verdict found; OpenAI compute undisclosed. Spend modeled.",
+  "cluster": "Mathematics and theoretical computer science"
+ }
+]

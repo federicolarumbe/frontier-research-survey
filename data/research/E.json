@@ -1,0 +1,1442 @@
+[
+ {
+  "id": "E01",
+  "name": "Climate sensitivity (narrowing the range, cloud feedbacks)",
+  "statement": "Pin down equilibrium climate sensitivity (ECS, warming per CO2 doubling) to a likely range of about +/-0.5 C, chiefly by resolving low-cloud feedbacks.",
+  "cluster": "Earth, climate and space",
+  "status": {
+   "state": "partial progress",
+   "detail": "IPCC AR6 (2021) likely range 2.5-4 C. A Sep 2026 LLNL/PNNL-led study (Zelinka et al., Communications Earth & Environment 7:615) reaffirmed ECS near 3 C, likely 2.7-4.1 C, rejecting claims that recent cloud trends imply higher sensitivity; competing 2026 papers still argue for higher values, so the range has not narrowed.",
+   "date_checked": "2026-12-16",
+   "sources": [
+    "https://www.pnnl.gov/publications/recent-cloud-trends-and-extremes-reaffirm-established-bounds-cloud-feedback-and",
+    "https://research-portal.uea.ac.uk/en/publications/recent-cloud-controlling-factor-analyses-indicate-higher-climate-/"
+   ]
+  },
+  "bottleneck": "Compute, Observation",
+  "year_posed": 1979,
+  "key_us_groups": [
+   {
+    "name": "Lawrence Livermore National Laboratory (PCMDI, cloud feedback group)",
+    "type": "national lab/FFRDC",
+    "role": "cloud feedback analysis, model intercomparison"
+   },
+   {
+    "name": "NSF NCAR (Community Earth System Model)",
+    "type": "national lab/FFRDC",
+    "role": "community climate model; under NSF breakup plan, blocked by injunction Jun 2026"
+   },
+   {
+    "name": "NOAA GFDL",
+    "type": "federal program",
+    "role": "climate model development"
+   },
+   {
+    "name": "DOE E3SM (multi-lab)",
+    "type": "national lab/FFRDC",
+    "role": "exascale Earth system model, km-scale runs"
+   },
+   {
+    "name": "NASA GISS and CERES team (Langley)",
+    "type": "federal program",
+    "role": "model and radiation-budget observations"
+   },
+   {
+    "name": "Allen Institute for AI (ACE emulator), Google Research (NeuralGCM), NVIDIA Earth-2",
+    "type": "corporate/AI lab",
+    "role": "AI climate emulators"
+   },
+   {
+    "name": "Caltech-led CliMA consortium (Schmidt Sciences funded)",
+    "type": "nonprofit institute",
+    "role": "learned-parameterization climate model"
+   }
+  ],
+  "annual_us_spend_musd": {
+   "federal": [
+    300,
+    700
+   ],
+   "corporate": [
+    20,
+    100
+   ],
+   "philanthropic": [
+    20,
+    60
+   ],
+   "ai_lab_compute": [
+    10,
+    50
+   ],
+   "total": [
+    350,
+    900
+   ],
+   "year": 2026,
+   "kind": "mixed",
+   "confidence": "low",
+   "method": "Modeled slice of measured FY2026 budgets: NSF GEO $1,493M enacted (request was $874M), NOAA OAR $630M (FY25 ~$700M), NASA Earth Science $2,153M, plus DOE BER modeling; assumed 10-25% of climate modeling/radiation work targets feedbacks and sensitivity.",
+   "sources": [
+    "https://www.nsf.gov/about/budget/fy2026/appropriations",
+    "https://www.everycrsreport.com/files/2026-03-12_IF13024_eb7ce330a93e719e4ae88b7880d3a76d47b0721b.html",
+    "https://thebridge.agu.org/2026/02/05/science-funding-for-fy26-secured/",
+    "https://news.bloomberglaw.com/litigation/judge-blocks-dismantling-of-climate-and-weather-research-center"
+   ]
+  },
+  "us_fte_researchers": {
+   "range": [
+    600,
+    1500
+   ],
+   "confidence": "low",
+   "method": "Cloud/climate dynamics groups at ~6 federal modeling centers and ~40 universities; estimate, not measured."
+  },
+  "output_signal": {
+   "papers_per_year": [
+    800,
+    2000
+   ],
+   "source": "Estimate (OpenAlex blocked from this environment); global papers on climate sensitivity/cloud feedback, US share ~40%."
+  },
+  "cost_to_solve_busd": {
+   "low": 2.0,
+   "central": 6.0,
+   "high": 20.0,
+   "reference_class": "Satellite Earth-observing missions (CERES/EarthCARE class, ~$0.5-1B each) plus exascale computing programs (DOE Exascale Computing Project ~$1.8B)",
+   "bottom_up": "1,500 FTE x 10 yr x $0.3M = $4.5B, plus $1-3B for km-scale compute and a cloud-process observing mission",
+   "assumptions": "Narrowing requires km-scale global models validated against 10+ more years of radiation-budget data; time, not money, is the main limit."
+  },
+  "p_solve": {
+   "by2035_current": 0.2,
+   "by2050_current": 0.5,
+   "by2035_focused": 0.35,
+   "by2050_focused": 0.7,
+   "focused_means": "Tier 3, $10B over 10 years",
+   "basis": "Range has barely moved since 1979 (1.5-4.5 C) until AR6 trimmed it via multiple lines of evidence; further narrowing needs longer observational record, which money cannot buy."
+  },
+  "value_if_solved": {
+   "usd_billions": [
+    100,
+    400,
+    1500
+   ],
+   "metric": "Value of information for mitigation and adaptation policy (avoided mis-investment)",
+   "qualitative_only": false,
+   "basis": "Hope (2015, Climatic Change) put the global value of resolving ECS uncertainty in the trillions (approx., from memory, not re-verified); US share ~10-25%. EPA social cost of carbon: the last EPA figure is the Nov 2023 estimate, $190/t CO2 for 2020 emissions (2020 USD, 2% discount rate), about $240/t in 2026 USD (approx. CPI-adjusted). It is NOT in federal use in 2026: OMB memo M-25-27 (Feb 2025, implementing EO 14154) and a May 2025 OMB directive bar agencies from monetizing climate damages unless a statute requires it; EPA's 2026 rule analyses omit it. Used here only as an analytic benchmark."
+  },
+  "ai_tractability": {
+   "score_0_5": 3,
+   "checkable_automatically": 2,
+   "data_available": 3,
+   "robotic_labs_possible": 0,
+   "instrument_free": 2,
+   "tau_0_1": 0.5,
+   "note": "AI emulators and learned cloud parameterizations speed modeling greatly, but the answer is pinned by observations of a slowly changing climate."
+  },
+  "core_model_params": {
+   "difficulty_researcher_years": {
+    "median": 15000,
+    "p10": 5000,
+    "p90": 50000
+   },
+   "experiment_ceiling_note": "Length of the satellite radiation-budget record and natural variability; each decade of data is fixed in wall-clock time.",
+   "max_speedup_from_ai": 3.0
+  },
+  "dependencies": {
+   "upstream": [
+    {
+     "id": "P06",
+     "weight": 0.15,
+     "mechanism": "Turbulence theory would improve boundary-layer cloud parameterization"
+    },
+    {
+     "id": "C06",
+     "weight": 0.1,
+     "mechanism": "Automated science speeds model tuning and emulation"
+    }
+   ],
+   "downstream": [
+    {
+     "id": "E03",
+     "weight": 0.15,
+     "mechanism": "Warming level sets ocean forcing of ice sheets"
+    },
+    {
+     "id": "E06",
+     "weight": 0.1,
+     "mechanism": "Narrower warming projections constrain ecosystem forecasts"
+    },
+    {
+     "id": "E05",
+     "weight": 0.05,
+     "mechanism": "Shared model physics"
+    }
+   ]
+  },
+  "program_design": {
+   "best_tier": 3,
+   "org_model": "national initiative",
+   "anchor_groups": [
+    "DOE E3SM labs (LLNL, PNNL, Sandia)",
+    "NSF NCAR",
+    "NOAA GFDL",
+    "NASA Langley CERES",
+    "CliMA/Caltech",
+    "Google Research, NVIDIA, Ai2"
+   ],
+   "why": "Needs km-scale modeling compute, a cloud-process satellite and decades-long observation, which only coordinated federal labs plus AI partners can sustain."
+  },
+  "profile": "Equilibrium climate sensitivity (ECS) is how much Earth eventually warms if carbon dioxide (CO2) doubles. Since the 1979 Charney report the likely range was 1.5 to 4.5 degrees Celsius (C); the Intergovernmental Panel on Climate Change (IPCC) Sixth Assessment narrowed it to 2.5 to 4 C in 2021. The width comes mostly from low clouds, whose response to warming is set by turbulent processes far smaller than a model grid cell. In September 2026 a Lawrence Livermore and Pacific Northwest National Laboratory team reaffirmed a best estimate near 3 C (likely 2.7 to 4.1 C), while other 2026 papers argue for higher values, so the problem is in partial progress, not solved. US work sits in the Department of Energy (DOE) Energy Exascale Earth System Model (E3SM), the National Oceanic and Atmospheric Administration (NOAA) Geophysical Fluid Dynamics Laboratory, NASA, and the National Science Foundation (NSF) National Center for Atmospheric Research (NCAR). These were hit in 2025-26: the White House proposed abolishing NOAA's research office and cutting NSF geosciences by 41 percent; Congress largely refused (NSF geosciences $1.49 billion, NOAA research $0.63 billion in fiscal 2026), and a court blocked NSF's plan to break up NCAR in June 2026. The slice aimed at sensitivity is an estimated $350 to $900 million a year. A focused effort would pair kilometer-scale global models on exascale machines with a cloud-process satellite and AI-learned cloud schemes. AI emulators (Ai2, Google, NVIDIA) cut simulation cost by orders of magnitude, but the binding limit is the length of the observational record, so AI speedup is modest, about threefold.",
+  "gaps": "No measured breakdown of federal climate-model spending aimed at feedbacks; OpenAlex counts unavailable; status of USGCRP and NCAR litigation after June 2026 not confirmed."
+ },
+ {
+  "id": "E02",
+  "name": "Carbon removal at gigaton scale and low cost",
+  "statement": "Durably remove >=1 gigaton (Gt) of CO2 per year at <=$100 per ton, with verified permanence (>=1,000 years).",
+  "cluster": "Earth, climate and space",
+  "status": {
+   "state": "open",
+   "detail": "Durable removals are tens of thousands of tons a year: Frontier reports ~23,000 t delivered in 2025 and >50,000 t forecast for 2026, about 1/20,000 of the target. Direct air capture (DAC) still costs $200-300/t in Frontier offtakes (often far more in delivered cost). DOE's two $1B-class DAC hubs have been frozen under review since May 2025.",
+   "date_checked": "2026-12-16",
+   "sources": [
+    "https://frontierclimate.com/writing/growth-amc",
+    "https://www.eenews.net/articles/carbon-removal-hubs-languish-as-doe-audits-drag-on/"
+   ]
+  },
+  "bottleneck": "Scale-up, Cost",
+  "year_posed": 2018,
+  "key_us_groups": [
+   {
+    "name": "Frontier (Stripe, Google, Shopify, Anthropic and others)",
+    "type": "nonprofit institute",
+    "role": "advance market commitment, $1.8B committed"
+   },
+   {
+    "name": "Microsoft",
+    "type": "corporate/AI lab",
+    "role": "largest buyer of carbon removal credits"
+   },
+   {
+    "name": "Occidental / 1PointFive (STRATOS, South Texas DAC hub)",
+    "type": "corporate/AI lab",
+    "role": "DAC deployment"
+   },
+   {
+    "name": "Heirloom, CarbonCapture, Charm Industrial, Lithos, Vesta",
+    "type": "startup",
+    "role": "DAC, bio-oil, rock weathering, ocean alkalinity"
+   },
+   {
+    "name": "DOE Office of Fossil Energy and Carbon Management (FECM) and Office of Clean Energy Demonstrations",
+    "type": "federal program",
+    "role": "DAC hubs ($3.5B authorized, largely frozen), R&D"
+   },
+   {
+    "name": "Lawrence Livermore, NETL, Columbia, Stanford, Yale (OpenAir, Carbon Containment Lab)",
+    "type": "university",
+    "role": "sorbents, MRV (measurement, reporting, verification), assessments"
+   }
+  ],
+  "annual_us_spend_musd": {
+   "federal": [
+    150,
+    600
+   ],
+   "corporate": [
+    1000,
+    4000
+   ],
+   "philanthropic": [
+    50,
+    200
+   ],
+   "ai_lab_compute": [
+    0,
+    10
+   ],
+   "total": [
+    1200,
+    4800
+   ],
+   "year": 2026,
+   "kind": "mixed",
+   "confidence": "low",
+   "method": "Federal = DOE FECM CDR R&D plus hub outlays (frozen); excludes 45Q tax expenditure. Corporate = US buyers' annual share of multi-year offtakes (Frontier $1.8B since 2022; Microsoft larger) plus startup venture capital. Modeled.",
+   "sources": [
+    "https://frontierclimate.com/writing/growth-amc",
+    "https://www.eenews.net/articles/carbon-removal-hubs-languish-as-doe-audits-drag-on/",
+    "https://files.gao.gov/reports/GAO-26-107711/index.html",
+    "https://www.eenews.net/articles/direct-air-capture-takes-huge-hit-in-doe-funding-cuts/"
+   ]
+  },
+  "us_fte_researchers": {
+   "range": [
+    2000,
+    6000
+   ],
+   "confidence": "low",
+   "method": "Engineers and scientists at ~150 US CDR startups plus academic groups; estimate."
+  },
+  "output_signal": {
+   "papers_per_year": [
+    3000,
+    7000
+   ],
+   "source": "Estimate; global DAC/CDR papers, US share ~25%."
+  },
+  "cost_to_solve_busd": {
+   "low": 50.0,
+   "central": 200.0,
+   "high": 800.0,
+   "reference_class": "Solar photovoltaic learning curve (hundreds of billions in deployment subsidies, 2000-2020) and the 45Q credit",
+   "bottom_up": "Learning-rate model: ~15% cost drop per doubling from 0.05 Mt to ~1,000 Mt needs ~14 doublings; cumulative above-market deployment cost $50-800B; R&D share $5-15B",
+   "assumptions": "Cost of solving is mostly deployment, not research; storage capacity and cheap clean energy assumed available."
+  },
+  "p_solve": {
+   "by2035_current": 0.02,
+   "by2050_current": 0.2,
+   "by2035_focused": 0.05,
+   "by2050_focused": 0.35,
+   "focused_means": "Tier 3, $10B over 10 years (R&D plus purchase commitments); Gt scale needs Tier 4 deployment",
+   "basis": "Four orders of magnitude of scale-up with weakening US policy (hub freeze, no federal social cost of carbon); 45Q DAC credit kept at $180/t by the 2025 OBBBA."
+  },
+  "value_if_solved": {
+   "usd_billions": [
+    300,
+    1500,
+    5000
+   ],
+   "metric": "Avoided climate damages at EPA social cost of carbon x tons removed, plus cost savings vs current $300-600/t",
+   "qualitative_only": false,
+   "basis": "1 Gt/yr x ~$240/t (EPA 2023 figure in 2026 USD) = ~$240B/yr global benefit; NPV over 2040-2070 at 3% discounting. EPA social cost of carbon: the last EPA figure is the Nov 2023 estimate, $190/t CO2 for 2020 emissions (2020 USD, 2% discount rate), about $240/t in 2026 USD (approx. CPI-adjusted). It is NOT in federal use in 2026: OMB memo M-25-27 (Feb 2025, implementing EO 14154) and a May 2025 OMB directive bar agencies from monetizing climate damages unless a statute requires it; EPA's 2026 rule analyses omit it. Used here only as an analytic benchmark."
+  },
+  "ai_tractability": {
+   "score_0_5": 2,
+   "checkable_automatically": 2,
+   "data_available": 2,
+   "robotic_labs_possible": 3,
+   "instrument_free": 1,
+   "tau_0_1": 0.2,
+   "note": "AI helps sorbent and mineral discovery and MRV modeling; cost is set by plant engineering, energy and permitting."
+  },
+  "core_model_params": {
+   "difficulty_researcher_years": {
+    "median": 30000,
+    "p10": 10000,
+    "p90": 100000
+   },
+   "experiment_ceiling_note": "Plant construction and learning-by-doing; each doubling of capacity takes 1-3 years of building.",
+   "max_speedup_from_ai": 1.3
+  },
+  "dependencies": {
+   "upstream": [
+    {
+     "id": "G04",
+     "weight": 0.2,
+     "mechanism": "Designed sorbents and minerals cut energy per ton"
+    },
+    {
+     "id": "G01",
+     "weight": 0.25,
+     "mechanism": "Cheap firm clean energy is the main DAC operating cost"
+    },
+    {
+     "id": "G03",
+     "weight": 0.1,
+     "mechanism": "Cheap storage lets DAC run on intermittent power"
+    }
+   ],
+   "downstream": [
+    {
+     "id": "E01",
+     "weight": 0.0,
+     "mechanism": "None on knowledge; reduces stakes of high sensitivity"
+    },
+    {
+     "id": "E06",
+     "weight": 0.05,
+     "mechanism": "Lower peak warming reduces ecosystem stress"
+    }
+   ]
+  },
+  "program_design": {
+   "best_tier": 3,
+   "org_model": "national initiative",
+   "anchor_groups": [
+    "Frontier",
+    "Microsoft",
+    "DOE FECM",
+    "Occidental/1PointFive",
+    "Heirloom",
+    "LLNL"
+   ],
+   "why": "The bottleneck is demand certainty and learning-by-doing, best bought through a public-private advance market commitment plus federal purchase program."
+  },
+  "profile": "Carbon dioxide removal (CDR) means pulling carbon dioxide (CO2) from the air and storing it for centuries, by direct air capture (DAC), biomass with storage, enhanced rock weathering or ocean alkalinity. Most climate scenarios that hold warming under 2 degrees need several gigatons a year by 2050. In December 2026 the world is far off: Frontier, the advance market commitment founded by Stripe, reports about 23,000 tons delivered in 2025 and over 50,000 forecast for 2026, and its contracts pay $200 to $300 a ton for DAC. US policy moved both ways. The 2025 One Big Beautiful Bill Act (OBBBA) kept the 45Q tax credit at $180 a ton for DAC and gave stored and used carbon the same rate. But the Department of Energy (DOE) has held the two flagship DAC hubs in Louisiana and Texas ($550 million and $500 million in federal funds) under review since May 2025, and nearly half its DAC awards lost backing. No federal social cost of carbon is in use in 2026. Private buyers now lead: Frontier raised its total to $1.8 billion in June 2026 (Anthropic joined), and Microsoft is the largest single buyer. US spending is an estimated $1.2 to $4.8 billion a year, mostly corporate. Getting to a gigaton at $100 a ton is a deployment problem: about 14 doublings of capacity at a learning rate near 15 percent. A focused program would combine a federal purchase commitment with R&D on sorbents and verification. AI helps materials discovery and monitoring, but plants must be built, so AI speedup is small, about 1.3-fold.",
+  "gaps": "No measured total of US CDR purchase spend for 2026 (Microsoft volumes not checked); DAC hub cancellation not confirmed final; 45Q cost to Treasury not found."
+ },
+ {
+  "id": "E03",
+  "name": "Ice-sheet stability and sea-level rise",
+  "statement": "Predict 2100 and 2300 sea-level rise from Antarctica and Greenland with a likely range of about +/-20 cm, including whether marine ice-cliff instability operates.",
+  "cluster": "Earth, climate and space",
+  "status": {
+   "state": "open",
+   "detail": "IPCC AR6 could not exclude ~2 m by 2100 under high emissions because of deep ice-sheet uncertainty. 2026 studies of Thwaites Glacier (Geophysical Research Letters; Oct 2026 modeling study) found continued or faster-than-projected mass loss, widening concern rather than narrowing the range.",
+   "date_checked": "2026-12-16",
+   "sources": [
+    "https://nora.nerc.ac.uk/id/eprint/541230/1/Geophysical%20Research%20Letters%20-%202026%20-%20Williams%20-%20Mass%20Loss%20From%20Thwaites%20Glacier%20Continues%20Even%20Without%20Ocean%20Melting.pdf",
+    "https://www.live5news.com/2026/10/15/doomsday-glacier-is-melting-more-aggressively-than-previously-projected-study-says/?outputType=amp"
+   ]
+  },
+  "bottleneck": "Observation, Compute",
+  "year_posed": 1978,
+  "key_us_groups": [
+   {
+    "name": "NASA Cryospheric Sciences (ICESat-2, GRACE-FO, JPL ice modeling)",
+    "type": "federal program",
+    "role": "satellite mass balance and ice-sheet models"
+   },
+   {
+    "name": "NSF Office of Polar Programs / US Antarctic Program",
+    "type": "federal program",
+    "role": "field science and logistics; research vessel Nathaniel B. Palmer lease ending"
+   },
+   {
+    "name": "International Thwaites Glacier Collaboration (NSF with UK NERC)",
+    "type": "federal program",
+    "role": "Thwaites field campaign"
+   },
+   {
+    "name": "Los Alamos National Laboratory and Sandia (MALI ice model in E3SM)",
+    "type": "national lab/FFRDC",
+    "role": "coupled ice-sheet modeling"
+   },
+   {
+    "name": "Dartmouth, UMass Amherst, Penn State, UC Irvine, Columbia Lamont-Doherty, Univ. of Washington",
+    "type": "university",
+    "role": "ice dynamics and observation"
+   }
+  ],
+  "annual_us_spend_musd": {
+   "federal": [
+    250,
+    600
+   ],
+   "corporate": [
+    0,
+    10
+   ],
+   "philanthropic": [
+    5,
+    30
+   ],
+   "ai_lab_compute": [
+    0,
+    10
+   ],
+   "total": [
+    260,
+    640
+   ],
+   "year": 2026,
+   "kind": "mixed",
+   "confidence": "low",
+   "method": "Modeled share of NASA Earth Science ($2,153M FY26) cryosphere missions and research, NSF polar science (excluding most logistics) within GEO $1,493M, and DOE E3SM ice work.",
+   "sources": [
+    "https://thebridge.agu.org/2026/02/05/science-funding-for-fy26-secured/",
+    "https://www.nsf.gov/about/budget/fy2026/appropriations",
+    "https://www.everycrsreport.com/files/2026-07-15_R49033_a94441d0f0839112573dc7f33f4b5642ad3b7cb0.html",
+    "https://www.scientificamerican.com/article/u-s-cuts-antarcticas-only-research-icebreaker-ship-under-trump-budget/"
+   ]
+  },
+  "us_fte_researchers": {
+   "range": [
+    400,
+    1000
+   ],
+   "confidence": "low",
+   "method": "Glaciology and ice-ocean groups; estimate."
+  },
+  "output_signal": {
+   "papers_per_year": [
+    1500,
+    3500
+   ],
+   "source": "Estimate; global ice-sheet and sea-level papers, US share ~30%."
+  },
+  "cost_to_solve_busd": {
+   "low": 2.0,
+   "central": 5.0,
+   "high": 15.0,
+   "reference_class": "International Thwaites Glacier Collaboration (~$50M) scaled 20-50x; ICESat-2 (~$1B)",
+   "bottom_up": "800 FTE x 12 yr x $0.35M = $3.4B, plus $1-5B for ice-penetrating radar mission, sub-shelf ocean robots and a replacement Antarctic research vessel",
+   "assumptions": "Needs basal and ocean observations under ice shelves and a decade more of satellite record."
+  },
+  "p_solve": {
+   "by2035_current": 0.1,
+   "by2050_current": 0.4,
+   "by2035_focused": 0.25,
+   "by2050_focused": 0.6,
+   "focused_means": "Tier 3, $10B over 10 years",
+   "basis": "Physics of calving and basal sliding is poorly constrained; US polar field capacity shrinking in 2026."
+  },
+  "value_if_solved": {
+   "usd_billions": [
+    50,
+    200,
+    700
+   ],
+   "metric": "Value of information for US coastal adaptation (avoided over- and under-building)",
+   "qualitative_only": false,
+   "basis": "US coastal property and infrastructure at risk is in the trillions; adaptation spending through 2100 hundreds of billions (order-of-magnitude, from public assessments, not re-verified); better forecasts avoid 10-30% mis-investment."
+  },
+  "ai_tractability": {
+   "score_0_5": 2,
+   "checkable_automatically": 1,
+   "data_available": 2,
+   "robotic_labs_possible": 1,
+   "instrument_free": 1,
+   "tau_0_1": 0.3,
+   "note": "AI ice emulators and data assimilation help; the binding gap is data under ice shelves and at glacier beds."
+  },
+  "core_model_params": {
+   "difficulty_researcher_years": {
+    "median": 10000,
+    "p10": 3000,
+    "p90": 40000
+   },
+   "experiment_ceiling_note": "Antarctic field seasons, ship time, satellite missions and multi-decade observation of ice response.",
+   "max_speedup_from_ai": 1.8
+  },
+  "dependencies": {
+   "upstream": [
+    {
+     "id": "E01",
+     "weight": 0.15,
+     "mechanism": "Warming trajectory sets ocean forcing"
+    },
+    {
+     "id": "P06",
+     "weight": 0.1,
+     "mechanism": "Ocean turbulence under ice shelves"
+    }
+   ],
+   "downstream": [
+    {
+     "id": "E06",
+     "weight": 0.05,
+     "mechanism": "Coastal ecosystem projections"
+    }
+   ]
+  },
+  "program_design": {
+   "best_tier": 2,
+   "org_model": "ARPA-style",
+   "anchor_groups": [
+    "NASA JPL",
+    "NSF Office of Polar Programs",
+    "LANL",
+    "Dartmouth",
+    "UW Applied Physics Lab"
+   ],
+   "why": "A targeted program of under-ice robots, radar missions and coupled models can close specific process gaps; logistics need federal polar assets."
+  },
+  "profile": "The Antarctic and Greenland ice sheets hold about 65 meters of sea-level rise. The open question is how fast marine-based ice in West Antarctica can retreat, and whether ice cliffs can collapse in a runaway way (marine ice-cliff instability). The Intergovernmental Panel on Climate Change could not rule out about 2 meters by 2100 under high emissions. In 2026, studies of Thwaites Glacier found mass loss continuing even without extra ocean melting and faster than earlier projections, so the problem remains open and its range has not narrowed. US work is led by NASA (the Ice, Cloud and land Elevation Satellite-2, ICESat-2, and the Gravity Recovery and Climate Experiment Follow-On, GRACE-FO), the National Science Foundation (NSF) Office of Polar Programs, the joint US-UK International Thwaites Glacier Collaboration, and ice models at Los Alamos inside the Department of Energy Earth system model. Estimated US spending on the question is $260 to $640 million a year. Capacity is shrinking: NSF moved in 2025 to end its lease on the Nathaniel B. Palmer, the only US Antarctic research icebreaker, and NASA Earth Science fell about 2 percent in fiscal 2026 after Congress rejected deeper cuts. A focused program, at about $1 billion over ten years (ARPA style) rising to $5 billion, would field robot fleets under ice shelves, an ice-penetrating radar satellite and coupled ice-ocean models. AI emulators and data assimilation help, but observations of beds and sub-shelf ocean are the limit, so AI speedup is under twofold.",
+  "gaps": "Vessel replacement status and NSF polar budget for FY2026 not confirmed (fetch budget ran out); Oct 2026 Thwaites study details not read."
+ },
+ {
+  "id": "E04",
+  "name": "Earthquake prediction",
+  "statement": "Predict the time (days-weeks), place and magnitude of damaging earthquakes reliably enough for operational warnings, beyond today's probabilistic forecasts and seconds-scale early warning.",
+  "cluster": "Earth, climate and space",
+  "status": {
+   "state": "open",
+   "detail": "No validated short-term prediction method exists. Progress is in probabilistic aftershock forecasts, ShakeAlert early warning (seconds), and machine-learning prediction of laboratory quakes (LANL, Penn State); a UT Austin AI forecaster scored about 70% in a 2023 China trial, not replicated operationally.",
+   "date_checked": "2026-12-16",
+   "sources": [
+    "https://news.utexas.edu/?p=140392",
+    "https://science.osti.gov/bes/csgb/Highlights/2025/7a",
+    "https://www.lanl.gov/media/news/0625-ai-earthquakes"
+   ]
+  },
+  "bottleneck": "Data, Theory",
+  "year_posed": 1880,
+  "key_us_groups": [
+   {
+    "name": "USGS Earthquake Hazards Program (incl. ShakeAlert)",
+    "type": "federal program",
+    "role": "hazard models, early warning, external grants"
+   },
+   {
+    "name": "Statewide California Earthquake Center (SCEC, USC)",
+    "type": "university",
+    "role": "system-science and forecasting testbeds"
+   },
+   {
+    "name": "EarthScope Consortium (NSF SAGE/GAGE facilities)",
+    "type": "nonprofit institute",
+    "role": "seismic and geodetic data"
+   },
+   {
+    "name": "Los Alamos National Laboratory",
+    "type": "national lab/FFRDC",
+    "role": "machine learning on lab and slow-slip data"
+   },
+   {
+    "name": "Caltech Seismological Lab, Stanford, UT Austin, Penn State",
+    "type": "university",
+    "role": "ML earthquake detection and forecasting"
+   }
+  ],
+  "annual_us_spend_musd": {
+   "federal": [
+    150,
+    280
+   ],
+   "corporate": [
+    5,
+    30
+   ],
+   "philanthropic": [
+    2,
+    15
+   ],
+   "ai_lab_compute": [
+    0,
+    5
+   ],
+   "total": [
+    160,
+    330
+   ],
+   "year": 2026,
+   "kind": "mixed",
+   "confidence": "low",
+   "method": "USGS Earthquake Hazards Program (~$90-100M, from FY24-26 green books, not re-verified) plus NSF Earth Sciences seismology/geodesy facilities and grants and DOE basic energy sciences geophysics; prediction-relevant share modeled.",
+   "sources": [
+    "https://www.everycrsreport.com/files/2026-02-23_IF13025_f4af094cee8c3650b1587ac95d8cf986a9337d02.html",
+    "https://www.doi.gov/sites/default/files/documents/2026-04/fy2027greenbookusgs.pdf",
+    "https://thebridge.agu.org/2026/02/05/science-funding-for-fy26-secured/"
+   ]
+  },
+  "us_fte_researchers": {
+   "range": [
+    400,
+    1000
+   ],
+   "confidence": "low",
+   "method": "Seismologists working on source physics and forecasting; estimate."
+  },
+  "output_signal": {
+   "papers_per_year": [
+    1000,
+    2500
+   ],
+   "source": "Estimate; global earthquake forecasting/prediction papers, US share ~25%."
+  },
+  "cost_to_solve_busd": {
+   "low": 3.0,
+   "central": 10.0,
+   "high": 40.0,
+   "reference_class": "Japan's national earthquake prediction program (decades, ~$100M+/yr) which did not succeed; NSF EarthScope (~$0.2B build)",
+   "bottom_up": "Dense fault-zone instrumentation (offshore geodesy, borehole strain) $2-10B plus 1,000 FTE x 15 yr x $0.3M = $4.5B",
+   "assumptions": "Assumes prediction is physically possible at all; if earthquakes are intrinsically chaotic, no budget solves it."
+  },
+  "p_solve": {
+   "by2035_current": 0.02,
+   "by2050_current": 0.06,
+   "by2035_focused": 0.04,
+   "by2050_focused": 0.12,
+   "focused_means": "Tier 3, $10B over 10 years",
+   "basis": "140 years of failed prediction; many seismologists think deterministic prediction may be impossible; lab-scale ML success is a weak signal."
+  },
+  "value_if_solved": {
+   "usd_billions": [
+    30,
+    120,
+    400
+   ],
+   "metric": "Avoided losses and deaths (VSL $14.2M) from days-ahead warning",
+   "qualitative_only": false,
+   "basis": "FEMA estimates US annualized earthquake losses near $15B/yr (Hazus 2023, approx., not re-verified); warnings could avert 20-50% of deaths and some losses; NPV at 3%."
+  },
+  "ai_tractability": {
+   "score_0_5": 2,
+   "checkable_automatically": 2,
+   "data_available": 2,
+   "robotic_labs_possible": 1,
+   "instrument_free": 2,
+   "tau_0_1": 0.35,
+   "note": "ML excels at catalog building and lab quakes; real faults give few large-event training examples, so validation takes decades."
+  },
+  "core_model_params": {
+   "difficulty_researcher_years": {
+    "median": 40000,
+    "p10": 10000,
+    "p90": 200000
+   },
+   "experiment_ceiling_note": "Large earthquakes are rare; validating any method needs decades of prospective tests and dense instrumentation.",
+   "max_speedup_from_ai": 2.0
+  },
+  "dependencies": {
+   "upstream": [
+    {
+     "id": "C06",
+     "weight": 0.05,
+     "mechanism": "Automated hypothesis testing on catalogs"
+    },
+    {
+     "id": "P06",
+     "weight": 0.03,
+     "mechanism": "Nonlinear dynamics of friction and rupture"
+    }
+   ],
+   "downstream": []
+  },
+  "program_design": {
+   "best_tier": 2,
+   "org_model": "ARPA-style",
+   "anchor_groups": [
+    "USGS",
+    "SCEC/USC",
+    "EarthScope Consortium",
+    "LANL",
+    "Caltech"
+   ],
+   "why": "A milestone-driven program can fund dense instrumentation on a few fault segments plus blind prospective forecast tests."
+  },
+  "profile": "Earthquake prediction means saying when, where and how big a damaging quake will be, days to weeks ahead, reliably enough to act on. Today the US has probabilistic hazard maps, aftershock forecasts and ShakeAlert, the US Geological Survey (USGS) early warning system that gives seconds of notice after a rupture begins. Real prediction remains open in December 2026, as it has for 140 years; many seismologists doubt it is physically possible. Machine learning has produced real but narrow gains. Los Alamos National Laboratory and Penn State predict the timing of laboratory quakes from acoustic signals, and a University of Texas at Austin model forecast about 70 percent of quakes a week ahead in a 2023 trial in China. None has been validated on large natural earthquakes. US funding comes from the USGS Earthquake Hazards Program (roughly $90 to $100 million a year including early warning), National Science Foundation (NSF) seismic and geodetic facilities run by the EarthScope Consortium, the Statewide California Earthquake Center and Department of Energy geoscience. The prediction-relevant share is an estimated $160 to $330 million a year. USGS overall was cut about 2 percent in fiscal 2026. A focused program would instrument a few fault zones densely (seafloor geodesy, borehole strain, fiber-optic sensing), run blind prospective forecast contests and apply AI to the resulting data. The limit is that big quakes are rare, so testing any method takes decades; AI speedup is about twofold, and the chance of success by 2050 is low even with focus.",
+  "gaps": "USGS Earthquake Hazards FY2026 line not read directly; no check of 2026 AI-forecasting claims beyond 2023-2025 results."
+ },
+ {
+  "id": "E05",
+  "name": "Subseasonal-to-seasonal weather prediction",
+  "statement": "Deliver skillful, calibrated forecasts for weeks 3-6 and seasons ahead (temperature, precipitation, extremes) usable for operations, closing the gap between weather and climate forecasts.",
+  "cluster": "Earth, climate and space",
+  "status": {
+   "state": "partial progress",
+   "detail": "AI models now beat physics models at 1-15 days: Google DeepMind's WeatherNext 2 (Nov 2025) and NOAA's operational AI global models (AIGFS, AI ensemble and hybrid ensemble, deployed Dec 2025, AIGFS v1.1 in 2026). Skill at weeks 3-6 is still modest and limited by chaos; AI subseasonal models (e.g., startups and ECMWF) show gains but no step change.",
+   "date_checked": "2026-12-16",
+   "sources": [
+    "https://blog.google/technology/google-deepmind/weathernext-2/",
+    "https://wmo.int/media/news-from-members/noaa-deploys-new-generation-of-ai-driven-global-weather-models",
+    "https://www.weather.gov/media/notification/pdf_2026/scn26-68_AIGFS_v1.1.pdf"
+   ]
+  },
+  "bottleneck": "Compute, Data",
+  "year_posed": 1990,
+  "key_us_groups": [
+   {
+    "name": "NOAA National Weather Service and Climate Prediction Center; EPIC program",
+    "type": "federal program",
+    "role": "operational forecasts, AI model deployment"
+   },
+   {
+    "name": "NOAA OAR labs (GFDL, Physical Sciences Laboratory)",
+    "type": "federal program",
+    "role": "S2S research; OAR cut ~10% in FY26"
+   },
+   {
+    "name": "Google DeepMind / Google Research (WeatherNext, NeuralGCM)",
+    "type": "corporate/AI lab",
+    "role": "AI weather models"
+   },
+   {
+    "name": "NVIDIA (Earth-2), Microsoft (Aurora)",
+    "type": "corporate/AI lab",
+    "role": "AI foundation models for weather"
+   },
+   {
+    "name": "Salient Predictions, WindBorne Systems, Brightband, Silurian",
+    "type": "startup",
+    "role": "AI S2S forecasts and new observations"
+   },
+   {
+    "name": "NSF NCAR, Colorado State, Univ. of Washington, Columbia IRI",
+    "type": "university",
+    "role": "predictability research"
+   }
+  ],
+  "annual_us_spend_musd": {
+   "federal": [
+    150,
+    400
+   ],
+   "corporate": [
+    200,
+    800
+   ],
+   "philanthropic": [
+    5,
+    30
+   ],
+   "ai_lab_compute": [
+    50,
+    300
+   ],
+   "total": [
+    400,
+    1500
+   ],
+   "year": 2026,
+   "kind": "mixed",
+   "confidence": "low",
+   "method": "Federal = modeled share of NOAA NWS ($1.46B FY26) and OAR ($0.63B FY26) model development plus NSF/NASA; corporate = staff and compute at 4 big-tech labs plus startup venture rounds, modeled from headcount.",
+   "sources": [
+    "https://www.everycrsreport.com/files/2026-03-12_IF13024_eb7ce330a93e719e4ae88b7880d3a76d47b0721b.html",
+    "https://thebridge.agu.org/2026/02/05/science-funding-for-fy26-secured/",
+    "https://blog.google/technology/google-deepmind/weathernext-2/"
+   ]
+  },
+  "us_fte_researchers": {
+   "range": [
+    800,
+    2000
+   ],
+   "confidence": "low",
+   "method": "Federal modelers, academic predictability groups and AI-weather teams; estimate."
+  },
+  "output_signal": {
+   "papers_per_year": [
+    1500,
+    3500
+   ],
+   "source": "Estimate; S2S and AI weather papers grew fast after 2022."
+  },
+  "cost_to_solve_busd": {
+   "low": 1.0,
+   "central": 3.0,
+   "high": 10.0,
+   "reference_class": "NOAA EPIC and hurricane forecast improvement program (~$20-50M/yr); big-tech AI weather efforts (~$100M/yr each)",
+   "bottom_up": "1,000 FTE x 8 yr x $0.35M = $2.8B plus compute and coupled ocean-land data assimilation",
+   "assumptions": "'Solved' means reaching the practical predictability limit; intrinsic chaos caps skill regardless of spend."
+  },
+  "p_solve": {
+   "by2035_current": 0.35,
+   "by2050_current": 0.65,
+   "by2035_focused": 0.55,
+   "by2050_focused": 0.8,
+   "focused_means": "Tier 2, $1B over 10 years",
+   "basis": "AI already moved medium-range skill a few years in two; S2S skill draws on ocean, soil, stratosphere memory that AI can learn from reanalysis."
+  },
+  "value_if_solved": {
+   "usd_billions": [
+    50,
+    200,
+    600
+   ],
+   "metric": "Value of better forecasts to weather-sensitive sectors (agriculture, energy, insurance, emergency management)",
+   "qualitative_only": false,
+   "basis": "US households value current forecasts at ~$30B/yr (Lazo et al. 2009, approx.); S2S gains assumed worth $3-30B/yr, NPV at 3%."
+  },
+  "ai_tractability": {
+   "score_0_5": 4,
+   "checkable_automatically": 4,
+   "data_available": 4,
+   "robotic_labs_possible": 0,
+   "instrument_free": 3,
+   "tau_0_1": 0.65,
+   "note": "Forecast skill is scored automatically against reanalysis; 80 years of reanalysis data exist; observing gaps (ocean subsurface) remain."
+  },
+  "core_model_params": {
+   "difficulty_researcher_years": {
+    "median": 6000,
+    "p10": 2000,
+    "p90": 20000
+   },
+   "experiment_ceiling_note": "Each forecast can only be verified when the weather arrives; limited independent seasons for validation; observation gaps in ocean and soil.",
+   "max_speedup_from_ai": 6.0
+  },
+  "dependencies": {
+   "upstream": [
+    {
+     "id": "P06",
+     "weight": 0.1,
+     "mechanism": "Turbulence and predictability theory"
+    },
+    {
+     "id": "E01",
+     "weight": 0.05,
+     "mechanism": "Shared physics of coupled models"
+    },
+    {
+     "id": "C01",
+     "weight": 0.05,
+     "mechanism": "Understanding what AI models learn"
+    }
+   ],
+   "downstream": [
+    {
+     "id": "E06",
+     "weight": 0.05,
+     "mechanism": "Season-ahead drivers of ecosystem stress"
+    },
+    {
+     "id": "D16",
+     "weight": 0.05,
+     "mechanism": "Climate-driven disease outbreak forecasting"
+    }
+   ]
+  },
+  "program_design": {
+   "best_tier": 2,
+   "org_model": "AI-lab/university alliance",
+   "anchor_groups": [
+    "NOAA NWS/EPIC",
+    "Google DeepMind",
+    "NVIDIA",
+    "NSF NCAR",
+    "Colorado State",
+    "Salient"
+   ],
+   "why": "Skill is benchmarkable and data-rich; pairing AI labs' compute with NOAA operations and ocean observations is the fastest path."
+  },
+  "profile": "Subseasonal-to-seasonal (S2S) prediction covers forecasts from about two weeks to a season ahead, the gap between daily weather and climate projections. Skill at weeks three to six depends on slow parts of the system, such as ocean temperatures, soil moisture and the stratosphere, and is still modest. Artificial intelligence (AI) changed medium-range forecasting first. Google DeepMind's WeatherNext 2 (November 2025) beats leading physics models out to 15 days, and the National Oceanic and Atmospheric Administration (NOAA) put AI global models into operation in December 2025, with an update in 2026. AI S2S models from startups such as Salient and from research groups show gains, but no step change, so the problem is in partial progress. Federal effort sits in the NOAA National Weather Service ($1.46 billion in fiscal 2026) and its research office ($0.63 billion, about 10 percent below 2025 after Congress rejected the plan to close it). Corporate effort at Google, NVIDIA and Microsoft and at startups now likely rivals the federal S2S slice; estimated US spending is $0.4 to $1.5 billion a year. This is among the most AI-tractable problems in the cluster: forecasts are scored automatically against 80 years of reanalysis data. A focused program of about $1 billion over ten years would join AI labs with NOAA operations, add ocean and soil observations and build coupled AI models. Chaos sets a hard limit on achievable skill, and verification waits for the weather, so AI could speed the field about sixfold.",
+  "gaps": "No measured corporate AI-weather budgets; 2026 S2S skill benchmarks not reviewed; NOAA research-lab reorganization details after FY26 not confirmed."
+ },
+ {
+  "id": "E06",
+  "name": "Ecosystem collapse and biodiversity loss prediction",
+  "statement": "Forecast, with validated skill, when and where ecosystems cross tipping points and how biodiversity responds to climate and land use, at scales managers use.",
+  "cluster": "Earth, climate and space",
+  "status": {
+   "state": "open",
+   "detail": "Early-warning signals and species distribution models exist but lack validated predictive skill for real collapses. The FY2026 request proposed eliminating the USGS Ecosystems Mission Area (~$293M); Congress funded USGS at $1,420M (-2%), outcome for ecosystems not confirmed here.",
+   "date_checked": "2026-12-16",
+   "sources": [
+    "https://www.eenews.net/articles/trump-cuts-would-scrap-usgs-biological-research-arm/",
+    "https://grantedai.com/news/usgs-ecosystems-division-293m-elimination-budget",
+    "https://thebridge.agu.org/2026/02/05/science-funding-for-fy26-secured/"
+   ]
+  },
+  "bottleneck": "Data",
+  "year_posed": 1973,
+  "key_us_groups": [
+   {
+    "name": "USGS Ecosystems Mission Area and Cooperative Research Units",
+    "type": "federal program",
+    "role": "wildlife and ecosystem science; proposed for elimination"
+   },
+   {
+    "name": "NSF National Ecological Observatory Network (NEON, Battelle-operated)",
+    "type": "federal program",
+    "role": "continental ecological data"
+   },
+   {
+    "name": "NOAA Fisheries science centers",
+    "type": "federal program",
+    "role": "marine ecosystem forecasting"
+   },
+   {
+    "name": "NASA Biological Diversity and Ecological Forecasting",
+    "type": "federal program",
+    "role": "remote sensing of ecosystems"
+   },
+   {
+    "name": "Gordon and Betty Moore Foundation, Packard, Schmidt Sciences",
+    "type": "nonprofit institute",
+    "role": "philanthropic ecology funding"
+   },
+   {
+    "name": "Cornell Lab of Ornithology, UC Santa Barbara (NCEAS), Yale, Stanford",
+    "type": "university",
+    "role": "biodiversity data and models"
+   }
+  ],
+  "annual_us_spend_musd": {
+   "federal": [
+    300,
+    700
+   ],
+   "corporate": [
+    10,
+    60
+   ],
+   "philanthropic": [
+    100,
+    300
+   ],
+   "ai_lab_compute": [
+    0,
+    20
+   ],
+   "total": [
+    400,
+    1000
+   ],
+   "year": 2026,
+   "kind": "mixed",
+   "confidence": "low",
+   "method": "Modeled share of USGS ecosystems (~$293M), NSF environmental biology and NEON operations, NOAA fisheries science and NASA ecological forecasting; philanthropy from foundation programs. Not measured.",
+   "sources": [
+    "https://grantedai.com/news/usgs-ecosystems-division-293m-elimination-budget",
+    "https://thebridge.agu.org/2026/02/05/science-funding-for-fy26-secured/",
+    "https://www.nhpr.org/2025-06-19/this-federal-program-helps-track-americas-ecosystems-trumps-budget-would-gut-it"
+   ]
+  },
+  "us_fte_researchers": {
+   "range": [
+    1500,
+    4000
+   ],
+   "confidence": "low",
+   "method": "Ecologists doing quantitative forecasting and macroecology; estimate."
+  },
+  "output_signal": {
+   "papers_per_year": [
+    4000,
+    9000
+   ],
+   "source": "Estimate; global biodiversity-loss and ecological-forecasting papers, US share ~25%."
+  },
+  "cost_to_solve_busd": {
+   "low": 2.0,
+   "central": 6.0,
+   "high": 20.0,
+   "reference_class": "NEON construction (~$0.5B) and operations; Human Genome Project (~$5-6B in 2026 USD) as a data-infrastructure analogy",
+   "bottom_up": "Continental biodiversity monitoring (eDNA, acoustic, remote sensing) $2-5B plus 2,000 FTE x 10 yr x $0.25M = $5B",
+   "assumptions": "Needs a decade of standardized monitoring before models can be validated against observed transitions."
+  },
+  "p_solve": {
+   "by2035_current": 0.08,
+   "by2050_current": 0.3,
+   "by2035_focused": 0.2,
+   "by2050_focused": 0.5,
+   "focused_means": "Tier 3, $10B over 10 years",
+   "basis": "Complex systems with few documented collapses for validation; data infrastructure weakening in US."
+  },
+  "value_if_solved": {
+   "usd_billions": [
+    30,
+    150,
+    800
+   ],
+   "metric": "Avoided losses in fisheries, forestry, agriculture pollination and water services from earlier intervention",
+   "qualitative_only": false,
+   "basis": "US ecosystem services are valued in the trillions (order of magnitude from literature, low confidence); better prediction assumed to save 0.1-1% via earlier action. Partly qualitative (existence value not counted)."
+  },
+  "ai_tractability": {
+   "score_0_5": 3,
+   "checkable_automatically": 1,
+   "data_available": 2,
+   "robotic_labs_possible": 1,
+   "instrument_free": 2,
+   "tau_0_1": 0.4,
+   "note": "AI is strong at species ID from images, audio and eDNA, and at fitting models; validated forecasts need long field records."
+  },
+  "core_model_params": {
+   "difficulty_researcher_years": {
+    "median": 20000,
+    "p10": 6000,
+    "p90": 80000
+   },
+   "experiment_ceiling_note": "Ecological dynamics unfold over years to decades; few replicated collapses to test against.",
+   "max_speedup_from_ai": 2.0
+  },
+  "dependencies": {
+   "upstream": [
+    {
+     "id": "E01",
+     "weight": 0.1,
+     "mechanism": "Warming trajectory drives ecosystem change"
+    },
+    {
+     "id": "L04",
+     "weight": 0.1,
+     "mechanism": "Theory of network dynamics and tipping"
+    },
+    {
+     "id": "E05",
+     "weight": 0.05,
+     "mechanism": "Season-ahead climate drivers"
+    }
+   ],
+   "downstream": [
+    {
+     "id": "D16",
+     "weight": 0.1,
+     "mechanism": "Land-use and wildlife change drive spillover risk"
+    }
+   ]
+  },
+  "program_design": {
+   "best_tier": 2,
+   "org_model": "open consortium",
+   "anchor_groups": [
+    "NSF NEON/Battelle",
+    "USGS",
+    "Cornell Lab of Ornithology",
+    "NCEAS",
+    "NASA",
+    "Moore Foundation"
+   ],
+   "why": "The gap is shared standardized data and forecast-testing infrastructure, which an open consortium with federal observatories can supply."
+  },
+  "profile": "This problem asks whether ecologists can forecast when an ecosystem will collapse, such as a fishery, coral reef, forest or grassland, and how species numbers will change under warming and land use, early and reliably enough for managers to act. Theory offers early-warning signals of tipping points, and species distribution models are widely used, but neither has a record of validated predictions for real collapses. The problem is open in December 2026. US capacity is under pressure. The fiscal 2026 budget request proposed eliminating the US Geological Survey (USGS) Ecosystems Mission Area, about $293 million, which runs wildlife research and cooperative research units at universities. Congress funded USGS at $1.42 billion, 2 percent below 2025; this pass did not confirm how much of the ecosystems area survived. The National Science Foundation (NSF) National Ecological Observatory Network (NEON), NOAA fisheries science and NASA ecological forecasting provide the main data streams. Foundations such as Moore and Packard add an estimated $100 to $300 million a year; total US spending on the predictive question is roughly $0.4 to $1 billion. A focused program would build continental biodiversity monitoring with environmental DNA (eDNA), acoustic sensors and satellites, and run open forecast challenges scored against new data. Artificial intelligence already identifies species from images and sound at scale and can fit large models, but validation needs years of field records, so AI speedup is about twofold.",
+  "gaps": "FY2026 enacted level for USGS Ecosystems Mission Area not confirmed; philanthropy totals not measured; value estimate weakly grounded."
+ },
+ {
+  "id": "E07",
+  "name": "Life beyond Earth",
+  "statement": "Detect confirmed evidence of past or present life beyond Earth (in the solar system or on exoplanets), or set strong limits on its prevalence.",
+  "cluster": "Earth, climate and space",
+  "status": {
+   "state": "open",
+   "detail": "NASA called the Perseverance 'Cheyava Falls' rock a potential biosignature (Sep 2025), but Mars Sample Return, needed to test it, was cancelled when Congress declined funding in the FY2026 appropriations (Jan 2026). JWST K2-18b sulfur-gas claims remain contested. Habitable Worlds Observatory is in early study with its budget threatened by the FY2027 request.",
+   "date_checked": "2026-12-16",
+   "sources": [
+    "https://www.nasa.gov/news-release/nasa-says-mars-rover-discovered-potential-biosignature-last-year/",
+    "https://www.theregister.com/2026/01/16/nasa_science_budget/",
+    "https://www.planetary.org/articles/82-nasa-missions-at-risk-under-new-proposal"
+   ]
+  },
+  "bottleneck": "Observation, Instruments",
+  "year_posed": 1959,
+  "key_us_groups": [
+   {
+    "name": "NASA Science Mission Directorate (Astrobiology, Mars Exploration, Exoplanet Exploration programs)",
+    "type": "federal program",
+    "role": "missions and research grants"
+   },
+   {
+    "name": "NASA Goddard (Habitable Worlds Observatory project office)",
+    "type": "federal program",
+    "role": "flagship telescope to image Earth-like exoplanets"
+   },
+   {
+    "name": "Jet Propulsion Laboratory (Caltech)",
+    "type": "national lab/FFRDC",
+    "role": "Perseverance, Europa Clipper"
+   },
+   {
+    "name": "Johns Hopkins APL",
+    "type": "national lab/FFRDC",
+    "role": "Dragonfly to Titan (launch ~2028)"
+   },
+   {
+    "name": "SETI Institute; Breakthrough Initiatives (Berkeley SETI Research Center)",
+    "type": "nonprofit institute",
+    "role": "technosignature searches"
+   },
+   {
+    "name": "Space Telescope Science Institute (JWST)",
+    "type": "nonprofit institute",
+    "role": "exoplanet atmosphere observations"
+   }
+  ],
+  "annual_us_spend_musd": {
+   "federal": [
+    800,
+    1600
+   ],
+   "corporate": [
+    0,
+    20
+   ],
+   "philanthropic": [
+    10,
+    40
+   ],
+   "ai_lab_compute": [
+    0,
+    5
+   ],
+   "total": [
+    810,
+    1660
+   ],
+   "year": 2026,
+   "kind": "mixed",
+   "confidence": "low",
+   "method": "Modeled life-search share of NASA SMD ($7,250M FY26) and Planetary ($2,541M FY26): Mars program, Europa Clipper operations, Dragonfly development, astrobiology research, exoplanet exploration and HWO study.",
+   "sources": [
+    "https://thebridge.agu.org/2026/02/05/science-funding-for-fy26-secured/",
+    "https://www.theregister.com/2026/01/16/nasa_science_budget/",
+    "https://www.planetary.org/articles/nasa-is-funded-now-what"
+   ]
+  },
+  "us_fte_researchers": {
+   "range": [
+    1000,
+    3000
+   ],
+   "confidence": "low",
+   "method": "Astrobiologists, planetary and exoplanet scientists and mission engineers on life-relevant work; estimate."
+  },
+  "output_signal": {
+   "papers_per_year": [
+    2000,
+    5000
+   ],
+   "source": "Estimate; astrobiology, biosignature and habitable exoplanet papers, US share ~35%."
+  },
+  "cost_to_solve_busd": {
+   "low": 10.0,
+   "central": 25.0,
+   "high": 60.0,
+   "reference_class": "James Webb Space Telescope (~$10B, ~$13B in 2026 USD approx.) and Mars Sample Return (estimates $8-11B before cancellation)",
+   "bottom_up": "HWO flagship $11-20B + a sample return or in-situ life-detection mission $5-11B + research base $0.5B/yr x 20 yr",
+   "assumptions": "Detection may never happen if life is rare; a confident null result also counts as progress but needs the same instruments."
+  },
+  "p_solve": {
+   "by2035_current": 0.04,
+   "by2050_current": 0.15,
+   "by2035_focused": 0.07,
+   "by2050_focused": 0.3,
+   "focused_means": "Tier 4, $100B over 10 years (flagship telescope plus sample return); Tier 3 buys little before 2040",
+   "basis": "Instrument timelines: HWO launch no earlier than ~2040s; Dragonfly arrives at Titan mid-2030s; MSR cancelled."
+  },
+  "value_if_solved": {
+   "usd_billions": [
+    20,
+    60,
+    200
+   ],
+   "metric": "Willingness to pay (public space-science budgets for comparable questions); option value",
+   "qualitative_only": true,
+   "basis": "NASA spends ~$1B/yr on the question, implying a revealed willingness to pay of tens of billions; this is a lower bound on knowledge value."
+  },
+  "ai_tractability": {
+   "score_0_5": 1,
+   "checkable_automatically": 1,
+   "data_available": 1,
+   "robotic_labs_possible": 1,
+   "instrument_free": 0,
+   "tau_0_1": 0.15,
+   "note": "AI helps spectral retrieval, anomaly search (technosignatures) and autonomous rovers; answers need new spacecraft and telescopes."
+  },
+  "core_model_params": {
+   "difficulty_researcher_years": {
+    "median": 40000,
+    "p10": 10000,
+    "p90": 200000
+   },
+   "experiment_ceiling_note": "Mission build and cruise times (10-20 years), telescope apertures and sample return logistics.",
+   "max_speedup_from_ai": 1.2
+  },
+  "dependencies": {
+   "upstream": [
+    {
+     "id": "E08",
+     "weight": 0.2,
+     "mechanism": "Cheap heavy launch (Starship) and in-space assembly lower telescope and lander costs"
+    },
+    {
+     "id": "L01",
+     "weight": 0.15,
+     "mechanism": "Knowing how life starts sharpens biosignature interpretation"
+    },
+    {
+     "id": "L08",
+     "weight": 0.05,
+     "mechanism": "Synthetic life clarifies what life-detection must test"
+    }
+   ],
+   "downstream": [
+    {
+     "id": "L01",
+     "weight": 0.2,
+     "mechanism": "A second genesis would constrain abiogenesis theories"
+    }
+   ]
+  },
+  "program_design": {
+   "best_tier": 4,
+   "org_model": "lab mission",
+   "anchor_groups": [
+    "NASA Goddard",
+    "JPL",
+    "Johns Hopkins APL",
+    "STScI",
+    "SETI Institute"
+   ],
+   "why": "The work is flagship missions that only NASA, its FFRDCs and partners can build; prizes or startups cannot substitute."
+  },
+  "profile": "The question is whether life exists anywhere besides Earth, now or in the past. Searches target Mars, the ocean moons Europa and Enceladus, Titan, and the atmospheres of planets around other stars. Nothing is confirmed in December 2026. In September 2025 NASA said a Perseverance rover rock called Cheyava Falls holds a potential biosignature, but Mars Sample Return, the mission meant to bring it to Earth, ended when Congress declined to fund it in fiscal 2026. Claims of a biosignature gas on the exoplanet K2-18b from the James Webb Space Telescope (JWST) remain contested. Federal work is almost all NASA: the Mars program, Europa Clipper (arriving 2030), Dragonfly to Titan (launch about 2028), astrobiology grants and exoplanet programs. An estimated $0.8 to $1.7 billion a year of NASA science bears on the question. Congress rejected the deep 2026 cuts, setting NASA science at $7.25 billion, but the fiscal 2027 request again proposes cancelling dozens of missions. Private effort is small: the SETI Institute and Breakthrough Initiatives. The decisive instrument is the Habitable Worlds Observatory (HWO), a NASA flagship telescope recommended by the 2020 astronomy decadal survey to image about 25 Earth-like planets and read their atmospheres. It would cost on the order of $11 billion or more and launch in the 2040s, so the realistic tier is a $100 billion mission. Artificial intelligence helps with spectra, rover autonomy and anomaly searches, but spacecraft build and travel times dominate; AI speedup is about 1.2-fold.",
+  "gaps": "HWO cost estimate and FY2026/27 line not read directly; Cheyava Falls follow-up after 2025 and K2-18b 2026 status not checked in primary sources."
+ },
+ {
+  "id": "E08",
+  "name": "Advanced propulsion and in-space manufacturing",
+  "statement": "Make access to and movement in space cheap and fast: launch below ~$100/kg, demonstrated high-thrust high-efficiency propulsion (e.g., nuclear) for crewed Mars-class missions, and commercially viable manufacturing in orbit.",
+  "cluster": "Earth, climate and space",
+  "status": {
+   "state": "partial progress",
+   "detail": "Starship flew Version 3 in 2026 and reached orbit, but ship-to-ship propellant transfer had not been demonstrated as of late 2026 reports. DARPA cancelled the DRACO nuclear thermal rocket in 2025 and the FY2026 NASA request zeroed nuclear thermal propulsion. Varda has returned small orbital-manufactured drug crystals; no large-scale in-space manufacturing yet.",
+   "date_checked": "2026-12-16",
+   "sources": [
+    "https://spacepolicyonline.com/?p=91030",
+    "https://buttondown.com/patricknovak1/archive/spacex-ep070-starship-still-lacks-an-orbital-refuelin/",
+    "https://breakingdefense.com/2025/06/darpas-draco-nuclear-propulsion-project-roars-no-more/",
+    "https://aviationweek.com/space/budget-policy-regulation/proposed-nasa-budget-zeros-out-nuclear-thermal-propulsion-tech"
+   ]
+  },
+  "bottleneck": "Scale-up",
+  "year_posed": 1958,
+  "key_us_groups": [
+   {
+    "name": "SpaceX (Starship)",
+    "type": "corporate/AI lab",
+    "role": "fully reusable heavy launch, orbital refueling"
+   },
+   {
+    "name": "Blue Origin",
+    "type": "corporate/AI lab",
+    "role": "New Glenn, lunar lander"
+   },
+   {
+    "name": "NASA Space Technology Mission Directorate and Marshall",
+    "type": "federal program",
+    "role": "propulsion, nuclear, in-space assembly tech"
+   },
+   {
+    "name": "DoD (AFRL, Space Force, DIU), DARPA",
+    "type": "federal program",
+    "role": "in-space mobility and manufacturing"
+   },
+   {
+    "name": "Varda Space Industries, Redwire, Rocket Lab",
+    "type": "startup",
+    "role": "orbital manufacturing, space hardware"
+   },
+   {
+    "name": "Idaho National Laboratory, Oak Ridge",
+    "type": "national lab/FFRDC",
+    "role": "space nuclear fuels and reactors"
+   }
+  ],
+  "annual_us_spend_musd": {
+   "federal": [
+    800,
+    2000
+   ],
+   "corporate": [
+    3000,
+    8000
+   ],
+   "philanthropic": [
+    0,
+    10
+   ],
+   "ai_lab_compute": [
+    0,
+    10
+   ],
+   "total": [
+    3800,
+    10000
+   ],
+   "year": 2026,
+   "kind": "modeled",
+   "confidence": "low",
+   "method": "Federal = NASA space technology propulsion/manufacturing share plus DoD/DARPA; corporate = Starship and Blue Origin development (company statements of several $B/yr; SpaceX 2026 IPO filings not read) plus in-space manufacturing venture funding.",
+   "sources": [
+    "https://www.astronomy.com/space-exploration/what-starship-flight-12-means-for-spacexs-ipo/",
+    "https://www.euronews.com/next/2026/05/22/spacex-delays-rocket-launch-amid-151tn-ipo-plans",
+    "https://thebridge.agu.org/2026/02/05/science-funding-for-fy26-secured/"
+   ]
+  },
+  "us_fte_researchers": {
+   "range": [
+    8000,
+    25000
+   ],
+   "confidence": "low",
+   "method": "Engineers on reusable launch, advanced propulsion and orbital manufacturing at companies and NASA; estimate."
+  },
+  "output_signal": {
+   "papers_per_year": [
+    2000,
+    5000
+   ],
+   "source": "Estimate; most progress is proprietary engineering, not papers."
+  },
+  "cost_to_solve_busd": {
+   "low": 20.0,
+   "central": 60.0,
+   "high": 150.0,
+   "reference_class": "Apollo (~$26B nominal, ~$250B+ in 2026 USD approx.) and Starship development to date (reported ~$5B+ by 2024)",
+   "bottom_up": "Reusable heavy launch to maturity $15-30B, nuclear propulsion flight demo $3-10B, orbital manufacturing platforms $5-20B",
+   "assumptions": "Composite goal; launch cost likely met first, nuclear propulsion depends on federal will."
+  },
+  "p_solve": {
+   "by2035_current": 0.25,
+   "by2050_current": 0.6,
+   "by2035_focused": 0.45,
+   "by2050_focused": 0.8,
+   "focused_means": "Tier 3, $10B over 10 years on nuclear propulsion and orbital manufacturing, on top of private launch spending",
+   "basis": "Private capital is driving launch costs down; nuclear propulsion has lost federal backing; orbital manufacturing markets are unproven."
+  },
+  "value_if_solved": {
+   "usd_billions": [
+    200,
+    700,
+    2500
+   ],
+   "metric": "Market size x cost change for launch, satellites and new in-space products",
+   "qualitative_only": false,
+   "basis": "US space economy roughly $140B+/yr (BEA, approx., not re-verified); 10x cheaper launch and in-space production could add tens of billions a year; NPV at 3-7%."
+  },
+  "ai_tractability": {
+   "score_0_5": 2,
+   "checkable_automatically": 2,
+   "data_available": 2,
+   "robotic_labs_possible": 2,
+   "instrument_free": 1,
+   "tau_0_1": 0.25,
+   "note": "AI speeds design, simulation and autonomous operations; flight testing, nuclear fuel qualification and certification set the pace."
+  },
+  "core_model_params": {
+   "difficulty_researcher_years": {
+    "median": 60000,
+    "p10": 20000,
+    "p90": 200000
+   },
+   "experiment_ceiling_note": "Hardware build and flight test cadence; nuclear ground-test facilities and regulatory approval.",
+   "max_speedup_from_ai": 1.5
+  },
+  "dependencies": {
+   "upstream": [
+    {
+     "id": "G04",
+     "weight": 0.1,
+     "mechanism": "High-temperature materials and fuels"
+    },
+    {
+     "id": "G01",
+     "weight": 0.1,
+     "mechanism": "Fusion propulsion in the long run"
+    },
+    {
+     "id": "C05",
+     "weight": 0.1,
+     "mechanism": "Robotics for in-space assembly"
+    }
+   ],
+   "downstream": [
+    {
+     "id": "E07",
+     "weight": 0.2,
+     "mechanism": "Cheaper large telescopes and landers"
+    }
+   ]
+  },
+  "program_design": {
+   "best_tier": 3,
+   "org_model": "national initiative",
+   "anchor_groups": [
+    "NASA Marshall",
+    "Idaho National Laboratory",
+    "SpaceX",
+    "Blue Origin",
+    "DARPA",
+    "Varda"
+   ],
+   "why": "Launch is privately driven; the public gap is nuclear propulsion and early demand for in-space manufacturing, suited to a NASA-DoD-DOE initiative with commercial partners."
+  },
+  "profile": "This composite problem asks for cheap, fast access to and movement in space: launch costs below about $100 per kilogram, propulsion able to send crews to Mars in months rather than most of a year (nuclear thermal or nuclear electric), and factories in orbit that make products worth bringing home. In December 2026 progress is uneven. SpaceX flew its Version 3 Starship in 2026 and reached orbit, and is preparing a record initial public offering, but ship-to-ship propellant transfer, needed for NASA's Moon landing plan, had not been shown by late 2026. Federal propulsion research went backward. The Defense Advanced Research Projects Agency (DARPA) cancelled its nuclear thermal rocket demonstration (DRACO) in 2025, and NASA's fiscal 2026 request zeroed nuclear thermal propulsion. In-space manufacturing is at pilot scale: Varda Space Industries has returned small batches of drug crystals made in orbit. Spending is dominated by companies: an estimated $3 to $8 billion a year of corporate development (mostly SpaceX and Blue Origin) against roughly $0.8 to $2 billion federal across NASA, the Department of Defense and the Department of Energy (DOE) laboratories. A focused $10 billion program would fund a nuclear propulsion flight test with Idaho National Laboratory fuels, buy early orbital manufacturing output and pay for in-space assembly. Artificial intelligence (AI) speeds design and autonomous operations, but flight tests, nuclear fuel qualification and certification set the pace, so AI speedup is about 1.5-fold.",
+  "gaps": "SpaceX IPO filing figures (R&D spend) not read; NASA FY2026 enacted space technology and nuclear propulsion lines not confirmed; Starship 2026 flight outcomes from secondary sources only."
+ }
+]

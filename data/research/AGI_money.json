@@ -1,0 +1,550 @@
+{
+ "title": "AGI investment link: measured figures (first pass)",
+ "date_checked": "2026-12-16",
+ "currency": "Nominal USD as reported (2025-2026 figures; treat as approx. 2026 USD, no CPI adjustment applied)",
+ "caveats": [
+  "Company capex is total capital expenditure; none of the five firms discloses the AI data-center share separately. Most is AI/cloud infrastructure, but treat 'AI data center capex' as an upper bound.",
+  "Bases differ: Amazon reports cash capex net of incentives; Microsoft and Meta include finance leases; Oracle reports gross additions and uses a June-May fiscal year.",
+  "Several figures come from secondary trackers or press reports of filings because the web-fetch budget ran out before primary 10-Q/10-K pages could be opened. Confidence is set accordingly.",
+  "Lab revenue: 'run-rate' or 'ARR' figures are annualized monthly revenue and are not comparable with GAAP annual revenue."
+ ],
+ "hyperscaler_capex": [
+  {
+   "item": "Amazon capex, calendar 2025 (company-wide)",
+   "value": 134.7,
+   "unit": "USD billions",
+   "period": "CY2025",
+   "kind": "measured",
+   "sources": [
+    "https://platformonomics.com/?p=34926"
+   ],
+   "year": 2025,
+   "confidence": "high",
+   "note": "Up 61% y/y; from 10-K, compiled by Platformonomics."
+  },
+  {
+   "item": "Alphabet capex, calendar 2025",
+   "value": 91.5,
+   "unit": "USD billions",
+   "period": "CY2025",
+   "kind": "measured",
+   "sources": [
+    "https://platformonomics.com/?p=34926"
+   ],
+   "year": 2025,
+   "confidence": "high",
+   "note": "Up 74% y/y."
+  },
+  {
+   "item": "Microsoft capex, calendar 2025",
+   "value": 118,
+   "unit": "USD billions",
+   "period": "CY2025",
+   "kind": "measured",
+   "sources": [
+    "https://platformonomics.com/?p=34926"
+   ],
+   "year": 2025,
+   "confidence": "medium",
+   "note": "Includes about $29B acquired via finance leases; Microsoft's fiscal year ends June, calendar figure summed from quarters by the source."
+  },
+  {
+   "item": "Meta capex, calendar 2025",
+   "value": 72.2,
+   "unit": "USD billions",
+   "period": "CY2025",
+   "kind": "measured",
+   "sources": [
+    "https://platformonomics.com/?p=34926"
+   ],
+   "year": 2025,
+   "confidence": "high",
+   "note": "Up 84% y/y; includes finance leases."
+  },
+  {
+   "item": "Four hyperscalers combined capex, 2025",
+   "value": 410,
+   "unit": "USD billions",
+   "period": "CY2025",
+   "kind": "measured",
+   "sources": [
+    "https://www.tomshardware.com/tech-industry/big-tech/big-techs-ai-spending-plans-reach-725-billion"
+   ],
+   "year": 2025,
+   "confidence": "high",
+   "note": "Microsoft, Alphabet, Amazon, Meta; record year (FT figure via Tom's Hardware)."
+  },
+  {
+   "item": "Oracle capex, fiscal 2026 (Jun 2025-May 2026)",
+   "value": 55.7,
+   "unit": "USD billions",
+   "period": "FY2026",
+   "kind": "measured",
+   "sources": [
+    "https://thenextweb.com/news/oracle-q4-fy2026-capex-55-billion-ai-data-center-openai"
+   ],
+   "year": 2026,
+   "confidence": "high",
+   "note": "Above the $50B earlier guidance. Oracle FY2025 capex not checked in this pass."
+  },
+  {
+   "item": "Amazon capex guidance, 2026",
+   "value": 220,
+   "unit": "USD billions",
+   "period": "CY2026",
+   "kind": "measured (guidance)",
+   "sources": [
+    "https://supercyclehq.com/blog/reports/hyperscaler-capex-november-2026"
+   ],
+   "year": 2026,
+   "confidence": "medium",
+   "note": "Cash capex, per Q3 call Oct 29, 2026; secondary tracker. Q3 2026 alone $75.9B."
+  },
+  {
+   "item": "Alphabet capex guidance, 2026",
+   "value": [
+    195,
+    205
+   ],
+   "unit": "USD billions",
+   "period": "CY2026",
+   "kind": "measured (guidance)",
+   "sources": [
+    "https://supercyclehq.com/blog/reports/hyperscaler-capex-november-2026",
+    "https://finance.yahoo.com/sectors/technology/articles/microsoft-meta-google-just-announced-011712139.html"
+   ],
+   "year": 2026,
+   "confidence": "medium",
+   "note": "Raised Oct 28, 2026 from $180-190B (Apr 2026). Q3 2026 $51.4B. Says 2027 will 'significantly increase'."
+  },
+  {
+   "item": "Microsoft capex guidance, calendar 2026",
+   "value": [
+    170,
+    190
+   ],
+   "unit": "USD billions",
+   "period": "CY2026",
+   "kind": "measured (guidance)",
+   "sources": [
+    "https://supercyclehq.com/blog/reports/hyperscaler-capex-november-2026",
+    "https://finance.yahoo.com/sectors/technology/articles/microsoft-meta-google-just-announced-011712139.html",
+    "https://www.tomshardware.com/tech-industry/big-tech/big-techs-ai-spending-plans-reach-725-billion"
+   ],
+   "year": 2026,
+   "confidence": "medium",
+   "note": "April 2026 reports said about $190B; Nov 2026 tracker says trimmed to about $170B on delayed third-party data-center deliveries. Conflict unresolved; check the 10-Q."
+  },
+  {
+   "item": "Meta capex guidance, 2026",
+   "value": [
+    135,
+    145
+   ],
+   "unit": "USD billions",
+   "period": "CY2026",
+   "kind": "measured (guidance)",
+   "sources": [
+    "https://supercyclehq.com/blog/reports/hyperscaler-capex-november-2026",
+    "https://finance.yahoo.com/sectors/technology/articles/microsoft-meta-google-just-announced-011712139.html"
+   ],
+   "year": 2026,
+   "confidence": "medium",
+   "note": "Raised from $115-135B (Jan) and $125-145B (Apr); Q3 2026 $34.9B."
+  },
+  {
+   "item": "Oracle capex guidance, fiscal 2027 (Jun 2026-May 2027)",
+   "value": {
+    "gross": 95,
+    "net_of_prepayments": 70
+   },
+   "unit": "USD billions",
+   "period": "FY2027",
+   "kind": "measured (guidance)",
+   "sources": [
+    "https://supercyclehq.com/blog/reports/hyperscaler-capex-november-2026",
+    "https://thenextweb.com/news/oracle-q4-fy2026-capex-55-billion-ai-data-center-openai"
+   ],
+   "year": 2026,
+   "confidence": "medium",
+   "note": "Gross figure includes $20-25B component prepayments. Fiscal Q1 2027 $28.5B gross."
+  },
+  {
+   "item": "Five companies combined, 2026 (sum of guidance)",
+   "value": [
+    800,
+    880
+   ],
+   "unit": "USD billions",
+   "period": "CY2026 (Oracle FY2027)",
+   "kind": "mixed",
+   "sources": [
+    "https://supercyclehq.com/blog/reports/hyperscaler-capex-november-2026",
+    "https://www.tomshardware.com/tech-industry/big-tech/big-techs-ai-spending-plans-reach-725-billion"
+   ],
+   "year": 2026,
+   "confidence": "medium",
+   "note": "Sum of the four hyperscalers ($720-770B) plus Oracle $70-95B. Roughly 1.8-2.0x 2025. Upper bound on AI data-center spend."
+  }
+ ],
+ "ai_lab_finances": {
+  "OpenAI": [
+   {
+    "item": "Revenue, 2025",
+    "value": 13.07,
+    "unit": "USD billions",
+    "period": "CY2025",
+    "kind": "measured (reported financials)",
+    "sources": [
+     "https://cryptobriefing.com/openai-revenue-6-7-billion-q2-2026/"
+    ],
+    "year": 2025,
+    "confidence": "medium",
+    "note": "2024 about $3.7B. Press reports of financials shared with investors, not audited public filings."
+   },
+   {
+    "item": "Revenue, Q1/Q2/Q3 2026",
+    "value": {
+     "Q1": 5.7,
+     "Q2": 6.7,
+     "Q3": 10.0
+    },
+    "unit": "USD billions",
+    "period": "2026 quarters",
+    "kind": "measured (reported)",
+    "sources": [
+     "https://cryptobriefing.com/openai-revenue-6-7-billion-q2-2026/",
+     "https://news.bloombergtax.com/private-equity/openai-third-quarter-revenue-soars-nearly-50-to-10-billion"
+    ],
+    "year": 2026,
+    "confidence": "medium",
+    "note": "Q3 per Bloomberg, Nov 11, 2026 (investor call). Q1 cash burn about $3.7B."
+   },
+   {
+    "item": "Annualized revenue run rate, late 2026",
+    "value": [
+     50,
+     70
+    ],
+    "unit": "USD billions",
+    "period": "Sep-Nov 2026",
+    "kind": "measured (reported)",
+    "sources": [
+     "https://axios.com/2026/09/29/scoop-openais-annual-recurring-revenue-nears-70b",
+     "https://www.tikr.com/blog/openai-stalled-near-50-billion-anthropics-run-rate-was-81-billion-and-its-stock-fell-anyway"
+    ],
+    "year": 2026,
+    "confidence": "low",
+    "note": "Axios (Sep 29) reported ARR near $70B; WSJ (cited Dec 5) reported run rate near $50B, flat for two months. Definitions differ."
+   },
+   {
+    "item": "Funding round, closed Mar 31, 2026",
+    "value": 122,
+    "unit": "USD billions raised",
+    "period": "2026",
+    "kind": "measured",
+    "sources": [
+     "https://techcrunch.com/2026/03/31/openai-not-yet-public-raises-3b-from-retail-investors-in-monster-122b-fund-raise/",
+     "https://finance.yahoo.com/markets/stocks/articles/openai-closes-122bn-funding-round-093126735.html"
+    ],
+    "year": 2026,
+    "confidence": "high",
+    "note": "Post-money valuation $852B; includes $3B from retail investors."
+   }
+  ],
+  "Anthropic": [
+   {
+    "item": "Run-rate revenue trajectory, 2026",
+    "value": {
+     "Jan": 9,
+     "Apr": 30,
+     "May": 47,
+     "Oct31": 81
+    },
+    "unit": "USD billions annualized",
+    "period": "2026",
+    "kind": "measured (company statements, S-1)",
+    "sources": [
+     "https://www.bloomberg.com/news/articles/2026-01-21/anthropic-s-revenue-run-rate-tops-9-billion-as-vcs-pile-in",
+     "https://finance.yahoo.com/markets/article/anthropic-more-valuable-than-openai-in-latest-funding-round-184115376.html",
+     "https://www.tikr.com/blog/openai-stalled-near-50-billion-anthropics-run-rate-was-81-billion-and-its-stock-fell-anyway"
+    ],
+    "year": 2026,
+    "confidence": "medium",
+    "note": "Oct 31 figure attributed to the amended IPO filing; up $10B from Sep 30."
+   },
+   {
+    "item": "GAAP revenue and loss from IPO prospectus",
+    "value": {
+     "revenue": 4.59,
+     "loss": 42
+    },
+    "unit": "USD billions",
+    "period": "period not confirmed",
+    "kind": "measured (S-1, via press)",
+    "sources": [
+     "https://www.kucoin.com/blog/anthropic-ipo-prospectus-growth-and-costs",
+     "https://www.computing.co.uk/news/2026/anthropic-faces-42bn-loss-and-518bn-infrastructure-bill-ipo-filing-reveals"
+    ],
+    "year": 2026,
+    "confidence": "low",
+    "note": "Headline figures only (search titles); the reporting period and the $518B infrastructure commitment were not verified against the S-1."
+   },
+   {
+    "item": "Series G, Feb 12, 2026",
+    "value": 30,
+    "unit": "USD billions raised",
+    "period": "2026",
+    "kind": "measured",
+    "sources": [
+     "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation"
+    ],
+    "year": 2026,
+    "confidence": "high",
+    "note": "Post-money $380B."
+   },
+   {
+    "item": "Private round, May 29, 2026",
+    "value": 65,
+    "unit": "USD billions raised",
+    "period": "2026",
+    "kind": "measured",
+    "sources": [
+     "https://finance.yahoo.com/markets/article/anthropic-more-valuable-than-openai-in-latest-funding-round-184115376.html"
+    ],
+    "year": 2026,
+    "confidence": "medium",
+    "note": "Valuation $965B; includes $15B earlier hyperscaler commitments."
+   },
+   {
+    "item": "IPO, listed Nov 19, 2026",
+    "value": 107.3,
+    "unit": "USD billions raised",
+    "period": "2026",
+    "kind": "measured (press)",
+    "sources": [
+     "https://news.bgov.com/financial-accounting/anthropic-is-said-to-price-ipo-at-83-per-share",
+     "https://techcrunch.com/2026/10/26/anthropic-officially-files-for-its-public-debut/"
+    ],
+    "year": 2026,
+    "confidence": "low",
+    "note": "Raise from Bloomberg headline only; not opened. Disclosure: this record concerns the company that makes the model writing this file."
+   },
+   {
+    "item": "Compute purchase from xAI (Colossus)",
+    "value": 1.25,
+    "unit": "USD billions per month",
+    "period": "from May 2026",
+    "kind": "measured (S-1 of SpaceX, via press)",
+    "sources": [
+     "https://finance.yahoo.com/markets/stocks/articles/financials-look-reckless-lifting-xai-000608351.html"
+    ],
+    "year": 2026,
+    "confidence": "medium",
+    "note": "Terminable on 90 days' notice."
+   }
+  ],
+  "xAI": [
+   {
+    "item": "Revenue and net loss, 2025",
+    "value": {
+     "revenue": 3.2,
+     "net_loss": 6.36
+    },
+    "unit": "USD billions",
+    "period": "CY2025",
+    "kind": "measured (SpaceX S-1, via PitchBook)",
+    "sources": [
+     "https://finance.yahoo.com/markets/stocks/articles/financials-look-reckless-lifting-xai-000608351.html"
+    ],
+    "year": 2025,
+    "confidence": "medium",
+    "note": "xAI absorbed X (Twitter) in 2025, so revenue likely includes X advertising; not AI-only."
+   },
+   {
+    "item": "Capex, 2025 and Q1 2026",
+    "value": {
+     "2025": 12.7,
+     "Q1_2026": 7.7
+    },
+    "unit": "USD billions",
+    "period": "2025-2026",
+    "kind": "measured (S-1, via press)",
+    "sources": [
+     "https://finance.yahoo.com/markets/stocks/articles/financials-look-reckless-lifting-xai-000608351.html"
+    ],
+    "year": 2026,
+    "confidence": "medium",
+    "note": "Q1 2026 revenue $818M, operating loss $2.47B."
+   },
+   {
+    "item": "Debt and merger financing",
+    "value": {
+     "new_debt_2025": 16,
+     "spacex_bridge_loan_Mar2026": 20
+    },
+    "unit": "USD billions",
+    "period": "2025-2026",
+    "kind": "measured (S-1, via press)",
+    "sources": [
+     "https://finance.yahoo.com/markets/stocks/articles/financials-look-reckless-lifting-xai-000608351.html",
+     "https://www.bloomberg.com/news/articles/2026-02-03/musk-s-xai-merger-poses-bigger-threat-to-openai-anthropic-ml758hwr"
+    ],
+    "year": 2026,
+    "confidence": "medium",
+    "note": "SpaceX acquired xAI in Feb 2026; bridge loan refinanced xAI debt."
+   }
+  ]
+ },
+ "federal_ai_for_science": [
+  {
+   "item": "Genesis Mission launch",
+   "value": null,
+   "unit": null,
+   "period": "Nov 2025",
+   "kind": "measured",
+   "sources": [
+    "https://whitehouse.gov/releases/2026/07/45502"
+   ],
+   "year": 2025,
+   "confidence": "high",
+   "note": "Executive order, DOE-led national mission on AI for science."
+  },
+  {
+   "item": "Genesis Mission RFA (DOE)",
+   "value": 0.293,
+   "unit": "USD billions",
+   "period": "2026",
+   "kind": "measured",
+   "sources": [
+    "https://www.energy.gov/articles/energy-department-announces-293-million-funding-support-genesis-mission-national-science"
+   ],
+   "year": 2026,
+   "confidence": "high",
+   "note": "Phase I $0.5-0.75M (9 months), Phase II $6-15M (3 years); 20+ national challenges."
+  },
+  {
+   "item": "Genesis Mission federal commitments (interagency)",
+   "value": 5.0,
+   "unit": "USD billions (more than)",
+   "period": "announced Jul 22, 2026; multi-year, years not stated",
+   "kind": "measured (announcement)",
+   "sources": [
+    "https://whitehouse.gov/releases/2026/07/45502",
+    "https://www.aip.org/fyi/genesis-mission-chief-takes-stock-one-year-in"
+   ],
+   "year": 2026,
+   "confidence": "medium",
+   "note": "15+ agencies; no per-agency split; much is likely re-labelled existing funding. 297 projects selected by Nov 2026."
+  },
+  {
+   "item": "Genesis Mission Consortium pledges (non-federal)",
+   "value": 2.5,
+   "unit": "USD billions",
+   "period": "2026",
+   "kind": "measured (announcement)",
+   "sources": [
+    "https://www.aip.org/fyi/genesis-mission-chief-takes-stock-one-year-in"
+   ],
+   "year": 2026,
+   "confidence": "medium",
+   "note": "70+ institutions; an earlier DOE release cited $800M+ partner commitments; Japan committed $1B."
+  },
+  {
+   "item": "Genesis Mission FY2027 Senate mark",
+   "value": 0.3,
+   "unit": "USD billions (up to)",
+   "period": "FY2027",
+   "kind": "measured (proposal)",
+   "sources": [
+    "https://www.aip.org/fyi/genesis-mission-chief-takes-stock-one-year-in"
+   ],
+   "year": 2026,
+   "confidence": "medium",
+   "note": "Senate appropriators' proposal; not enacted as of Dec 16, 2026."
+  },
+  {
+   "item": "Federal AI R&D (NITRD AI PCA plus AI crosscut)",
+   "value": {
+    "FY2024_actual": 3.911,
+    "FY2025_est": 4.191,
+    "FY2026_request": 2.823
+   },
+   "unit": "USD billions",
+   "period": "FY2024-FY2026",
+   "kind": "measured",
+   "sources": [
+    "https://www.nitrd.gov/pubs/FY26-NITRD-Budget-Supplement.pdf"
+   ],
+   "year": 2025,
+   "confidence": "high",
+   "note": "All AI R&D, not AI-for-science only. FY2026 is the request; enacted figure not checked."
+  }
+ ],
+ "compute_price_trend": [
+  {
+   "item": "AI chip performance per dollar growth (Epoch AI)",
+   "value": 0.49,
+   "unit": "fraction per year",
+   "period": "chips bought per quarter, through 2026",
+   "kind": "measured (trend fit)",
+   "sources": [
+    "https://epoch.ai/data-insights/chip-performance-per-dollar"
+   ],
+   "year": 2026,
+   "confidence": "high",
+   "note": "90% CI 36-66%/yr; doubling about 1.7 years; GB300 about 200x P100 performance at 5.5x price."
+  },
+  {
+   "item": "Implied decline in price per unit of AI compute",
+   "value": [
+    0.26,
+    0.4
+   ],
+   "unit": "fraction per year",
+   "period": "derived",
+   "kind": "modeled (derived from measured trend)",
+   "sources": [
+    "https://epoch.ai/data-insights/chip-performance-per-dollar"
+   ],
+   "year": 2026,
+   "confidence": "medium",
+   "note": "Central 1 - 1/1.49 = 33%/yr; range from the 90% CI. Hardware only; excludes energy, networking and data-center shell."
+  },
+  {
+   "item": "GPU FLOP/s per dollar doubling time (Epoch AI, 2022)",
+   "value": {
+    "all_gpus_years": 2.46,
+    "ml_gpus_years": 2.07
+   },
+   "unit": "years",
+   "period": "2006-2021 sample",
+   "kind": "measured (trend fit)",
+   "sources": [
+    "https://epoch.ai/blog/trends-in-gpu-price-performance"
+   ],
+   "year": 2022,
+   "confidence": "high",
+   "note": "Implies about 32%/yr (all GPUs) and 40%/yr (ML GPUs) improvement; older, slower series than the 2026 insight."
+  }
+ ],
+ "redirect_arithmetic": {
+  "kind": "modeled",
+  "assumption": "2026 five-company capex of $800-880B/yr; 1%, 5%, 10% redirected toward frontier science.",
+  "usd_billions_per_year": {
+   "1pct": [
+    8,
+    9
+   ],
+   "5pct": [
+    40,
+    44
+   ],
+   "10pct": [
+    80,
+    88
+   ]
+  },
+  "note": "Even 1% (~$8B/yr) exceeds the entire FY2025 federal AI R&D crosscut ($4.2B) and is 25x the FY2027 Senate Genesis mark."
+ }
+}

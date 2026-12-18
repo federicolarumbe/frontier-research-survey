@@ -1,0 +1,1622 @@
+[
+ {
+  "id": "P01",
+  "name": "Quantum gravity (including the black hole information problem)",
+  "statement": "Find a consistent, experimentally supported quantum theory of gravity that also explains how information escapes black holes.",
+  "status": {
+   "state": "open",
+   "detail": "No accepted theory or experimental signal. In Nov 2026 a Stanford physicist posted a light-cone (null-cone) quantization proposal built with OpenAI's GPT-6 Astra (reported ~400M tokens); physicists call it an interesting proposal, not a solution. Feb 2026 OpenAI-assisted amplitude results (gluons, extended to gravitons) are partial technical progress.",
+   "date_checked": "2026-12-16",
+   "sources": [
+    "https://thequantuminsider.com/2026/11/26/stanford-physicist-uses-ai-to-tackle-quantum-gravity-problem/",
+    "https://abit.ee/en/artificial-intelligence/quantum-gravity-gpt-6-astra-openai-stanford-arxiv-light-cone-black-hole-entropy-ai-in-science-en",
+    "https://openai.com/index/new-result-theoretical-physics/",
+    "https://www.math.columbia.edu/~woit/wordpress/?p=15362"
+   ]
+  },
+  "bottleneck": "Theory, Experiment",
+  "year_posed": 1930,
+  "key_us_groups": [
+   {
+    "name": "Institute for Advanced Study",
+    "type": "nonprofit institute",
+    "role": "string theory, holography"
+   },
+   {
+    "name": "Stanford Institute for Theoretical Physics",
+    "type": "university",
+    "role": "holography, black hole information; GPT-6 Astra proposal"
+   },
+   {
+    "name": "Kavli Institute for Theoretical Physics (UC Santa Barbara)",
+    "type": "university",
+    "role": "NSF-funded programs on quantum gravity"
+   },
+   {
+    "name": "Harvard, Princeton, Caltech, MIT, Berkeley theory groups",
+    "type": "university",
+    "role": "string theory, amplitudes, quantum information and gravity"
+   },
+   {
+    "name": "Simons Foundation collaborations",
+    "type": "nonprofit institute",
+    "role": "funds bootstrap, celestial holography and quantum-gravity groups"
+   },
+   {
+    "name": "OpenAI for Science",
+    "type": "corporate/AI lab",
+    "role": "AI-assisted theory results in 2026"
+   },
+   {
+    "name": "DOE HEP Theory and QuantISED",
+    "type": "federal program",
+    "role": "theory grants, quantum-information-for-gravity"
+   }
+  ],
+  "annual_us_spend_musd": {
+   "federal": [
+    30,
+    70
+   ],
+   "corporate": [
+    1,
+    10
+   ],
+   "philanthropic": [
+    15,
+    40
+   ],
+   "ai_lab_compute": [
+    1,
+    10
+   ],
+   "total": [
+    47,
+    130
+   ],
+   "year": 2026,
+   "kind": "mixed",
+   "confidence": "low",
+   "method": "Share of DOE HEP Theoretical and Interdisciplinary Physics ($44.0M FY26 enacted, measured) plus estimated NSF Physics theory/gravity and HEP QIS share; foundation share modeled from Simons/IAS/KITP scale.",
+   "sources": [
+    "https://science.osti.gov/-/media/budget/pdf/sc-budget-request-to-congress/2027/FY-2027-Request-Narrative---HEP.pdf",
+    "https://physicstoday.aip.org/news/the-shrinking-nsf-support-for-the-physical-sciences",
+    "https://www.simonsfoundation.org/2026/08/06/simons-foundation-funds-12-targeted-math-and-physics-research-groups/"
+   ]
+  },
+  "us_fte_researchers": {
+   "range": [
+    800,
+    1800
+   ],
+   "confidence": "low",
+   "method": "Faculty, postdocs and students in US hep-th/gr-qc groups, estimated from department sizes; overlaps P02, P08."
+  },
+  "output_signal": {
+   "papers_per_year": [
+    4000,
+    7000
+   ],
+   "source": "OpenAlex API was blocked from this environment; worldwide estimate from field size, low confidence"
+  },
+  "cost_to_solve_busd": {
+   "low": 1.0,
+   "central": 5.0,
+   "high": 50.0,
+   "reference_class": "Theory-limited; experimental tests (tabletop gravity-mediated entanglement) at NIF-to-LIGO scale ($0.5-1.5B)",
+   "bottom_up": "1,500 FTE x 20 yr x $250k = $7.5B plus $0.5-2B tabletop and gravitational-wave probes",
+   "assumptions": "No Planck-scale accelerator possible; solution means a theory with at least one confirmed new prediction, which may never be testable."
+  },
+  "p_solve": {
+   "by2035_current": 0.03,
+   "by2050_current": 0.1,
+   "by2035_focused": 0.05,
+   "by2050_focused": 0.15,
+   "focused_means": "Tier 3, $10B over 10 years, unless stated",
+   "basis": "~75,000 researcher-years since 1960s without consensus; money is not the binding constraint, tests are."
+  },
+  "value_if_solved": {
+   "usd_billions": [
+    5,
+    30,
+    500
+   ],
+   "metric": "option value (lower bound); willingness to pay ~ $50-130M/yr x decades",
+   "qualitative_only": true,
+   "basis": "No direct market; analogy to general relativity's eventual role in GPS; measured US spend in this record."
+  },
+  "ai_tractability": {
+   "score_0_5": 2,
+   "checkable_automatically": 1,
+   "data_available": 2,
+   "robotic_labs_possible": 0,
+   "instrument_free": 3,
+   "tau_0_1": 0.5,
+   "note": "AI already produces consistent calculations (amplitudes, holography), but whether a theory is right cannot be checked without experiment."
+  },
+  "core_model_params": {
+   "difficulty_researcher_years": {
+    "median": 50000,
+    "p10": 5000,
+    "p90": 500000
+   },
+   "experiment_ceiling_note": "Planck-scale effects are out of reach; tabletop entanglement-via-gravity tests and gravitational-wave ringdowns are slow, rare tests.",
+   "max_speedup_from_ai": 5.0
+  },
+  "dependencies": {
+   "upstream": [
+    {
+     "id": "M04",
+     "weight": 0.05,
+     "mechanism": "rigorous quantum field theory methods"
+    },
+    {
+     "id": "G07",
+     "weight": 0.05,
+     "mechanism": "quantum simulation of holographic models"
+    }
+   ],
+   "downstream": [
+    {
+     "id": "P02",
+     "weight": 0.4,
+     "mechanism": "vacuum energy is set by the UV theory"
+    },
+    {
+     "id": "P05",
+     "weight": 0.15,
+     "mechanism": "some collapse and decoherence ideas tie to gravity"
+    },
+    {
+     "id": "P08",
+     "weight": 0.1,
+     "mechanism": "string compactifications constrain BSM physics"
+    }
+   ]
+  },
+  "program_design": {
+   "best_tier": 1,
+   "org_model": "AI-lab/university alliance",
+   "anchor_groups": [
+    "IAS",
+    "Stanford SITP",
+    "KITP",
+    "Simons Foundation",
+    "OpenAI/Anthropic/Google DeepMind science teams"
+   ],
+   "why": "Cheap, theory-bound field; extra money helps mainly through AI-assisted calculation and a few tabletop gravity experiments."
+  },
+  "profile": "Quantum gravity is the search for one theory that combines quantum mechanics with Einstein's general relativity. Its sharpest test case is the black hole information problem: whether information that falls into a black hole is truly lost. String theory and holography (the idea that a region's gravity is encoded on its boundary) have produced major insights, including the 2019-2020 'island' calculations showing how information can come out, but no full theory makes a confirmed new prediction. As of December 2026 the problem is open. In November 2026 a Stanford physicist posted a quantization proposal built with OpenAI's GPT-6 Astra; physicists see it as an interesting framework, not a solution. Earlier in 2026, AI-assisted calculations of scattering amplitudes, extended to gravitons, counted as genuine technical progress. US work is concentrated at the Institute for Advanced Study (IAS), Stanford, the Kavli Institute for Theoretical Physics (KITP), Harvard, Princeton, Caltech and Berkeley. It is funded by the Department of Energy (DOE) Office of High Energy Physics (HEP) theory program ($44M in fiscal year 2026 for all HEP theory and interdisciplinary physics), the National Science Foundation (NSF) Physics division, and the Simons Foundation. We estimate total US spend at $50-130M a year. A focused effort would be cheap: a Tier 1 alliance between AI labs and university theory groups, plus a few tabletop experiments that test whether gravity can entangle masses. AI can do much of the calculation, so the theory work is very tractable, but nothing can check a theory of the Planck scale except nature. That keeps the useful speedup near five times.",
+  "gaps": "No award-level classification of NSF and DOE theory grants; publication counts not measured (OpenAlex blocked); details of the GPT-6 Astra paper read only from secondary headlines."
+ },
+ {
+  "id": "P02",
+  "name": "Cosmological constant problem",
+  "statement": "Explain why the vacuum energy of the universe is about 120 orders of magnitude smaller than quantum field theory naively predicts, yet not zero.",
+  "status": {
+   "state": "open",
+   "detail": "No accepted mechanism; anthropic landscape arguments remain contested. Possible evolution of dark energy (DESI 2025) reopens dynamical alternatives but does not solve the fine-tuning.",
+   "date_checked": "2026-12-16",
+   "sources": [
+    "https://arxiv.org/html/2512.10585v2",
+    "https://arxiv.org/abs/2602.05368"
+   ]
+  },
+  "bottleneck": "Theory",
+  "year_posed": 1967,
+  "key_us_groups": [
+   {
+    "name": "Stanford, Harvard, Princeton, UC Berkeley theory groups",
+    "type": "university",
+    "role": "landscape, swampland and relaxation models"
+   },
+   {
+    "name": "Institute for Advanced Study",
+    "type": "nonprofit institute",
+    "role": "vacuum energy and holography"
+   },
+   {
+    "name": "Perimeter-linked US collaborators and KITP",
+    "type": "university",
+    "role": "workshops and programs"
+   },
+   {
+    "name": "DOE HEP Theory",
+    "type": "federal program",
+    "role": "theory grants"
+   }
+  ],
+  "annual_us_spend_musd": {
+   "federal": [
+    3,
+    12
+   ],
+   "corporate": [
+    0,
+    1
+   ],
+   "philanthropic": [
+    1,
+    5
+   ],
+   "ai_lab_compute": [
+    0,
+    2
+   ],
+   "total": [
+    4,
+    20
+   ],
+   "year": 2026,
+   "kind": "modeled",
+   "confidence": "low",
+   "method": "Assumed 5-15% of US quantum-gravity and cosmology theory effort, scaled from DOE HEP theory ($44.0M FY26) and NSF Physics theory.",
+   "sources": [
+    "https://science.osti.gov/-/media/budget/pdf/sc-budget-request-to-congress/2027/FY-2027-Request-Narrative---HEP.pdf"
+   ]
+  },
+  "us_fte_researchers": {
+   "range": [
+    80,
+    300
+   ],
+   "confidence": "low",
+   "method": "Theorists who publish on the problem at least part time; overlaps P01 and P04."
+  },
+  "output_signal": {
+   "papers_per_year": [
+    300,
+    800
+   ],
+   "source": "OpenAlex API was blocked from this environment; worldwide estimate from field size, low confidence"
+  },
+  "cost_to_solve_busd": {
+   "low": 0.2,
+   "central": 2.0,
+   "high": 20.0,
+   "reference_class": "Pure theory problem, comparable to a major math conjecture plus the cosmology surveys already funded under P04",
+   "bottom_up": "300 FTE x 30 yr x $250k = $2.3B",
+   "assumptions": "Requires either a quantum gravity insight (P01) or an observational surprise; no dedicated facility."
+  },
+  "p_solve": {
+   "by2035_current": 0.03,
+   "by2050_current": 0.08,
+   "by2035_focused": 0.04,
+   "by2050_focused": 0.12,
+   "focused_means": "Tier 3, $10B over 10 years, unless stated",
+   "basis": "Resisted Weinberg-era (1989) and later efforts for 35+ years; may have no dynamical answer."
+  },
+  "value_if_solved": {
+   "usd_billions": [
+    2,
+    10,
+    200
+   ],
+   "metric": "option value (lower bound)",
+   "qualitative_only": true,
+   "basis": "Knowledge problem with no market; spend-based willingness to pay is small (<$20M/yr)."
+  },
+  "ai_tractability": {
+   "score_0_5": 3,
+   "checkable_automatically": 2,
+   "data_available": 3,
+   "robotic_labs_possible": 0,
+   "instrument_free": 4,
+   "tau_0_1": 0.6,
+   "note": "Model building and consistency checks are AI-friendly; deciding if a mechanism is right needs cosmology data from P04 surveys."
+  },
+  "core_model_params": {
+   "difficulty_researcher_years": {
+    "median": 30000,
+    "p10": 3000,
+    "p90": 300000
+   },
+   "experiment_ceiling_note": "Tests ride on dark-energy surveys (DESI, Rubin, Roman) whose data arrive on fixed multi-year schedules.",
+   "max_speedup_from_ai": 8.0
+  },
+  "dependencies": {
+   "upstream": [
+    {
+     "id": "P01",
+     "weight": 0.4,
+     "mechanism": "UV completion fixes vacuum energy"
+    },
+    {
+     "id": "P04",
+     "weight": 0.25,
+     "mechanism": "measured time-dependence of dark energy narrows models"
+    }
+   ],
+   "downstream": [
+    {
+     "id": "P04",
+     "weight": 0.3,
+     "mechanism": "a mechanism would predict dark energy behavior"
+    },
+    {
+     "id": "P08",
+     "weight": 0.1,
+     "mechanism": "shares naturalness/fine-tuning logic with the hierarchy problem"
+    }
+   ]
+  },
+  "program_design": {
+   "best_tier": 1,
+   "org_model": "prize",
+   "anchor_groups": [
+    "IAS",
+    "Stanford SITP",
+    "KITP"
+   ],
+   "why": "Pure theory; a prize plus AI-assisted model search costs little, and larger money has nowhere useful to go."
+  },
+  "profile": "The cosmological constant problem asks why empty space carries so little energy. Quantum field theory suggests that the vacuum should have an energy density about 10^120 times larger than the value inferred from the accelerating expansion of the universe. Either something cancels almost all of it, or our universe is one of many with different values and we live in a rare one that allows galaxies, which is the anthropic 'landscape' view. The problem remained open as of December 2026. Results from the Dark Energy Spectroscopic Instrument (DESI) since 2025 hint that dark energy may change over time. That would favor dynamical fields over a pure constant, but it would not explain why the overall scale is so small. US work is spread thinly across theory groups at Stanford, Harvard, Princeton, Berkeley, the Institute for Advanced Study and the Kavli Institute for Theoretical Physics. No program targets it directly. We model the spend as a 5-15% slice of US quantum gravity and cosmology theory, about $4-20M a year, from the Department of Energy (DOE) High Energy Physics theory budget, National Science Foundation (NSF) Physics and foundations. Large budgets cannot buy a solution. The best design is a prize plus support for AI-assisted model building, linked to the dark energy surveys. AI can search model space and check consistency well. The binding constraints are conceptual: an idea may need a quantum gravity breakthrough (P01) first, and confirmation must wait for survey data released on fixed schedules.",
+  "gaps": "No direct spend line exists; all numbers are allocation assumptions. Paper counts not measured."
+ },
+ {
+  "id": "P03",
+  "name": "Nature of dark matter",
+  "statement": "Identify what makes up the ~85% of matter that does not emit light, by detecting its particle (or other) nature in the lab or sky.",
+  "status": {
+   "state": "open",
+   "detail": "No detection. LZ (Dec 2025, 417 live days) set world-leading WIMP limits and saw solar boron-8 neutrinos at 4.5 sigma, so the neutrino 'fog' is now reached. DOE paused the next-generation (G3) xenon project in 2026; axion searches continue.",
+   "date_checked": "2026-12-16",
+   "sources": [
+    "https://newscenter.lbl.gov/2025/12/08/lz-sets-a-worlds-best-in-the-hunt-for-galactic-dark-matter/",
+    "https://indico.global/event/17941/contributions/154015/attachments/70417/136739/HEP%20to%20DPF%20-%20052126v2.pdf"
+   ]
+  },
+  "bottleneck": "Experiment",
+  "year_posed": 1933,
+  "key_us_groups": [
+   {
+    "name": "LUX-ZEPLIN (LZ), led by Lawrence Berkeley National Laboratory at SURF",
+    "type": "national lab/FFRDC",
+    "role": "flagship xenon WIMP search, runs to 2028"
+   },
+   {
+    "name": "SLAC / SuperCDMS SNOLAB",
+    "type": "national lab/FFRDC",
+    "role": "low-mass dark matter"
+   },
+   {
+    "name": "ADMX (University of Washington, Fermilab, LLNL)",
+    "type": "university",
+    "role": "axion haloscope"
+   },
+   {
+    "name": "Fermilab and DOE QuantISED",
+    "type": "national lab/FFRDC",
+    "role": "quantum-sensor dark matter searches"
+   },
+   {
+    "name": "Heising-Simons, Simons and Moore foundations",
+    "type": "nonprofit institute",
+    "role": "tabletop and axion experiments"
+   },
+   {
+    "name": "NASA Astrophysics (Fermi, Roman)",
+    "type": "federal program",
+    "role": "indirect and astrophysical probes"
+   },
+   {
+    "name": "Rubin Observatory (NSF-DOE)",
+    "type": "federal program",
+    "role": "small-scale structure, dark matter halos"
+   }
+  ],
+  "annual_us_spend_musd": {
+   "federal": [
+    120,
+    260
+   ],
+   "corporate": [
+    0,
+    2
+   ],
+   "philanthropic": [
+    10,
+    30
+   ],
+   "ai_lab_compute": [
+    0,
+    2
+   ],
+   "total": [
+    130,
+    290
+   ],
+   "year": 2026,
+   "kind": "mixed",
+   "confidence": "low",
+   "method": "DOE HEP Cosmic Frontier ($95.6M FY26 enacted, incl. $52.5M facility ops for LZ, SuperCDMS, DESI, Rubin camera) dark-matter share plus QIS sensor searches, NSF Physics particle astrophysics share, NASA astrophysics share and foundation tabletop grants (modeled).",
+   "sources": [
+    "https://science.osti.gov/-/media/budget/pdf/sc-budget-request-to-congress/2027/FY-2027-Request-Narrative---HEP.pdf",
+    "https://indico.global/event/17941/contributions/154015/attachments/70417/136739/HEP%20to%20DPF%20-%20052126v2.pdf",
+    "https://www.simonsfoundation.org/2023/12/11/together-math-and-science-foundations-fund-tabletop-physics-that-could-transform-our-understanding-of-the-universe/"
+   ]
+  },
+  "us_fte_researchers": {
+   "range": [
+    1500,
+    3000
+   ],
+   "confidence": "low",
+   "method": "US members of LZ, SuperCDMS, ADMX, axion/small experiments, plus theorists and astrophysicists; estimated."
+  },
+  "output_signal": {
+   "papers_per_year": [
+    8000,
+    12000
+   ],
+   "source": "OpenAlex API was blocked from this environment; worldwide estimate from field size, low confidence"
+  },
+  "cost_to_solve_busd": {
+   "low": 2.0,
+   "central": 8.0,
+   "high": 30.0,
+   "reference_class": "LZ (~$0.1-0.2B), a G3/XLZD xenon detector (~$1-1.5B, international), P5 small-project portfolio; unknown candidate mass means many parallel searches",
+   "bottom_up": "2,500 FTE x 15 yr x $250k = $9B incl. ~$2-3B of detectors and underground space",
+   "assumptions": "Solved means detection plus identification; if dark matter interacts only gravitationally, no budget suffices."
+  },
+  "p_solve": {
+   "by2035_current": 0.12,
+   "by2050_current": 0.3,
+   "by2035_focused": 0.2,
+   "by2050_focused": 0.42,
+   "focused_means": "Tier 3, $10B over 10 years, unless stated",
+   "basis": "WIMP parameter space nearly exhausted to the neutrino fog; axion and light dark matter searches are scaling with quantum sensors."
+  },
+  "value_if_solved": {
+   "usd_billions": [
+    5,
+    20,
+    200
+   ],
+   "metric": "option value (lower bound); willingness to pay ~ $130-290M/yr",
+   "qualitative_only": true,
+   "basis": "Discovery value is knowledge; spinoffs are in quantum sensing and low-background detectors."
+  },
+  "ai_tractability": {
+   "score_0_5": 1,
+   "checkable_automatically": 2,
+   "data_available": 2,
+   "robotic_labs_possible": 1,
+   "instrument_free": 0,
+   "tau_0_1": 0.2,
+   "note": "AI helps analysis and sensor design; detection needs years of underground exposure."
+  },
+  "core_model_params": {
+   "difficulty_researcher_years": {
+    "median": 40000,
+    "p10": 5000,
+    "p90": 300000
+   },
+   "experiment_ceiling_note": "Exposure time underground, detector construction (5-10 yr) and backgrounds cannot be compressed by compute.",
+   "max_speedup_from_ai": 1.5
+  },
+  "dependencies": {
+   "upstream": [
+    {
+     "id": "P08",
+     "weight": 0.3,
+     "mechanism": "a BSM theory (axion, supersymmetry) predicts where to look"
+    },
+    {
+     "id": "G07",
+     "weight": 0.05,
+     "mechanism": "quantum sensors for axion searches"
+    }
+   ],
+   "downstream": [
+    {
+     "id": "P08",
+     "weight": 0.3,
+     "mechanism": "the particle reveals physics beyond the Standard Model"
+    },
+    {
+     "id": "P04",
+     "weight": 0.05,
+     "mechanism": "better cosmological model fits"
+    }
+   ]
+  },
+  "program_design": {
+   "best_tier": 2,
+   "org_model": "national initiative",
+   "anchor_groups": [
+    "LBNL",
+    "SLAC",
+    "Fermilab",
+    "SURF",
+    "University of Washington (ADMX)",
+    "Heising-Simons Foundation"
+   ],
+   "why": "Many cheap parallel searches across mass ranges beat one big detector now that DOE paused G3."
+  },
+  "profile": "About 85% of the matter in the universe is dark matter. It holds galaxies together but has never been seen except through its gravity. Candidates span more than 50 orders of magnitude in mass, from ultralight axions to weakly interacting massive particles (WIMPs) to primordial black holes. As of December 2026 dark matter remains undetected. In December 2025, the LUX-ZEPLIN (LZ) experiment, led by Lawrence Berkeley National Laboratory and run at the Sanford Underground Research Facility (SURF) in South Dakota, reported world-leading WIMP limits and saw solar neutrinos. That means detectors are reaching the 'neutrino fog', where solar neutrinos start to mimic a signal. In 2026 the Department of Energy (DOE) paused its next-generation (G3) xenon detector, and DOE and the National Science Foundation (NSF) had already ended the CMB-S4 cosmic microwave background project in 2025. DOE High Energy Physics' Cosmic Frontier received $95.6M in fiscal year 2026, down from $108.4M, and the 2027 request cuts it to $74.8M. Adding NSF, NASA and foundations such as Heising-Simons, US spend is roughly $130-290M a year. A focused effort would fund a portfolio of small, fast experiments using quantum sensors, axion cavities and low-threshold detectors, together with a G3 xenon stake. A Tier 2 national program would suffice. AI speeds analysis and detector design. It cannot shorten exposure underground, so the gain is limited to about 1.5 times.",
+  "gaps": "No line-item split of dark matter versus other Cosmic Frontier spend; NSF Physics and NASA shares assumed; G3/XLZD cost not verified this pass."
+ },
+ {
+  "id": "P04",
+  "name": "Nature of dark energy",
+  "statement": "Determine whether cosmic acceleration is a cosmological constant, an evolving field or modified gravity, and measure its equation of state precisely.",
+  "status": {
+   "state": "partial progress",
+   "detail": "DESI DR2 (2025) plus CMB and supernovae prefer evolving dark energy at ~2.8-4.2 sigma depending on the supernova sample; 2026 reviews find the evidence sensitive to supernova calibration and not yet robust. Rubin LSST began in mid-2026.",
+   "date_checked": "2026-12-16",
+   "sources": [
+    "https://arxiv.org/abs/2602.05368",
+    "https://arxiv.org/html/2512.10585v2",
+    "https://rubinobservatory.org/news/action-rubin-lsst-begins"
+   ]
+  },
+  "bottleneck": "Observation",
+  "year_posed": 1998,
+  "key_us_groups": [
+   {
+    "name": "DESI (Lawrence Berkeley National Laboratory, Kitt Peak)",
+    "type": "national lab/FFRDC",
+    "role": "spectroscopic BAO survey"
+   },
+   {
+    "name": "Vera C. Rubin Observatory (NSF NOIRLab, SLAC)",
+    "type": "federal program",
+    "role": "LSST imaging survey, began 2026"
+   },
+   {
+    "name": "NASA Nancy Grace Roman Space Telescope (Goddard, JPL)",
+    "type": "federal program",
+    "role": "weak lensing and supernova survey"
+   },
+   {
+    "name": "Dark Energy Survey / Fermilab",
+    "type": "national lab/FFRDC",
+    "role": "supernova and lensing analyses"
+   },
+   {
+    "name": "Univ. of Chicago, Berkeley, Stanford KIPAC",
+    "type": "university",
+    "role": "analysis and theory"
+   }
+  ],
+  "annual_us_spend_musd": {
+   "federal": [
+    200,
+    450
+   ],
+   "corporate": [
+    0,
+    1
+   ],
+   "philanthropic": [
+    5,
+    20
+   ],
+   "ai_lab_compute": [
+    0,
+    2
+   ],
+   "total": [
+    205,
+    470
+   ],
+   "year": 2026,
+   "kind": "mixed",
+   "confidence": "low",
+   "method": "Dark-energy share of DOE Cosmic Frontier ($95.6M FY26) plus Rubin operations share and NASA Astrophysics ($1,595M FY26 enacted) share for Roman; allocation modeled.",
+   "sources": [
+    "https://science.osti.gov/-/media/budget/pdf/sc-budget-request-to-congress/2027/FY-2027-Request-Narrative---HEP.pdf",
+    "https://aas.org/posts/news/2026/05/house-fy27-cjs-report-nasa-nsf-and-doe-details"
+   ]
+  },
+  "us_fte_researchers": {
+   "range": [
+    1000,
+    2000
+   ],
+   "confidence": "low",
+   "method": "US members of DESI, Rubin DESC, Roman science teams; estimated."
+  },
+  "output_signal": {
+   "papers_per_year": [
+    2000,
+    4000
+   ],
+   "source": "OpenAlex API was blocked from this environment; worldwide estimate from field size, low confidence"
+  },
+  "cost_to_solve_busd": {
+   "low": 2.0,
+   "central": 6.0,
+   "high": 20.0,
+   "reference_class": "DESI (~$0.1B), Rubin (~$0.7B build), Roman (~$4B lifecycle), a Stage-5 spectroscopic survey ($1-2B)",
+   "bottom_up": "1,500 FTE x 10 yr x $250k = $3.8B plus one Stage-5 survey",
+   "assumptions": "Solved means establishing w(z) to 5 sigma and identifying the physical model; deciding constant-vs-evolving is likely by ~2035 on current path."
+  },
+  "p_solve": {
+   "by2035_current": 0.15,
+   "by2050_current": 0.3,
+   "by2035_focused": 0.2,
+   "by2050_focused": 0.4,
+   "focused_means": "Tier 3, $10B over 10 years, unless stated",
+   "basis": "Measurement half is on track (~60% chance of 5-sigma answer on evolution by 2035); physical explanation is much harder."
+  },
+  "value_if_solved": {
+   "usd_billions": [
+    5,
+    20,
+    200
+   ],
+   "metric": "option value (lower bound); willingness to pay ~ $200-470M/yr",
+   "qualitative_only": true,
+   "basis": "Knowledge problem; value from implications for fundamental physics."
+  },
+  "ai_tractability": {
+   "score_0_5": 2,
+   "checkable_automatically": 3,
+   "data_available": 3,
+   "robotic_labs_possible": 0,
+   "instrument_free": 1,
+   "tau_0_1": 0.3,
+   "note": "AI improves photometric redshifts, systematics control and simulation-based inference; survey cadence fixes the data rate."
+  },
+  "core_model_params": {
+   "difficulty_researcher_years": {
+    "median": 30000,
+    "p10": 5000,
+    "p90": 200000
+   },
+   "experiment_ceiling_note": "Survey duration (Rubin 10 yr, Roman ~5 yr) and supernova calibration systematics set the pace.",
+   "max_speedup_from_ai": 2.0
+  },
+  "dependencies": {
+   "upstream": [
+    {
+     "id": "P02",
+     "weight": 0.3,
+     "mechanism": "a vacuum energy mechanism predicts dark energy"
+    }
+   ],
+   "downstream": [
+    {
+     "id": "P02",
+     "weight": 0.25,
+     "mechanism": "measured evolution narrows explanations"
+    },
+    {
+     "id": "P01",
+     "weight": 0.05,
+     "mechanism": "constraints on gravity at cosmic scales"
+    }
+   ]
+  },
+  "program_design": {
+   "best_tier": 2,
+   "org_model": "national initiative",
+   "anchor_groups": [
+    "LBNL (DESI)",
+    "SLAC and NOIRLab (Rubin)",
+    "NASA Goddard (Roman)",
+    "Fermilab"
+   ],
+   "why": "Next step is a Stage-5 spectroscopic survey plus funded Rubin/Roman analysis teams."
+  },
+  "profile": "Dark energy is the name for whatever is making the expansion of the universe speed up. It makes up about 70% of the universe's energy. The simplest explanation is Einstein's cosmological constant. Since 2025, though, the Dark Energy Spectroscopic Instrument (DESI), led by Lawrence Berkeley National Laboratory, has combined its baryon acoustic oscillation (BAO) maps with cosmic microwave background (CMB) and supernova data. The combination prefers dark energy that weakens over time, at roughly 3-4 standard deviations depending on the supernova sample. Reviews in 2026 judge the hint sensitive to supernova calibration and not yet robust. As of December 2026 there is partial progress. The Vera C. Rubin Observatory began its 10-year Legacy Survey of Space and Time (LSST) in mid-2026, and NASA's Roman Space Telescope is the next major input. US funding comes from Department of Energy (DOE) High Energy Physics, the National Science Foundation (NSF) and NASA Astrophysics. NASA Astrophysics received $1.595B in fiscal year 2026, but the fiscal 2027 request proposed $552M; the House rejected most of that cut. The DOE Cosmic Frontier line fell 12% in 2026. We estimate that $205-470M a year goes to dark energy. A focused effort would fund a fifth-generation (Stage-5) spectroscopic survey and well-staffed analysis teams. AI already helps with redshift estimation, systematics and simulation-based inference. The pace, however, is set by telescope survey time, so the plausible speedup is about two times.",
+  "gaps": "Roman launch status and Rubin operating cost not verified this pass; allocation of NASA and Rubin budgets to dark energy is assumed."
+ },
+ {
+  "id": "P05",
+  "name": "Quantum measurement problem",
+  "statement": "Explain why quantum measurements yield single definite outcomes, by settling between interpretations or finding experimental deviations from unitary quantum mechanics.",
+  "status": {
+   "state": "open",
+   "detail": "No consensus among interpretations (many-worlds, Bohmian, collapse, QBism). Objective-collapse models are increasingly constrained by underground and optomechanical tests; no deviation seen.",
+   "date_checked": "2026-12-16",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Foundational_Questions_Institute"
+   ]
+  },
+  "bottleneck": "Theory, Conceptual",
+  "year_posed": 1932,
+  "key_us_groups": [
+   {
+    "name": "Foundational Questions Institute (FQxI)",
+    "type": "nonprofit institute",
+    "role": "grants on foundations"
+   },
+   {
+    "name": "John Templeton Foundation",
+    "type": "nonprofit institute",
+    "role": "main philanthropic funder"
+   },
+   {
+    "name": "Chapman University Institute for Quantum Studies",
+    "type": "university",
+    "role": "foundations research"
+   },
+   {
+    "name": "Caltech, UC Santa Barbara, JILA/NIST optomechanics groups",
+    "type": "university",
+    "role": "macroscopic superposition tests"
+   },
+   {
+    "name": "NSF Physics QIS and atomic programs",
+    "type": "federal program",
+    "role": "indirect support"
+   }
+  ],
+  "annual_us_spend_musd": {
+   "federal": [
+    1,
+    6
+   ],
+   "corporate": [
+    0,
+    2
+   ],
+   "philanthropic": [
+    3,
+    15
+   ],
+   "ai_lab_compute": [
+    0,
+    1
+   ],
+   "total": [
+    4,
+    24
+   ],
+   "year": 2026,
+   "kind": "modeled",
+   "confidence": "low",
+   "method": "Foundation grant scale (Templeton, FQxI) plus small NSF share for macroscopic-superposition tests; no budget line exists.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Foundational_Questions_Institute",
+    "https://www.templeton.org/funding-areas/mathematical-physical-sciences"
+   ]
+  },
+  "us_fte_researchers": {
+   "range": [
+    50,
+    200
+   ],
+   "confidence": "low",
+   "method": "Researchers publishing on foundations or collapse tests; estimated."
+  },
+  "output_signal": {
+   "papers_per_year": [
+    300,
+    800
+   ],
+   "source": "OpenAlex API was blocked from this environment; worldwide estimate from field size, low confidence"
+  },
+  "cost_to_solve_busd": {
+   "low": 0.1,
+   "central": 0.5,
+   "high": 5.0,
+   "reference_class": "Tabletop-to-space macroscopic superposition experiments (MAQRO-class concept ~$0.5-1B)",
+   "bottom_up": "150 FTE x 20 yr x $250k = $0.75B plus $0.2-2B experiments",
+   "assumptions": "Solved means either an experimental collapse signal or broad acceptance of one interpretation; the latter may never happen."
+  },
+  "p_solve": {
+   "by2035_current": 0.03,
+   "by2050_current": 0.08,
+   "by2035_focused": 0.05,
+   "by2050_focused": 0.12,
+   "focused_means": "Tier 3, $10B over 10 years, unless stated",
+   "basis": "90 years without consensus; experimental tests make slow progress in superposition mass."
+  },
+  "value_if_solved": {
+   "usd_billions": [
+    1,
+    5,
+    100
+   ],
+   "metric": "option value (lower bound)",
+   "qualitative_only": true,
+   "basis": "Knowledge problem; a collapse signal would affect quantum computing limits."
+  },
+  "ai_tractability": {
+   "score_0_5": 2,
+   "checkable_automatically": 1,
+   "data_available": 1,
+   "robotic_labs_possible": 1,
+   "instrument_free": 2,
+   "tau_0_1": 0.4,
+   "note": "AI can sharpen theory and design experiments; consensus is social and experiments are precision-limited."
+  },
+  "core_model_params": {
+   "difficulty_researcher_years": {
+    "median": 20000,
+    "p10": 2000,
+    "p90": 200000
+   },
+   "experiment_ceiling_note": "Larger superpositions need better isolation and cooling; progress is instrument-bound.",
+   "max_speedup_from_ai": 3.0
+  },
+  "dependencies": {
+   "upstream": [
+    {
+     "id": "P01",
+     "weight": 0.15,
+     "mechanism": "gravity-related collapse ideas"
+    },
+    {
+     "id": "G07",
+     "weight": 0.05,
+     "mechanism": "large coherent systems as tests"
+    }
+   ],
+   "downstream": [
+    {
+     "id": "G07",
+     "weight": 0.03,
+     "mechanism": "any deviation would cap quantum computers"
+    },
+    {
+     "id": "S02",
+     "weight": 0.03,
+     "mechanism": "some consciousness theories invoke measurement"
+    }
+   ]
+  },
+  "program_design": {
+   "best_tier": 1,
+   "org_model": "prize",
+   "anchor_groups": [
+    "FQxI",
+    "Templeton Foundation",
+    "JILA/NIST",
+    "Caltech"
+   ],
+   "why": "Small field; a Tier 1 program of macroscopic superposition tests is the only lever that produces evidence."
+  },
+  "profile": "The quantum measurement problem asks why a measurement yields one definite result even though quantum mechanics describes a superposition of many possible results. Interpretations differ sharply. Many-worlds says every outcome happens, Bohmian mechanics adds hidden particle positions, objective-collapse models change the equations, and QBism treats the wavefunction as an agent's beliefs. Most of these make identical predictions. As of December 2026 the problem is open. Experiments that put ever larger objects into superposition, and underground searches for the faint heating that collapse models predict, keep narrowing collapse models but have seen no deviation. Funding is tiny and mostly philanthropic. The John Templeton Foundation and the Foundational Questions Institute (FQxI) lead, with Chapman University's Institute for Quantum Studies and optomechanics groups at Caltech, UC Santa Barbara and JILA (a joint NIST-University of Colorado institute) doing the experiments. Indirect support comes from National Science Foundation (NSF) quantum programs. We estimate $4-24M a year, with low confidence. A focused Tier 1 effort, meaning a prize or a $100M program of macroscopic-superposition and gravity-entanglement experiments, is the right scale. More money mainly buys tests, not consensus. AI can formalize interpretations, find where they differ in prediction and design experiments, so roughly 40% of the work is AI-tractable. Experiments are bound by precision, though, and agreement among interpretations is partly a matter of taste. A speedup of about three times is plausible.",
+  "gaps": "No measured spend; Templeton grants in this area not totaled; status of specific 2025-2026 collapse-model tests not checked."
+ },
+ {
+  "id": "P06",
+  "name": "Predictive theory of turbulence",
+  "statement": "Develop a predictive theory or closure model of turbulent flow that works across regimes without case-by-case tuning.",
+  "status": {
+   "state": "partial progress",
+   "detail": "No general theory; Navier-Stokes blowup claim (M02, Sep 2026) concerns mathematics, not engineering prediction. AI-learned closure and super-resolution models on exascale machines (ORNL Frontier, 2026) improve accuracy but do not generalize reliably.",
+   "date_checked": "2026-12-16",
+   "sources": [
+    "https://www.olcf.ornl.gov/2026/04/20/tag-teaming-turbulence/"
+   ]
+  },
+  "bottleneck": "Theory, Compute",
+  "year_posed": 1941,
+  "key_us_groups": [
+   {
+    "name": "Stanford Center for Turbulence Research",
+    "type": "university",
+    "role": "DNS/LES and closure modeling"
+   },
+   {
+    "name": "Oak Ridge, Argonne, Sandia, Lawrence Livermore",
+    "type": "national lab/FFRDC",
+    "role": "exascale turbulence and combustion simulation"
+   },
+   {
+    "name": "NASA Langley and Ames",
+    "type": "federal program",
+    "role": "aerospace CFD, turbulence modeling roadmap"
+   },
+   {
+    "name": "AFOSR, ONR, ARO",
+    "type": "federal program",
+    "role": "basic fluid dynamics research"
+   },
+   {
+    "name": "NVIDIA, Google Research, Boeing, GE Aerospace",
+    "type": "corporate/AI lab",
+    "role": "AI surrogates and industrial CFD"
+   },
+   {
+    "name": "Johns Hopkins (turbulence database), Caltech, MIT, Princeton",
+    "type": "university",
+    "role": "data and theory"
+   }
+  ],
+  "annual_us_spend_musd": {
+   "federal": [
+    100,
+    300
+   ],
+   "corporate": [
+    50,
+    300
+   ],
+   "philanthropic": [
+    1,
+    10
+   ],
+   "ai_lab_compute": [
+    5,
+    50
+   ],
+   "total": [
+    160,
+    660
+   ],
+   "year": 2025,
+   "kind": "modeled",
+   "confidence": "low",
+   "method": "Basic turbulence share of NSF CBET fluid dynamics, DoD basic research, DOE ASCR and NASA aeronautics, plus a share of industrial CFD R&D; no line items pulled this pass.",
+   "sources": [
+    "https://www.olcf.ornl.gov/2026/04/20/tag-teaming-turbulence/"
+   ]
+  },
+  "us_fte_researchers": {
+   "range": [
+    2000,
+    5000
+   ],
+   "confidence": "low",
+   "method": "US academics, lab and industry researchers working on turbulence physics and modeling; estimated."
+  },
+  "output_signal": {
+   "papers_per_year": [
+    15000,
+    30000
+   ],
+   "source": "OpenAlex API was blocked from this environment; worldwide estimate from field size, low confidence"
+  },
+  "cost_to_solve_busd": {
+   "low": 1.0,
+   "central": 5.0,
+   "high": 20.0,
+   "reference_class": "DOE Exascale Computing Project (~$1.8B) and decades of NASA CFD roadmap work",
+   "bottom_up": "3,000 FTE x 10 yr x $250k = $7.5B, compute and wind-tunnel validation included",
+   "assumptions": "Solved means general closures accurate to engineering tolerance across regimes, not a closed-form theory."
+  },
+  "p_solve": {
+   "by2035_current": 0.15,
+   "by2050_current": 0.35,
+   "by2035_focused": 0.3,
+   "by2050_focused": 0.55,
+   "focused_means": "Tier 3, $10B over 10 years, unless stated",
+   "basis": "AI closures plus exascale data are improving fast; generalization across regimes is the unsolved part."
+  },
+  "value_if_solved": {
+   "usd_billions": [
+    20,
+    80,
+    300
+   ],
+   "metric": "market size x cost change: aerospace, energy, climate design savings",
+   "qualitative_only": false,
+   "basis": "1-3% better design efficiency on ~$50B/yr US aviation fuel plus faster design cycles; modeled, no single source."
+  },
+  "ai_tractability": {
+   "score_0_5": 4,
+   "checkable_automatically": 4,
+   "data_available": 4,
+   "robotic_labs_possible": 2,
+   "instrument_free": 4,
+   "tau_0_1": 0.7,
+   "note": "Direct numerical simulation provides ground truth, so models can be checked automatically; extreme Reynolds numbers stay out of reach."
+  },
+  "core_model_params": {
+   "difficulty_researcher_years": {
+    "median": 50000,
+    "p10": 10000,
+    "p90": 300000
+   },
+   "experiment_ceiling_note": "Validation at flight Reynolds numbers needs wind tunnels and flight tests; DNS cost grows ~Re^3.",
+   "max_speedup_from_ai": 5.0
+  },
+  "dependencies": {
+   "upstream": [
+    {
+     "id": "M02",
+     "weight": 0.1,
+     "mechanism": "regularity results bound what models must capture"
+    },
+    {
+     "id": "G07",
+     "weight": 0.05,
+     "mechanism": "quantum algorithms for flow simulation"
+    },
+    {
+     "id": "C01",
+     "weight": 0.05,
+     "mechanism": "trustworthy AI surrogates"
+    }
+   ],
+   "downstream": [
+    {
+     "id": "E01",
+     "weight": 0.15,
+     "mechanism": "cloud and boundary-layer parameterizations"
+    },
+    {
+     "id": "E05",
+     "weight": 0.1,
+     "mechanism": "better atmospheric models"
+    },
+    {
+     "id": "G01",
+     "weight": 0.1,
+     "mechanism": "plasma turbulence transport"
+    },
+    {
+     "id": "E08",
+     "weight": 0.1,
+     "mechanism": "propulsion and aerodynamics"
+    },
+    {
+     "id": "E03",
+     "weight": 0.05,
+     "mechanism": "ocean mixing under ice shelves"
+    }
+   ]
+  },
+  "program_design": {
+   "best_tier": 2,
+   "org_model": "ARPA-style",
+   "anchor_groups": [
+    "Stanford CTR",
+    "ORNL/ANL exascale centers",
+    "NASA Langley",
+    "NVIDIA",
+    "Johns Hopkins"
+   ],
+   "why": "Compute-heavy, checkable problem suited to an ARPA program pairing exascale DNS data with AI closures and benchmarks."
+  },
+  "profile": "Turbulence is the chaotic motion of fluids found in jet engines, weather, oceans, blood flow and fusion plasmas. Engineers simulate it with models that average out small eddies, but those models need tuning for each case and fail outside the conditions they were tuned on. A predictive theory would give reliable closures, meaning formulas for the unresolved eddies, that work across regimes. As of December 2026 there is partial progress. A claimed 2026 mathematical result on Navier-Stokes blowup (problem M02) does not give engineering predictions. Machine-learned closures trained on exascale simulations, such as 2026 work on Oak Ridge National Laboratory's Frontier supercomputer, are more accurate but still generalize poorly. US work is broad: Stanford's Center for Turbulence Research, Department of Energy (DOE) labs, NASA Langley and Ames, Air Force, Navy and Army basic research offices, the National Science Foundation (NSF) fluid dynamics program, and companies such as NVIDIA, Boeing and GE Aerospace. We model spend at $160-660M a year with low confidence, because turbulence is spread across many budgets. A focused effort would be a Tier 2 program in the style of the Defense Advanced Research Projects Agency (DARPA). It would build open direct numerical simulation (DNS) datasets, run AI closure benchmarks and test results in validation wind tunnels. This is among the most AI-tractable physics problems, because simulations provide checkable ground truth. Flight-scale validation and the rapidly rising cost of simulation at high Reynolds numbers cap the speedup at about five times. The payoff is practical, in aerospace design, climate models and fusion.",
+  "gaps": "Spend is modeled without NSF/DoD award pulls; value estimate lacks a published source; corporate CFD R&D not sized from filings."
+ },
+ {
+  "id": "P07",
+  "name": "Matter-antimatter asymmetry and neutrino masses",
+  "statement": "Measure neutrino mass ordering, absolute mass and CP violation, find whether neutrinos are their own antiparticles, and explain why the universe has more matter than antimatter.",
+  "status": {
+   "state": "partial progress",
+   "detail": "Masses known to be nonzero (1998) but absolute scale, ordering and CP phase are unmeasured. DUNE far-detector construction began Nov 2026; DOE says the LBNF/DUNE funding profile is >$100M behind plan and the project cannot meet full scope at current cost. No neutrinoless double beta decay seen.",
+   "date_checked": "2026-12-16",
+   "sources": [
+    "https://newscenter.lbl.gov/2026/11/10/construction-begins-on-dune-far-detectors/",
+    "https://indico.global/event/17941/contributions/154015/attachments/70417/136739/HEP%20to%20DPF%20-%20052126v2.pdf",
+    "https://science.osti.gov/-/media/budget/pdf/sc-budget-request-to-congress/2027/FY-2027-Request-Narrative---HEP.pdf"
+   ]
+  },
+  "bottleneck": "Experiment",
+  "year_posed": 1967,
+  "key_us_groups": [
+   {
+    "name": "Fermilab (LBNF/DUNE, PIP-II, NOvA)",
+    "type": "national lab/FFRDC",
+    "role": "host of flagship long-baseline neutrino program"
+   },
+   {
+    "name": "Sanford Underground Research Facility (SURF)",
+    "type": "national lab/FFRDC",
+    "role": "DUNE far site"
+   },
+   {
+    "name": "Brookhaven and Lawrence Berkeley national labs",
+    "type": "national lab/FFRDC",
+    "role": "DUNE detector components"
+   },
+   {
+    "name": "DOE Nuclear Physics: LEGEND-1000, nEXO, CUPID",
+    "type": "federal program",
+    "role": "neutrinoless double beta decay"
+   },
+   {
+    "name": "Univ. of Washington, MIT, Yale, Berkeley",
+    "type": "university",
+    "role": "Project 8 mass, CUORE/CUPID, theory of leptogenesis"
+   }
+  ],
+  "annual_us_spend_musd": {
+   "federal": [
+    600,
+    800
+   ],
+   "corporate": [
+    0,
+    1
+   ],
+   "philanthropic": [
+    1,
+    5
+   ],
+   "ai_lab_compute": [
+    0,
+    1
+   ],
+   "total": [
+    600,
+    805
+   ],
+   "year": 2026,
+   "kind": "mixed",
+   "confidence": "medium",
+   "method": "Measured DOE HEP FY26 enacted: LBNF/DUNE construction $260.0M, PIP-II $114.0M, Intensity Frontier $285.4M (partly non-neutrino, e.g. Mu2e); plus modeled DOE Nuclear Physics double-beta share and NSF.",
+   "sources": [
+    "https://science.osti.gov/-/media/budget/pdf/sc-budget-request-to-congress/2027/FY-2027-Request-Narrative---HEP.pdf",
+    "https://indico.global/event/17941/contributions/154015/attachments/70417/136739/HEP%20to%20DPF%20-%20052126v2.pdf"
+   ]
+  },
+  "us_fte_researchers": {
+   "range": [
+    1500,
+    2500
+   ],
+   "confidence": "low",
+   "method": "US share of DUNE (~1,400 global collaborators), NOvA, double-beta and theory; estimated."
+  },
+  "output_signal": {
+   "papers_per_year": [
+    3000,
+    6000
+   ],
+   "source": "OpenAlex API was blocked from this environment; worldwide estimate from field size, low confidence"
+  },
+  "cost_to_solve_busd": {
+   "low": 5.0,
+   "central": 12.0,
+   "high": 30.0,
+   "reference_class": "LBNF/DUNE Phase I (~$3.3B DOE total project cost, approx.), tonne-scale double-beta experiments ($0.3-0.5B each), DUNE Phase II",
+   "bottom_up": "2,000 FTE x 20 yr x $250k = $10B including detectors and beamline upgrades",
+   "assumptions": "Solved means CP phase and ordering at 5 sigma, Majorana nature settled and leptogenesis made testable; full asymmetry proof may be impossible."
+  },
+  "p_solve": {
+   "by2035_current": 0.05,
+   "by2050_current": 0.2,
+   "by2035_focused": 0.08,
+   "by2050_focused": 0.3,
+   "focused_means": "Tier 3, $10B over 10 years, unless stated",
+   "basis": "DUNE physics data start ~2030-31; ordering likely by ~2035 (with JUNO), CP violation later; explaining the asymmetry needs more."
+  },
+  "value_if_solved": {
+   "usd_billions": [
+    5,
+    15,
+    100
+   ],
+   "metric": "option value (lower bound); willingness to pay ~ $600-800M/yr",
+   "qualitative_only": true,
+   "basis": "Knowledge problem; spinoffs in accelerators, detectors and nuclear monitoring."
+  },
+  "ai_tractability": {
+   "score_0_5": 1,
+   "checkable_automatically": 2,
+   "data_available": 1,
+   "robotic_labs_possible": 0,
+   "instrument_free": 0,
+   "tau_0_1": 0.15,
+   "note": "AI improves event reconstruction; beam time and construction dominate."
+  },
+  "core_model_params": {
+   "difficulty_researcher_years": {
+    "median": 40000,
+    "p10": 10000,
+    "p90": 200000
+   },
+   "experiment_ceiling_note": "Construction schedule (DUNE through ~2031) and years of beam exposure set the pace.",
+   "max_speedup_from_ai": 1.3
+  },
+  "dependencies": {
+   "upstream": [
+    {
+     "id": "P08",
+     "weight": 0.2,
+     "mechanism": "a BSM theory fixes leptogenesis scale"
+    }
+   ],
+   "downstream": [
+    {
+     "id": "P08",
+     "weight": 0.2,
+     "mechanism": "Majorana masses point to new high-scale physics"
+    },
+    {
+     "id": "P03",
+     "weight": 0.05,
+     "mechanism": "sterile neutrinos as dark matter"
+    },
+    {
+     "id": "P04",
+     "weight": 0.03,
+     "mechanism": "neutrino mass sum affects cosmological fits"
+    }
+   ]
+  },
+  "program_design": {
+   "best_tier": 3,
+   "org_model": "lab mission",
+   "anchor_groups": [
+    "Fermilab",
+    "SURF",
+    "BNL",
+    "LBNL",
+    "DOE Nuclear Physics"
+   ],
+   "why": "Facility-bound; money mostly means finishing DUNE on schedule and building tonne-scale double-beta detectors."
+  },
+  "profile": "Neutrinos have mass, which the Standard Model of particle physics did not predict. Their mass ordering, absolute scale and possible violation of charge-parity (CP) symmetry are unmeasured. CP violation in neutrinos is the leading clue to why the early universe kept more matter than antimatter, through a mechanism called leptogenesis. If neutrinos are their own antiparticles, a rare decay called neutrinoless double beta decay would show it. As of December 2026 there is partial progress. Far-detector construction for the Deep Underground Neutrino Experiment (DUNE) began in November 2026 at the Sanford Underground Research Facility (SURF) in South Dakota. The Department of Energy (DOE) says the funding profile for the Long-Baseline Neutrino Facility (LBNF) and DUNE is more than $100M behind plan and that the project cannot meet its full scope at the current cost. DUNE Phase II is deferred until after 2030. The neutrino program is the best-measured spend in this cluster. In fiscal year 2026, DOE enacted $260M for LBNF/DUNE construction, $114M for Fermilab's PIP-II accelerator upgrade and $285M for Intensity Frontier research. The 2027 request raises DUNE to $305M while cutting High Energy Physics overall by 9%. Fermilab has also been through buyouts and a change of management contractor. Total US spend is about $600-800M a year. A focused effort is a lab mission: fund DUNE to its full original scope, add DOE Nuclear Physics tonne-scale double-beta detectors, and support theory. AI helps reconstruct events but cannot shorten construction or beam time, so the expected speedup is only about 1.3 times.",
+  "gaps": "LBNF/DUNE total project cost after 2026 rebaseline not confirmed (GAO report not read); DOE Nuclear Physics double-beta funding not pulled."
+ },
+ {
+  "id": "P08",
+  "name": "Physics beyond the Standard Model (hierarchy and strong CP problems)",
+  "statement": "Find the new physics that explains why the Higgs mass is so light (hierarchy) and why strong interactions conserve CP (strong CP), via collider, precision or axion discoveries.",
+  "status": {
+   "state": "open",
+   "detail": "No new particles at the LHC through Run 3; Fermilab's final muon g-2 result (2025, 127 ppb) now agrees with lattice-QCD Standard Model predictions, removing a leading anomaly. Axion searches (the favored strong-CP solution) continue.",
+   "date_checked": "2026-12-16",
+   "sources": [
+    "https://physicsworld.com/a/muon-g-2-achieves-record-precision-but-theoretical-tensions-remain/",
+    "https://arxiv.org/pdf/2606.17323",
+    "https://science.osti.gov/-/media/budget/pdf/sc-budget-request-to-congress/2027/FY-2027-Request-Narrative---HEP.pdf"
+   ]
+  },
+  "bottleneck": "Experiment, Theory",
+  "year_posed": 1977,
+  "key_us_groups": [
+   {
+    "name": "US ATLAS and US CMS (BNL, Fermilab host; ~100 universities)",
+    "type": "national lab/FFRDC",
+    "role": "LHC and HL-LHC upgrades"
+   },
+   {
+    "name": "Fermilab (Mu2e, muon g-2)",
+    "type": "national lab/FFRDC",
+    "role": "precision probes"
+   },
+   {
+    "name": "SLAC, LBNL, Argonne",
+    "type": "national lab/FFRDC",
+    "role": "detector and accelerator R&D, Higgs factory studies"
+   },
+   {
+    "name": "ADMX and DOE QuantISED axion searches",
+    "type": "federal program",
+    "role": "strong CP via axions"
+   },
+   {
+    "name": "NSF Physics Elementary Particle Physics",
+    "type": "federal program",
+    "role": "university groups, LHC operations"
+   },
+   {
+    "name": "Princeton, Harvard, Stanford, Caltech theory",
+    "type": "university",
+    "role": "naturalness and axion theory"
+   }
+  ],
+  "annual_us_spend_musd": {
+   "federal": [
+    250,
+    450
+   ],
+   "corporate": [
+    0,
+    2
+   ],
+   "philanthropic": [
+    5,
+    15
+   ],
+   "ai_lab_compute": [
+    0,
+    3
+   ],
+   "total": [
+    255,
+    470
+   ],
+   "year": 2026,
+   "kind": "mixed",
+   "confidence": "low",
+   "method": "Measured DOE HEP Energy Frontier $131.6M FY26 enacted (down from $152.3M; FY27 request $90.4M) plus modeled HL-LHC upgrade project funding, NSF EPP, theory and axion shares.",
+   "sources": [
+    "https://science.osti.gov/-/media/budget/pdf/sc-budget-request-to-congress/2027/FY-2027-Request-Narrative---HEP.pdf",
+    "https://usparticlephysics.org/2023-p5-report/budgetary-considerations"
+   ]
+  },
+  "us_fte_researchers": {
+   "range": [
+    2500,
+    4000
+   ],
+   "confidence": "low",
+   "method": "US ATLAS and CMS (~1,000+ each), precision experiments and theory; estimated."
+  },
+  "output_signal": {
+   "papers_per_year": [
+    5000,
+    9000
+   ],
+   "source": "OpenAlex API was blocked from this environment; worldwide estimate from field size, low confidence"
+  },
+  "cost_to_solve_busd": {
+   "low": 5.0,
+   "central": 25.0,
+   "high": 100.0,
+   "reference_class": "LHC (~$5B machine), FCC-ee (~CHF 15B), muon collider study; US would be a partner",
+   "bottom_up": "3,000 FTE x 20 yr x $250k = $15B plus a $5-20B US share of a next collider",
+   "assumptions": "New physics may sit above any affordable energy; strong CP could be solved cheaply if axion is found."
+  },
+  "p_solve": {
+   "by2035_current": 0.05,
+   "by2050_current": 0.15,
+   "by2035_focused": 0.07,
+   "by2050_focused": 0.22,
+   "focused_means": "Tier 3, $10B over 10 years, unless stated",
+   "basis": "Nothing at LHC so far; HL-LHC and axion searches give modest odds; next collider data arrive after 2045."
+  },
+  "value_if_solved": {
+   "usd_billions": [
+    5,
+    30,
+    500
+   ],
+   "metric": "option value (lower bound); willingness to pay ~ $250-470M/yr",
+   "qualitative_only": true,
+   "basis": "Knowledge problem; accelerator and detector spinoffs (medical imaging, computing)."
+  },
+  "ai_tractability": {
+   "score_0_5": 2,
+   "checkable_automatically": 2,
+   "data_available": 3,
+   "robotic_labs_possible": 0,
+   "instrument_free": 1,
+   "tau_0_1": 0.3,
+   "note": "AI anomaly detection on LHC data and model building help; collider energy is the hard limit."
+  },
+  "core_model_params": {
+   "difficulty_researcher_years": {
+    "median": 80000,
+    "p10": 10000,
+    "p90": 1000000
+   },
+   "experiment_ceiling_note": "Collider construction (15-20 yr) and luminosity accumulation set the pace.",
+   "max_speedup_from_ai": 1.5
+  },
+  "dependencies": {
+   "upstream": [
+    {
+     "id": "P01",
+     "weight": 0.1,
+     "mechanism": "UV theory constrains low-energy physics"
+    },
+    {
+     "id": "P03",
+     "weight": 0.3,
+     "mechanism": "a dark matter particle reveals the new sector"
+    },
+    {
+     "id": "P07",
+     "weight": 0.2,
+     "mechanism": "Majorana neutrinos point to a high scale"
+    }
+   ],
+   "downstream": [
+    {
+     "id": "P03",
+     "weight": 0.3,
+     "mechanism": "theory predicts the candidate"
+    },
+    {
+     "id": "P07",
+     "weight": 0.2,
+     "mechanism": "fixes leptogenesis parameters"
+    },
+    {
+     "id": "P02",
+     "weight": 0.1,
+     "mechanism": "naturalness solutions inform vacuum energy"
+    }
+   ]
+  },
+  "program_design": {
+   "best_tier": 4,
+   "org_model": "open consortium",
+   "anchor_groups": [
+    "Fermilab",
+    "BNL",
+    "SLAC",
+    "US ATLAS/CMS",
+    "CERN partnership"
+   ],
+   "why": "Only an international collider plus a cheap axion program covers the space; US role is as a major partner."
+  },
+  "profile": "The Standard Model of particle physics works extremely well, but it leaves deep puzzles. The hierarchy problem asks why the Higgs boson is so much lighter than the scale where gravity becomes strong. The strong CP problem asks why the strong nuclear force respects charge-parity (CP) symmetry to better than one part in ten billion. Popular answers include supersymmetry, a composite Higgs boson, and the axion, a hypothetical light particle that could also be dark matter. As of December 2026 both problems are open. The Large Hadron Collider (LHC) at CERN, the European particle physics laboratory, has found no new particles through Run 3. Fermilab's final 2025 measurement of the muon's magnetic moment (muon g-2) now agrees with Standard Model lattice calculations, which removed a leading anomaly. The US is the largest national group in the ATLAS and CMS experiments, through Brookhaven, Fermilab and about 100 universities. Department of Energy (DOE) Energy Frontier funding fell from $152M in fiscal year 2025 to $132M in 2026, and the 2027 request is $90M. Adding the National Science Foundation (NSF), theory and axion searches, we estimate $255-470M a year. Two efforts fit. A Tier 1-2 program of axion and other precision searches is cheap and could solve the strong CP problem. The hierarchy problem probably needs a Tier 4 international collider, such as CERN's proposed Future Circular Collider or a muon collider, with first data after 2045. AI helps with anomaly detection and model building, but collider energy is the limit, so the speedup stays near 1.5 times.",
+  "gaps": "HL-LHC upgrade project funding and NSF EPP budget not pulled; probability judgments are author priors."
+ },
+ {
+  "id": "P09",
+  "name": "Mechanism of high-temperature (cuprate) superconductivity",
+  "statement": "Establish an agreed, predictive microscopic mechanism for superconductivity in the cuprates (and the pseudogap) that can guide design of new superconductors.",
+  "status": {
+   "state": "open",
+   "detail": "No consensus; numerical work on the Hubbard model (Flatiron/Simons 2024) shows stripes compete with superconductivity and next-neighbor hopping matters; 2026 cold-atom quantum simulations probe the pseudogap. Field still divided on mechanism.",
+   "date_checked": "2026-12-16",
+   "sources": [
+    "https://www.simonsfoundation.org/news/quantum-breakthrough-sheds-light-on-perplexing-high-temperature-superconductors/",
+    "https://meetings-archive.aps.org/smt/2026/mar-u17/1/",
+    "https://science.osti.gov/-/media/budget/pdf/sc-budget-request-to-congress/2027/FY-2027-Request-Narrative---BES.pdf"
+   ]
+  },
+  "bottleneck": "Theory, Compute",
+  "year_posed": 1986,
+  "key_us_groups": [
+   {
+    "name": "Flatiron Institute Center for Computational Quantum Physics",
+    "type": "nonprofit institute",
+    "role": "Hubbard model numerics; Simons Many Electron collaboration"
+   },
+   {
+    "name": "SLAC/Stanford (SIMES)",
+    "type": "national lab/FFRDC",
+    "role": "ARPES and theory"
+   },
+   {
+    "name": "Brookhaven National Laboratory",
+    "type": "national lab/FFRDC",
+    "role": "cuprate materials and spectroscopy"
+   },
+   {
+    "name": "Harvard, MIT, Princeton cold-atom and theory groups",
+    "type": "university",
+    "role": "quantum simulation of Hubbard model"
+   },
+   {
+    "name": "Gordon and Betty Moore Foundation EPiQS",
+    "type": "nonprofit institute",
+    "role": "quantum materials funding"
+   },
+   {
+    "name": "DOE BES Condensed Matter and Materials Physics",
+    "type": "federal program",
+    "role": "main federal funder"
+   },
+   {
+    "name": "Google Quantum AI",
+    "type": "corporate/AI lab",
+    "role": "quantum simulation of correlated electrons"
+   }
+  ],
+  "annual_us_spend_musd": {
+   "federal": [
+    30,
+    70
+   ],
+   "corporate": [
+    2,
+    10
+   ],
+   "philanthropic": [
+    8,
+    25
+   ],
+   "ai_lab_compute": [
+    0,
+    3
+   ],
+   "total": [
+    40,
+    108
+   ],
+   "year": 2026,
+   "kind": "mixed",
+   "confidence": "low",
+   "method": "10-25% of DOE BES Condensed Matter and Materials Physics ($198.9M FY26 enacted, measured) plus NSF DMR condensed matter share and Simons/Moore quantum materials grants (modeled).",
+   "sources": [
+    "https://science.osti.gov/-/media/budget/pdf/sc-budget-request-to-congress/2027/FY-2027-Request-Narrative---BES.pdf",
+    "https://aip.org/fyi/astronomy-materials-science-awards-plummet-at-nsf",
+    "https://www.simonsfoundation.org/news/quantum-breakthrough-sheds-light-on-perplexing-high-temperature-superconductors/"
+   ]
+  },
+  "us_fte_researchers": {
+   "range": [
+    400,
+    900
+   ],
+   "confidence": "low",
+   "method": "US groups in cuprate experiment, Hubbard numerics and cold-atom simulation; estimated."
+  },
+  "output_signal": {
+   "papers_per_year": [
+    1000,
+    2500
+   ],
+   "source": "OpenAlex API was blocked from this environment; worldwide estimate from field size, low confidence"
+  },
+  "cost_to_solve_busd": {
+   "low": 0.3,
+   "central": 1.5,
+   "high": 5.0,
+   "reference_class": "Simons collaborations (~$10M/yr each) and a dedicated quantum simulator program; far smaller than facility-bound physics",
+   "bottom_up": "600 FTE x 15 yr x $250k = $2.3B incl. compute and quantum simulators",
+   "assumptions": "Solved means a mechanism that predicts Tc trends in new materials, checked on at least one new family."
+  },
+  "p_solve": {
+   "by2035_current": 0.2,
+   "by2050_current": 0.45,
+   "by2035_focused": 0.35,
+   "by2050_focused": 0.6,
+   "focused_means": "Tier 3, $10B over 10 years, unless stated",
+   "basis": "~40,000 researcher-years since 1986 without consensus, but numerics and quantum simulators are closing in on the Hubbard model phase diagram."
+  },
+  "value_if_solved": {
+   "usd_billions": [
+    5,
+    30,
+    200
+   ],
+   "metric": "option value (lower bound), mainly via room-temperature superconductor search (G02)",
+   "qualitative_only": true,
+   "basis": "Value is indirect through better materials design; no direct market for the mechanism."
+  },
+  "ai_tractability": {
+   "score_0_5": 3,
+   "checkable_automatically": 3,
+   "data_available": 3,
+   "robotic_labs_possible": 2,
+   "instrument_free": 3,
+   "tau_0_1": 0.55,
+   "note": "Hubbard model numerics and neural-network wavefunctions are compute-bound and checkable; tying them to real materials needs experiment."
+  },
+  "core_model_params": {
+   "difficulty_researcher_years": {
+    "median": 20000,
+    "p10": 3000,
+    "p90": 100000
+   },
+   "experiment_ceiling_note": "Crystal growth, ARPES and neutron beamtime, and the fermion sign problem in simulation.",
+   "max_speedup_from_ai": 4.0
+  },
+  "dependencies": {
+   "upstream": [
+    {
+     "id": "G07",
+     "weight": 0.3,
+     "mechanism": "exact simulation of the Hubbard model"
+    },
+    {
+     "id": "G04",
+     "weight": 0.2,
+     "mechanism": "first-principles materials methods"
+    }
+   ],
+   "downstream": [
+    {
+     "id": "G02",
+     "weight": 0.3,
+     "mechanism": "design rules for higher-Tc materials"
+    },
+    {
+     "id": "G04",
+     "weight": 0.1,
+     "mechanism": "validated methods for strong correlation"
+    },
+    {
+     "id": "G07",
+     "weight": 0.03,
+     "mechanism": "better superconducting materials"
+    }
+   ]
+  },
+  "program_design": {
+   "best_tier": 2,
+   "org_model": "AI-lab/university alliance",
+   "anchor_groups": [
+    "Flatiron Institute",
+    "SLAC/Stanford",
+    "Brookhaven",
+    "Harvard/MIT cold-atom groups",
+    "Google Quantum AI"
+   ],
+   "why": "Compute and simulation-bound with checkable numerics; pairs AI wavefunction methods with quantum simulators and targeted experiments."
+  },
+  "profile": "Copper-oxide (cuprate) superconductors, discovered in 1986, carry electricity with zero resistance at temperatures up to about 135 kelvin, far above conventional theory's limits. Forty years later, physicists still disagree on what binds their electrons into pairs. A related puzzle, the 'pseudogap' state above the transition, is also unexplained. The main simplified model, the Hubbard model, is hard to solve because of strong electron interactions. As of December 2026 the problem is open. In 2024, numerical work at the Simons Foundation's Flatiron Institute showed that stripe patterns compete with superconductivity and that hopping to farther neighbors stabilizes it. In 2026, cold-atom quantum simulators began probing the pseudogap directly. US work centers on Flatiron, SLAC/Stanford, Brookhaven, and Harvard and MIT cold-atom groups, with support from Department of Energy (DOE) Basic Energy Sciences (BES). Its Condensed Matter and Materials Physics line was $198.9M in fiscal year 2026, and the 2027 request cuts it to $128M. Other support comes from the Moore and Simons foundations and the National Science Foundation (NSF) Division of Materials Research, whose awards fell by more than 40% in 2026. We estimate $40-110M a year goes to the cuprate mechanism. A focused Tier 2 effort would join AI-based neural-network wavefunction methods, quantum simulators and targeted spectroscopy. AI tractability is high for the numerics, which can be checked against exact results. Crystal growth, beamtime and the 'sign problem' in simulation set a ceiling near four times. The payoff runs mainly through the hunt for room-temperature superconductors (G02).",
+  "gaps": "Allocation share of BES/DMR is assumed; Moore EPiQS and Simons collaboration budgets not pulled; 2026 literature status checked only via headlines."
+ }
+]
