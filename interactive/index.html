@@ -65,12 +65,13 @@ td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 </div>
 <div class="panel">
 <div class="presets" id="presets"></div>
-<p class="note" style="margin:-8px 0 12px">Transformative AGI also sets the return on compute to 0.40. The grey line uses the same value, so the gap here is smaller than the report's comparison with the central baseline (26.1 to 39.1).</p>
+<p class="note" style="margin:-8px 0 12px">Transformative AGI also raises the return on compute by 0.15 (0.25 to 0.40) in the scenario only. The grey baseline keeps the return-on-compute slider, so it stays at today's world.</p>
 <div class="ctl"><label for="lab">Frontier AI lab investment <output id="o-lab"></output></label><input type="range" id="lab" min="100" max="2000" step="10" value="400"><small>Training compute and model research, US, per year. Today about $400B.</small></div>
 <div class="ctl"><label for="cust">Research customers' AI spend <output id="o-cust"></output></label><input type="range" id="cust" min="5" max="300" step="5" value="30"><small>Universities, national labs, biotech and institutes buying model access and AI-run labs. Modeled baseline $30B.</small></div>
 <div class="ctl"><label for="conv">Extra conventional funding <output id="o-conv"></output></label><input type="range" id="conv" min="0" max="50" step="0.5" value="0"><small>People, instruments and facilities, split evenly across</small>
 <select id="target" aria-label="Where extra conventional funding goes" style="margin-top:6px;width:100%"></select></div>
 <div class="ctl"><label for="auto">Lab automation <output id="o-auto"></output></label><input type="range" id="auto" min="1" max="4" step="0.1" value="1"><small>Raises the experiment ceiling that compute alone cannot lift.</small></div>
+<div class="ctl"><label for="dbeta">Extra return on compute from AGI (+β) <output id="o-dbeta"></output></label><input type="range" id="dbeta" min="0" max="0.25" step="0.01" value="0"><small>Scenario only: how much better AGI turns compute into research insight. The baseline is not changed. Transformative AGI uses +0.15.</small></div>
 <div class="ctl"><label for="sim">Simulation replaces experiments <output id="o-sim"></output></label><input type="range" id="sim" min="0" max="0.9" step="0.05" value="0"><small>Long-run share of experiments that trusted AI simulation replaces (scaled by each problem's AI tractability; half-way by 2033). Lifts the experiment ceiling. Transformative AGI uses 90%, about half of experiments by 2035.</small></div>
 <hr>
 <div class="ctl"><label for="beta">Return on compute (β) <output id="o-beta"></output></label><input type="range" id="beta" min="0.1" max="0.5" step="0.01" value="0.25"><small>The least known parameter. 0.12 pessimistic, 0.25 central, 0.40 optimistic.</small></div>
@@ -116,24 +117,24 @@ function summarize(D0,T,N,r){const n=D0.p.length,res=[];const curve=new Float64A
 
 const P=DATA.p,n=P.length,N=2000,Z=normals(N,n,7),$=i=>document.getElementById(i);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const PRE={"Current investment":{lab:400,cust:30,conv:0,auto:1},"AGI-accelerated":{lab:800,cust:150,conv:0,auto:2},"Labs ×5":{lab:2000,cust:30,conv:0,auto:1},"Customers ×10":{lab:400,cust:300,conv:0,auto:1},"+$10B conventional":{lab:400,cust:30,conv:10,auto:1},"Transformative AGI":{lab:800,cust:150,conv:0,auto:2,sim:0.9,beta:0.4}};
+const PRE={"Current investment":{lab:400,cust:30,conv:0,auto:1},"AGI-accelerated":{lab:800,cust:150,conv:0,auto:2},"Labs ×5":{lab:2000,cust:30,conv:0,auto:1},"Customers ×10":{lab:400,cust:300,conv:0,auto:1},"+$10B conventional":{lab:400,cust:30,conv:10,auto:1},"Transformative AGI":{lab:800,cust:150,conv:0,auto:2,sim:0.9,dbeta:0.15}};
 $('presets').innerHTML=Object.keys(PRE).map(k=>`<button type="button" data-p="${esc(k)}">${esc(k)}</button>`).join('');
 const cls=Object.entries(DATA.cl);
 $('target').innerHTML='<option value="all">all open problems</option>'+cls.map(([k,v])=>`<option value="c:${k}">${esc(v)}</option>`).join('')+P.filter(p=>!p[10]).map(p=>`<option value="p:${esc(p[0])}">${esc(p[0]+' '+p[1])}</option>`).join('');
 $('fcl').innerHTML='<option value="">All clusters</option>'+cls.map(([k,v])=>`<option value="${k}">${esc(v)}</option>`).join('');
 const fmt$=v=>v>=1000?`$${(v/1000).toFixed(v>=10000?0:1)}T`:`$${Math.round(v)}B`;
-const S=()=>({lab:+$('lab').value,cust:+$('cust').value,conv:+$('conv').value,auto:+$('auto').value,sim:+$('sim').value,beta:+$('beta').value,price:+$('price').value,r:+$('rate').value/100,target:$('target').value});
+const S=()=>({lab:+$('lab').value,cust:+$('cust').value,conv:+$('conv').value,auto:+$('auto').value,sim:+$('sim').value,dbeta:+$('dbeta').value,beta:+$('beta').value,price:+$('price').value,r:+$('rate').value/100,target:$('target').value});
 let base=null,scen=null,last='';
 function extra(s){const ex=new Array(n).fill(0);if(!s.conv)return ex;const pick=P.map((p,i)=>[p,i]).filter(([p])=>!p[10]&&(s.target==='all'||(s.target==='c:'+p[2])||(s.target==='p:'+p[0])));for(const [,i] of pick)ex[i]=s.conv*1000/pick.length;return ex}
-function bindOf(i,s){const p=P[i];if(p[10])return 'Solved (claimed)';const {m,a}=traj({lab:s.lab,cust:s.cust,beta:s.beta,m0:1.5,price:s.price});const ex=extra(s)[i],ratio=(p[4]+ex)/p[4];const cap=p[6]*Math.sqrt(s.auto)*Math.min(Math.pow(ratio,0.3),3);const sh=s.sim?s.sim*Math.sqrt(p[5])/(1+Math.exp(-(2035-2033)/2)):0;const want=1+p[5]*a[8]*(m[8]-1);return want>=cap/(1-sh)?'Experiments':(p[5]>=0.6?'AI capability':'People and labs')}
+function bindOf(i,s){const p=P[i];if(p[10])return 'Solved (claimed)';const {m,a}=traj({lab:s.lab,cust:s.cust,beta:s.beta+s.dbeta,m0:1.5,price:s.price});const ex=extra(s)[i],ratio=(p[4]+ex)/p[4];const cap=p[6]*Math.sqrt(s.auto)*Math.min(Math.pow(ratio,0.3),3);const sh=s.sim?s.sim*Math.sqrt(p[5])/(1+Math.exp(-(2035-2033)/2)):0;const want=1+p[5]*a[8]*(m[8]-1);return want>=cap/(1-sh)?'Experiments':(p[5]>=0.6?'AI capability':'People and labs')}
 function run(){const s=S();
- $('o-lab').textContent=`$${s.lab}B/yr`;$('o-cust').textContent=`$${s.cust}B/yr`;$('o-conv').textContent=`+$${s.conv}B/yr`;$('o-auto').textContent=`${s.auto.toFixed(1)}×`;$('o-sim').textContent=`${Math.round(s.sim*100)}%`;$('o-beta').textContent=s.beta.toFixed(2);$('o-price').textContent=`${s.price.toFixed(2)}×`;$('o-rate').textContent=`${(s.r*100).toFixed(1)}%`;
- for(const b of document.querySelectorAll('#presets button')){const q=PRE[b.dataset.p];b.classList.toggle('on',q.lab===s.lab&&q.cust===s.cust&&q.conv===s.conv&&Math.abs(q.auto-s.auto)<1e-9&&Math.abs((q.sim||0)-s.sim)<1e-9&&(q.beta===undefined||Math.abs(q.beta-s.beta)<1e-9))}
+ $('o-lab').textContent=`$${s.lab}B/yr`;$('o-cust').textContent=`$${s.cust}B/yr`;$('o-conv').textContent=`+$${s.conv}B/yr`;$('o-auto').textContent=`${s.auto.toFixed(1)}×`;$('o-sim').textContent=`${Math.round(s.sim*100)}%`;$('o-dbeta').textContent=`+${s.dbeta.toFixed(2)}`;$('o-beta').textContent=s.beta.toFixed(2);$('o-price').textContent=`${s.price.toFixed(2)}×`;$('o-rate').textContent=`${(s.r*100).toFixed(1)}%`;
+ for(const b of document.querySelectorAll('#presets button')){const q=PRE[b.dataset.p];b.classList.toggle('on',q.lab===s.lab&&q.cust===s.cust&&q.conv===s.conv&&Math.abs(q.auto-s.auto)<1e-9&&Math.abs((q.sim||0)-s.sim)<1e-9&&Math.abs((q.dbeta||0)-s.dbeta)<1e-9)}
  const key=JSON.stringify(s);if(key===last)return;last=key;
  const common={beta:s.beta,m0:1.5,price:s.price};
  const bk=JSON.stringify([s.beta,s.price,s.r]);
  if(!base||base.k!==bk){base={k:bk,...summarize(DATA,simulate(DATA,{...common,lab:400,cust:30,auto:1,extra:[]},Z,N),N,s.r)}}
- scen=summarize(DATA,simulate(DATA,{...common,lab:s.lab,cust:s.cust,auto:s.auto,sim:s.sim,extra:extra(s)},Z,N),N,s.r);
+ scen=summarize(DATA,simulate(DATA,{...common,beta:s.beta+s.dbeta,lab:s.lab,cust:s.cust,auto:s.auto,sim:s.sim,extra:extra(s)},Z,N),N,s.r);
  $('f50').textContent=`${scen.curve[23].toFixed(1)}`;$('f35').textContent=`${scen.curve[8].toFixed(1)}`;
  const g=scen.pv-base.pv;$('fpv').textContent=(g<0?'−':'')+fmt$(Math.abs(g));
  const d50=scen.curve[23]-base.curve[23];
@@ -160,9 +161,9 @@ function table(s){const f=$('fcl').value,so=$('sort').value;
  $('tbl').tBodies[0].innerHTML=rows.map(x=>{const cl=x.p[10];const yr=x.s.med>2050?'after 2050':String(x.s.med);const dy=x.b.ey-x.s.ey;
   return `<tr><td><b>${esc(x.p[0])}</b> ${esc(x.p[1])}</td><td class="n">${cl?'claimed 2026':cell(x.b.p35,x.s.p35)}</td><td class="n">${cl?'claimed 2026':cell(x.b.p50,x.s.p50)}</td><td class="n">${cl?'2026':yr}</td><td class="n">${cl?'':dy>=0.05?dy.toFixed(1):'0'}</td><td>${esc(bindOf(x.i,s))}</td></tr>`}).join('')}
 let tm=0;const sched=()=>{clearTimeout(tm);tm=setTimeout(run,60)};
-for(const id of ['lab','cust','conv','auto','sim','beta','price','rate','target'])$(id).addEventListener('input',sched);
+for(const id of ['lab','cust','conv','auto','sim','dbeta','beta','price','rate','target'])$(id).addEventListener('input',sched);
 $('fcl').addEventListener('change',()=>table(S()));$('sort').addEventListener('change',()=>table(S()));
-$('presets').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const q=PRE[b.dataset.p];for(const k of ['lab','cust','conv','auto'])$(k).value=q[k];$('sim').value=q.sim||0;$('beta').value=q.beta!==undefined?q.beta:0.25;run()});
+$('presets').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const q=PRE[b.dataset.p];for(const k of ['lab','cust','conv','auto'])$(k).value=q[k];$('sim').value=q.sim||0;$('dbeta').value=q.dbeta||0;run()});
 run();
 }
 </script>
