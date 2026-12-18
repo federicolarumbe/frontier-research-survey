@@ -44,6 +44,10 @@ def simulate(p, scale, N=3000, seed=1, deps=True):
     acc = np.zeros((N,n)); T = np.full((N,n), 2100.0); solved=np.zeros((N,n),bool)
     for k,t in enumerate(YEARS):
         H, cap = (H1, c1) if k < ny else (H0b, c0)
+        # transformative scenario: AI simulation replaces a share of experiments, lifting the ceiling to cap/(1-share)
+        if p.get('sim', 0) > 0:
+            share = p['sim']*np.sqrt(tau)/(1+np.exp(-(t-p.get('sim_mid', 2033))/2.0))
+            cap = cap/(1-share)
         sp = np.minimum(1+tau*a[k]*(m[k]-1), cap)
         acc += H*sp
         new = (acc>=D)&~solved

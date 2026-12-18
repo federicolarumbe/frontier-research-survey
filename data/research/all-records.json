@@ -94,7 +94,11 @@
    "high": 40,
    "reference_class": "BRAIN Initiative (~$3-5B over 10+ years) for 'read out a complex network'; Human Genome Project (~$2.7B nominal, approx. $5-6B CPI-adjusted)",
    "bottom_up": "2,000-4,000 researchers x 10 years x $0.5M + $1-3B/yr compute for model access and experiments",
-   "assumptions": "'Solved' = reliable audits of frontier models for specified dangerous behaviors plus a predictive theory of scaling; targets move as models grow."
+   "assumptions": "'Solved' = reliable audits of frontier models for specified dangerous behaviors plus a predictive theory of scaling; targets move as models grow.",
+   "span_years": 10,
+   "per_year_busd": 0.8,
+   "per_year_vs_current_spend": 0.86,
+   "years_at_current_spend": 8.6
   },
   "p_solve": {
    "by2035_current": 0.25,
@@ -275,7 +279,11 @@
    "high": 300,
    "reference_class": "Manhattan Project (~$2B nominal, approx. $30B CPI-adjusted) as a crash program on an unsolved technical problem; Apollo (~$26B nominal) as upper anchor",
    "bottom_up": "5,000-10,000 researchers x 10 years x $0.7M + $5-20B/yr compute for training and evaluating aligned models",
-   "assumptions": "Difficulty is unknown in kind, not just degree; the high end covers the case where alignment requires slowing capabilities."
+   "assumptions": "Difficulty is unknown in kind, not just degree; the high end covers the case where alignment requires slowing capabilities.",
+   "span_years": 10,
+   "per_year_busd": 3.0,
+   "per_year_vs_current_spend": 1.41,
+   "years_at_current_spend": 14.1
   },
   "p_solve": {
    "by2035_current": 0.15,
@@ -461,7 +469,11 @@
    "high": 40,
    "reference_class": "seL4 kernel (~20-25 person-years for ~10k lines) scaled by AI cost decline; DARPA HACMS (~$70M) as program anchor",
    "bottom_up": "Specs and proofs for core US critical software (~1-5 billion lines) at AI cost of $1-10 per verified line, plus 2,000 people x 10 years for specs and tooling",
-   "assumptions": "'Solved' = verification cheap enough to be default for critical code; spec-writing, not proof search, becomes the main cost."
+   "assumptions": "'Solved' = verification cheap enough to be default for critical code; spec-writing, not proof search, becomes the main cost.",
+   "span_years": 10,
+   "per_year_busd": 1.0,
+   "per_year_vs_current_spend": 1.07,
+   "years_at_current_spend": 10.7
   },
   "p_solve": {
    "by2035_current": 0.4,
@@ -641,7 +653,11 @@
    "high": 150,
    "reference_class": "CMOS lithography transitions (EUV development ~$10B+ over 20 years) and new fab ($20B+)",
    "bottom_up": "5,000 researchers x 15 years x $0.4M + 2-3 pilot fabs at $5-10B",
-   "assumptions": "'Solved' = a 100x energy-per-operation gain in a product-grade chip; incumbent CMOS keeps improving, raising the bar."
+   "assumptions": "'Solved' = a 100x energy-per-operation gain in a product-grade chip; incumbent CMOS keeps improving, raising the bar.",
+   "span_years": 15,
+   "per_year_busd": 2.6667,
+   "per_year_vs_current_spend": 0.95,
+   "years_at_current_spend": 14.3
   },
   "p_solve": {
    "by2035_current": 0.1,
@@ -828,7 +844,11 @@
    "high": 500,
    "reference_class": "Autonomous driving (>$100B cumulative industry spend since ~2010, still partial) as the closest analog",
    "bottom_up": "30,000 engineers x 10 years x $0.4M = $120B, plus data collection fleets and compute $20-50B",
-   "assumptions": "'Solved' = general home/work robot at <$30k with human-level task reliability; venture money already flowing at $20B+/yr counts toward it."
+   "assumptions": "'Solved' = general home/work robot at <$30k with human-level task reliability; venture money already flowing at $20B+/yr counts toward it.",
+   "span_years": 10,
+   "per_year_busd": 15.0,
+   "per_year_vs_current_spend": 0.57,
+   "years_at_current_spend": 5.7
   },
   "p_solve": {
    "by2035_current": 0.25,
@@ -1021,7 +1041,11 @@
    "high": 300,
    "reference_class": "Human Genome Project (~$2.7B nominal) for a data-plus-automation platform; Apollo (~$26B nominal, approx. $200B+ CPI-adjusted) as upper anchor",
    "bottom_up": "Compute $5-20B/yr for 5 years + 50 automated lab facilities at $0.2-1B + 5,000 researchers x 10 years x $0.5M",
-   "assumptions": "'Solved' = AI research output across fields that replicates at least as often as human work, with humans setting goals only."
+   "assumptions": "'Solved' = AI research output across fields that replicates at least as often as human work, with humans setting goals only.",
+   "span_years": 5,
+   "per_year_busd": 16.0,
+   "per_year_vs_current_spend": 2.17,
+   "years_at_current_spend": 10.9
   },
   "p_solve": {
    "by2035_current": 0.35,
@@ -1129,7 +1153,7 @@
    ],
    "why": "The hub problem of the survey: a national compute-plus-automated-lab platform with lab partners multiplies every other program, so it merits Apollo-scale funding."
   },
-  "profile": "Reliable automated science means artificial intelligence (AI) systems that can carry out research end to end: pose hypotheses, design and run experiments or proofs, analyze results, and report findings that hold up when others check them. Robot scientists such as Adam (2009) showed the idea in narrow form. In 2026 it moved from demonstration to contested reality. AI systems produced Lean-checked claimed proofs of the Navier-Stokes blowup question (OpenAI, September) and the Riemann Hypothesis (Alp\u00f6ge with Claude, November), and AI-scientist systems published peer-reviewed papers, including Sakana's in Nature. But those claims are still under review, several related papers were withdrawn after errors, and outside formal mathematics there is no evidence that AI research replicates as reliably as human research. US work spans the science teams of OpenAI, Anthropic and Google DeepMind; startups FutureHouse and Edison Scientific, Periodic Labs and Lila Sciences, which pair AI with automated wet labs; self-driving laboratories at Argonne and Berkeley Lab; and the Department of Energy's (DOE) Genesis Mission, launched in November 2025, which has a $293 million grant call, more than $5 billion in multi-year interagency commitments and 297 projects. Spend is modeled at $3.5-15 billion a year. This is the hub problem of the survey: every gain here speeds the others, which justifies an Apollo-scale national platform of compute plus robotic labs. AI tractability is high in formal domains and limited elsewhere by robotic lab throughput and the time to replicate results.",
+  "profile": "Reliable automated science means artificial intelligence (AI) systems that can carry out research end to end: pose hypotheses, design and run experiments or proofs, analyze results, and report findings that hold up when others check them. Robot scientists such as Adam (2009) showed the idea in narrow form. In 2026 it moved from demonstration to contested reality. AI systems produced Lean-checked claimed proofs of the Navier-Stokes blowup question (OpenAI, September) and the Riemann Hypothesis (Alpöge with Claude, November), and AI-scientist systems published peer-reviewed papers, including Sakana's in Nature. But those claims are still under review, several related papers were withdrawn after errors, and outside formal mathematics there is no evidence that AI research replicates as reliably as human research. US work spans the science teams of OpenAI, Anthropic and Google DeepMind; startups FutureHouse and Edison Scientific, Periodic Labs and Lila Sciences, which pair AI with automated wet labs; self-driving laboratories at Argonne and Berkeley Lab; and the Department of Energy's (DOE) Genesis Mission, launched in November 2025, which has a $293 million grant call, more than $5 billion in multi-year interagency commitments and 297 projects. Spend is modeled at $3.5-15 billion a year. This is the hub problem of the survey: every gain here speeds the others, which justifies an Apollo-scale national platform of compute plus robotic labs. AI tractability is high in formal domains and limited elsewhere by robotic lab throughput and the time to replicate results.",
   "gaps": "Corporate science-team budgets undisclosed; Genesis Mission annual outlays not separated from multi-year commitments; status of 2026 AI proofs depends on reviews still under way."
  },
  {
@@ -1228,7 +1252,11 @@
    "high": 1000,
    "reference_class": "US War on Cancer: NCI spending since 1971 well over $150B nominal plus several times that from industry",
    "bottom_up": "about 50,000 FTE x 15-25 years x $0.5M plus trials infrastructure",
-   "assumptions": "Cure means durable control for most common solid tumors, reached tumor type by tumor type."
+   "assumptions": "Cure means durable control for most common solid tumors, reached tumor type by tumor type.",
+   "span_years": 20.0,
+   "per_year_busd": 15.0,
+   "per_year_vs_current_spend": 0.51,
+   "years_at_current_spend": 10.1
   },
   "p_solve": {
    "by2035_current": 0.03,
@@ -1275,7 +1303,7 @@
     },
     {
      "id": "L06",
-     "weight": 0.3,
+     "weight": 0.4,
      "mechanism": "predicting immune recognition for immunotherapy"
     },
     {
@@ -1399,7 +1427,11 @@
    "high": 80,
    "reference_class": "Cost to develop KRAS/RAS inhibitor classes (about $2-5B each) times several combination and early-detection programs",
    "bottom_up": "5,000 FTE x 12 years x $0.5M plus about 20 phase 3 trials at $0.2-0.4B",
-   "assumptions": "Solved means most patients alive at 5 years through RAS combinations plus early detection."
+   "assumptions": "Solved means most patients alive at 5 years through RAS combinations plus early detection.",
+   "span_years": 12,
+   "per_year_busd": 2.5,
+   "per_year_vs_current_spend": 1.29,
+   "years_at_current_spend": 15.5
   },
   "p_solve": {
    "by2035_current": 0.08,
@@ -1555,7 +1587,11 @@
    "high": 20,
    "reference_class": "National Lung Screening Trial (about $250M) and PLCO, scaled to a 100,000-200,000-person MCED mortality trial plus test development",
    "bottom_up": "Randomized mortality trial about $1-3B over 10 years plus $3-5B test development across firms",
-   "assumptions": "Solved means proven mortality benefit and guideline adoption."
+   "assumptions": "Solved means proven mortality benefit and guideline adoption.",
+   "span_years": 10,
+   "per_year_busd": 0.8,
+   "per_year_vs_current_spend": 0.67,
+   "years_at_current_spend": 6.7
   },
   "p_solve": {
    "by2035_current": 0.25,
@@ -1724,7 +1760,11 @@
    "high": 400,
    "reference_class": "Human Genome Project (about $6B in 2026 dollars) for the biomarker atlas plus a decade of large prevention trials like Women's Health Initiative (about $1B+)",
    "bottom_up": "8,000 FTE x 20 years x $0.4M plus about 10 large outcome trials at $1-3B",
-   "assumptions": "Solved means at least one intervention proven to add 2+ healthy years."
+   "assumptions": "Solved means at least one intervention proven to add 2+ healthy years.",
+   "span_years": 20,
+   "per_year_busd": 4.0,
+   "per_year_vs_current_spend": 1.7,
+   "years_at_current_spend": 34.0
   },
   "p_solve": {
    "by2035_current": 0.05,
@@ -1904,7 +1944,11 @@
    "high": 250,
    "reference_class": "Private Alzheimer's clinical development spending of about $42.5B in 1995-2021 (Cummings et al. 2022), which produced modest benefit",
    "bottom_up": "20,000 FTE x 10-15 years x $0.4M plus prevention trials",
-   "assumptions": "Solved means prevention or a halt to progression in most patients."
+   "assumptions": "Solved means prevention or a halt to progression in most patients.",
+   "span_years": 12.5,
+   "per_year_busd": 6.4,
+   "per_year_vs_current_spend": 0.68,
+   "years_at_current_spend": 8.5
   },
   "p_solve": {
    "by2035_current": 0.12,
@@ -2066,7 +2110,11 @@
    "high": 150,
    "reference_class": "Alzheimer's development spend scaled by prevalence; tofersen-type genetic programs at about $1-2B each",
    "bottom_up": "8,000 FTE x 12 years x $0.4M plus trials",
-   "assumptions": "Solved means halting progression in most sporadic patients."
+   "assumptions": "Solved means halting progression in most sporadic patients.",
+   "span_years": 12,
+   "per_year_busd": 4.1667,
+   "per_year_vs_current_spend": 1.34,
+   "years_at_current_spend": 16.1
   },
   "p_solve": {
    "by2035_current": 0.08,
@@ -2216,7 +2264,11 @@
    "high": 120,
    "reference_class": "CAR-T oncology development (about $1-3B per product) times several diseases plus T1D cell replacement",
    "bottom_up": "10,000 FTE x 10 years x $0.4M",
-   "assumptions": "Solved means durable tolerance for the three diseases, with safe, scalable therapy."
+   "assumptions": "Solved means durable tolerance for the three diseases, with safe, scalable therapy.",
+   "span_years": 10,
+   "per_year_busd": 4.0,
+   "per_year_vs_current_spend": 0.66,
+   "years_at_current_spend": 6.6
   },
   "p_solve": {
    "by2035_current": 0.15,
@@ -2373,7 +2425,12 @@
    "high": 60,
    "reference_class": "PASTEUR Act $6B pull incentive plus BARDA's more than $2.7B since 2010 for antimicrobials",
    "bottom_up": "Pull incentives for 10-15 new drugs at $1-3B each plus research",
-   "assumptions": "Solved means a sustainable pipeline of new classes; resistance is never permanently beaten."
+   "assumptions": "Solved means a sustainable pipeline of new classes; resistance is never permanently beaten.",
+   "span_years": 15,
+   "span_note": "Span not stated in the bottom-up estimate; assumed.",
+   "per_year_busd": 1.6667,
+   "per_year_vs_current_spend": 1.03,
+   "years_at_current_spend": 15.4
   },
   "p_solve": {
    "by2035_current": 0.05,
@@ -2545,7 +2602,11 @@
    "high": 70.0,
    "reference_class": "NIH HEAL Initiative (~$500M/yr for 8 years) plus the cumulative industry spend behind esketamine and psilocybin",
    "bottom_up": "3,000 researchers x 15 years x $350k fully loaded = $16B, plus ~$6B of platform trials with deep phenotyping and neuroimaging",
-   "assumptions": "Solution means a validated predictive biomarker plus at least one therapy giving durable remission in >50% of non-responders."
+   "assumptions": "Solution means a validated predictive biomarker plus at least one therapy giving durable remission in >50% of non-responders.",
+   "span_years": 15,
+   "per_year_busd": 1.6667,
+   "per_year_vs_current_spend": 2.63,
+   "years_at_current_spend": 39.5
   },
   "p_solve": {
    "by2035_current": 0.2,
@@ -2729,7 +2790,11 @@
    "high": 120.0,
    "reference_class": "Alzheimer's disease research ramp (about $3.5B/yr federal for a decade) scaled down to schizophrenia's smaller base",
    "bottom_up": "5,000 researchers x 20 years x $350k = $35B, plus $8B for longitudinal early-psychosis cohorts, human neural models and imaging",
-   "assumptions": "Solution means a mechanistic account that predicts onset and a treatment restoring cognitive and negative-symptom function."
+   "assumptions": "Solution means a mechanistic account that predicts onset and a treatment restoring cognitive and negative-symptom function.",
+   "span_years": 20,
+   "per_year_busd": 2.25,
+   "per_year_vs_current_spend": 1.6,
+   "years_at_current_spend": 32.0
   },
   "p_solve": {
    "by2035_current": 0.08,
@@ -2918,7 +2983,11 @@
    "high": 40.0,
    "reference_class": "The Human Genome Project (about $2.7B, 1990-2003; roughly $5-6B in 2026 dollars) as a data-generation analogue",
    "bottom_up": "6,000 researchers x 10 years x $400k = $24B at the high end, but much is already being spent privately; the incremental public good is $3-8B of standardized binding and perturbation data plus shared compute",
-   "assumptions": "Solution means design-to-validated-binder success rates above 50% for arbitrary targets including disordered and interface classes, with experimental confirmation."
+   "assumptions": "Solution means design-to-validated-binder success rates above 50% for arbitrary targets including disordered and interface classes, with experimental confirmation.",
+   "span_years": 10,
+   "per_year_busd": 1.5,
+   "per_year_vs_current_spend": 0.37,
+   "years_at_current_spend": 3.7
   },
   "p_solve": {
    "by2035_current": 0.4,
@@ -3142,7 +3211,11 @@
    "high": 50.0,
    "reference_class": "The antiretroviral therapy development arc of the 1990s, and the roughly $18B Operation Warp Speed as an upper bound on compressing clinical work",
    "bottom_up": "2,500 researchers x 15 years x $400k = $15B, plus $5B of gene- and cell-therapy manufacturing and analytic-treatment-interruption trials",
-   "assumptions": "Solution means a scalable intervention giving durable off-therapy control in a majority of treated people."
+   "assumptions": "Solution means a scalable intervention giving durable off-therapy control in a majority of treated people.",
+   "span_years": 15,
+   "per_year_busd": 1.3333,
+   "per_year_vs_current_spend": 2.33,
+   "years_at_current_spend": 35.0
   },
   "p_solve": {
    "by2035_current": 0.12,
@@ -3332,7 +3405,11 @@
    "high": 60.0,
    "reference_class": "Operation Warp Speed (about $18B nominal, 2020-21) - the clearest precedent for compressing vaccine development with money",
    "bottom_up": "3,000 researchers x 12 years x $400k = $14B, plus $8-12B for large efficacy trials and human challenge infrastructure across multiple candidates",
-   "assumptions": "Solution means a licensed vaccine giving multi-year protection against antigenically distant influenza A/B strains, with a coronavirus analogue."
+   "assumptions": "Solution means a licensed vaccine giving multi-year protection against antigenically distant influenza A/B strains, with a coronavirus analogue.",
+   "span_years": 12,
+   "per_year_busd": 2.0833,
+   "per_year_vs_current_spend": 2.54,
+   "years_at_current_spend": 30.4
   },
   "p_solve": {
    "by2035_current": 0.15,
@@ -3522,7 +3599,11 @@
    "high": 120.0,
    "reference_class": "The 40-year arc of solid-organ transplantation itself, and the roughly $3B California Institute for Regenerative Medicine as a lower bound on state-level stem cell investment",
    "bottom_up": "6,000 researchers x 20 years x $400k = $48B, plus pathogen-free pig facilities, GMP bioprinting and organ-preservation infrastructure",
-   "assumptions": "Solution means routine, on-demand replacement of at least kidney, liver and heart with multi-year function and tolerable immunosuppression."
+   "assumptions": "Solution means routine, on-demand replacement of at least kidney, liver and heart with multi-year function and tolerable immunosuppression.",
+   "span_years": 20,
+   "per_year_busd": 2.5,
+   "per_year_vs_current_spend": 1.52,
+   "years_at_current_spend": 30.3
   },
   "p_solve": {
    "by2035_current": 0.1,
@@ -3706,7 +3787,11 @@
    "high": 55.0,
    "reference_class": "HEAL itself (about $4B cumulative since 2018, one approved new-class analgesic so far) scaled up",
    "bottom_up": "4,000 researchers x 12 years x $400k = $19B, plus objective-biomarker development and large pragmatic trials in mixed chronic-pain populations",
-   "assumptions": "Solution means durable, non-addictive relief for a majority of chronic and neuropathic pain patients, with an objective measure to guide it."
+   "assumptions": "Solution means durable, non-addictive relief for a majority of chronic and neuropathic pain patients, with an objective measure to guide it.",
+   "span_years": 12,
+   "per_year_busd": 1.6667,
+   "per_year_vs_current_spend": 0.93,
+   "years_at_current_spend": 11.2
   },
   "p_solve": {
    "by2035_current": 0.2,
@@ -3892,7 +3977,11 @@
    "high": 80.0,
    "reference_class": "Operation Warp Speed (about $18B) for the countermeasure half; national weather-forecasting infrastructure for the prediction half",
    "bottom_up": "$1-2B/yr for a global metagenomic sentinel network and sequencing capacity, plus $1B/yr of modelling and data integration, plus countermeasure platforms, over 15 years",
-   "assumptions": "Solution means detecting a novel human-transmissible pathogen within days of emergence and fielding a countermeasure within about 100 days."
+   "assumptions": "Solution means detecting a novel human-transmissible pathogen within days of emergence and fielding a countermeasure within about 100 days.",
+   "span_years": 15,
+   "per_year_busd": 2.0,
+   "per_year_vs_current_spend": 1.76,
+   "years_at_current_spend": 26.5
   },
   "p_solve": {
    "by2035_current": 0.07,
@@ -4092,7 +4181,11 @@
    "high": 20.0,
    "reference_class": "Satellite Earth-observing missions (CERES/EarthCARE class, ~$0.5-1B each) plus exascale computing programs (DOE Exascale Computing Project ~$1.8B)",
    "bottom_up": "1,500 FTE x 10 yr x $0.3M = $4.5B, plus $1-3B for km-scale compute and a cloud-process observing mission",
-   "assumptions": "Narrowing requires km-scale global models validated against 10+ more years of radiation-budget data; time, not money, is the main limit."
+   "assumptions": "Narrowing requires km-scale global models validated against 10+ more years of radiation-budget data; time, not money, is the main limit.",
+   "span_years": 10,
+   "per_year_busd": 0.6,
+   "per_year_vs_current_spend": 1.07,
+   "years_at_current_spend": 10.7
   },
   "p_solve": {
    "by2035_current": 0.2,
@@ -4278,7 +4371,12 @@
    "high": 800.0,
    "reference_class": "Solar photovoltaic learning curve (hundreds of billions in deployment subsidies, 2000-2020) and the 45Q credit",
    "bottom_up": "Learning-rate model: ~15% cost drop per doubling from 0.05 Mt to ~1,000 Mt needs ~14 doublings; cumulative above-market deployment cost $50-800B; R&D share $5-15B",
-   "assumptions": "Cost of solving is mostly deployment, not research; storage capacity and cheap clean energy assumed available."
+   "assumptions": "Cost of solving is mostly deployment, not research; storage capacity and cheap clean energy assumed available.",
+   "span_years": 20,
+   "span_note": "Span not stated in the bottom-up estimate; assumed.",
+   "per_year_busd": 10.0,
+   "per_year_vs_current_spend": 4.17,
+   "years_at_current_spend": 83.3
   },
   "p_solve": {
    "by2035_current": 0.02,
@@ -4459,7 +4557,11 @@
    "high": 15.0,
    "reference_class": "International Thwaites Glacier Collaboration (~$50M) scaled 20-50x; ICESat-2 (~$1B)",
    "bottom_up": "800 FTE x 12 yr x $0.35M = $3.4B, plus $1-5B for ice-penetrating radar mission, sub-shelf ocean robots and a replacement Antarctic research vessel",
-   "assumptions": "Needs basal and ocean observations under ice shelves and a decade more of satellite record."
+   "assumptions": "Needs basal and ocean observations under ice shelves and a decade more of satellite record.",
+   "span_years": 12,
+   "per_year_busd": 0.4167,
+   "per_year_vs_current_spend": 1.02,
+   "years_at_current_spend": 12.3
   },
   "p_solve": {
    "by2035_current": 0.1,
@@ -4629,7 +4731,11 @@
    "high": 40.0,
    "reference_class": "Japan's national earthquake prediction program (decades, ~$100M+/yr) which did not succeed; NSF EarthScope (~$0.2B build)",
    "bottom_up": "Dense fault-zone instrumentation (offshore geodesy, borehole strain) $2-10B plus 1,000 FTE x 15 yr x $0.3M = $4.5B",
-   "assumptions": "Assumes prediction is physically possible at all; if earthquakes are intrinsically chaotic, no budget solves it."
+   "assumptions": "Assumes prediction is physically possible at all; if earthquakes are intrinsically chaotic, no budget solves it.",
+   "span_years": 15,
+   "per_year_busd": 0.6667,
+   "per_year_vs_current_spend": 2.9,
+   "years_at_current_spend": 43.5
   },
   "p_solve": {
    "by2035_current": 0.02,
@@ -4798,7 +4904,11 @@
    "high": 10.0,
    "reference_class": "NOAA EPIC and hurricane forecast improvement program (~$20-50M/yr); big-tech AI weather efforts (~$100M/yr each)",
    "bottom_up": "1,000 FTE x 8 yr x $0.35M = $2.8B plus compute and coupled ocean-land data assimilation",
-   "assumptions": "'Solved' means reaching the practical predictability limit; intrinsic chaos caps skill regardless of spend."
+   "assumptions": "'Solved' means reaching the practical predictability limit; intrinsic chaos caps skill regardless of spend.",
+   "span_years": 8,
+   "per_year_busd": 0.375,
+   "per_year_vs_current_spend": 0.48,
+   "years_at_current_spend": 3.9
   },
   "p_solve": {
    "by2035_current": 0.35,
@@ -4984,7 +5094,11 @@
    "high": 20.0,
    "reference_class": "NEON construction (~$0.5B) and operations; Human Genome Project (~$5-6B in 2026 USD) as a data-infrastructure analogy",
    "bottom_up": "Continental biodiversity monitoring (eDNA, acoustic, remote sensing) $2-5B plus 2,000 FTE x 10 yr x $0.25M = $5B",
-   "assumptions": "Needs a decade of standardized monitoring before models can be validated against observed transitions."
+   "assumptions": "Needs a decade of standardized monitoring before models can be validated against observed transitions.",
+   "span_years": 10,
+   "per_year_busd": 0.6,
+   "per_year_vs_current_spend": 0.95,
+   "years_at_current_spend": 9.5
   },
   "p_solve": {
    "by2035_current": 0.08,
@@ -5165,7 +5279,11 @@
    "high": 60.0,
    "reference_class": "James Webb Space Telescope (~$10B, ~$13B in 2026 USD approx.) and Mars Sample Return (estimates $8-11B before cancellation)",
    "bottom_up": "HWO flagship $11-20B + a sample return or in-situ life-detection mission $5-11B + research base $0.5B/yr x 20 yr",
-   "assumptions": "Detection may never happen if life is rare; a confident null result also counts as progress but needs the same instruments."
+   "assumptions": "Detection may never happen if life is rare; a confident null result also counts as progress but needs the same instruments.",
+   "span_years": 20,
+   "per_year_busd": 1.25,
+   "per_year_vs_current_spend": 1.08,
+   "years_at_current_spend": 21.6
   },
   "p_solve": {
    "by2035_current": 0.04,
@@ -5346,7 +5464,12 @@
    "high": 150.0,
    "reference_class": "Apollo (~$26B nominal, ~$250B+ in 2026 USD approx.) and Starship development to date (reported ~$5B+ by 2024)",
    "bottom_up": "Reusable heavy launch to maturity $15-30B, nuclear propulsion flight demo $3-10B, orbital manufacturing platforms $5-20B",
-   "assumptions": "Composite goal; launch cost likely met first, nuclear propulsion depends on federal will."
+   "assumptions": "Composite goal; launch cost likely met first, nuclear propulsion depends on federal will.",
+   "span_years": 15,
+   "span_note": "Span not stated in the bottom-up estimate; assumed.",
+   "per_year_busd": 4.0,
+   "per_year_vs_current_spend": 0.65,
+   "years_at_current_spend": 9.7
   },
   "p_solve": {
    "by2035_current": 0.25,
@@ -5539,7 +5662,12 @@
    "high": 150,
    "reference_class": "ITER (~$25-65B total) and fission first-of-a-kind plant programs (Vogtle 3-4 ~$35B)",
    "bottom_up": "5-10 parallel US concepts x $2-5B each to pilot plant, plus materials test facility (~$1-3B) and fuel-cycle/tritium work",
-   "assumptions": "'Solved' = first US plant selling >100 MWe net to the grid at <~$120/MWh with plausible path to cheaper nth-of-a-kind."
+   "assumptions": "'Solved' = first US plant selling >100 MWe net to the grid at <~$120/MWh with plausible path to cheaper nth-of-a-kind.",
+   "span_years": 15,
+   "span_note": "Span not stated in the bottom-up estimate; assumed.",
+   "per_year_busd": 3.3333,
+   "per_year_vs_current_spend": 0.74,
+   "years_at_current_spend": 11.1
   },
   "p_solve": {
    "by2035_current": 0.1,
@@ -5724,7 +5852,11 @@
    "high": 20,
    "reference_class": "Discovery of cuprates (1986, small team) vs decades of cuprate/hydride programs",
    "bottom_up": "1,000-3,000 researchers x 10 years x $0.3M plus autonomous-synthesis labs (~$0.5-1B)",
-   "assumptions": "Assumes such a material exists in reachable chemistry; if not, no spend solves it (high end reflects that)."
+   "assumptions": "Assumes such a material exists in reachable chemistry; if not, no spend solves it (high end reflects that).",
+   "span_years": 10,
+   "per_year_busd": 0.3,
+   "per_year_vs_current_spend": 1.36,
+   "years_at_current_spend": 13.6
   },
   "p_solve": {
    "by2035_current": 0.05,
@@ -5913,7 +6045,11 @@
    "high": 40,
    "reference_class": "Lithium-ion cost decline 2010-2025 (~90%), driven by EV scale-up worth hundreds of billions in manufacturing",
    "bottom_up": "R&D ~$1-2B/yr for 10 years plus first-of-a-kind deployment subsidies for 3-5 LDES chemistries",
-   "assumptions": "'Solved' = 10-100 h storage at ~$0.05/kWh levelized, deployed at GW scale; much of the cost is learning-by-doing, not research."
+   "assumptions": "'Solved' = 10-100 h storage at ~$0.05/kWh levelized, deployed at GW scale; much of the cost is learning-by-doing, not research.",
+   "span_years": 10,
+   "per_year_busd": 1.5,
+   "per_year_vs_current_spend": 0.51,
+   "years_at_current_spend": 5.1
   },
   "p_solve": {
    "by2035_current": 0.35,
@@ -6102,7 +6238,11 @@
    "high": 20,
    "reference_class": "AlphaFold/protein structure (PDB data built over ~50 years at ~$1B+ cumulative, model costs small)",
    "bottom_up": "Generate a 'PDB for materials' via autonomous labs (~$1-3B), 2,000 researchers x 10 years, plus frontier compute ~$0.3B/yr",
-   "assumptions": "'Solved' = routine in-silico prediction of synthesizable materials and key properties with experiment-level accuracy across chemistries."
+   "assumptions": "'Solved' = routine in-silico prediction of synthesizable materials and key properties with experiment-level accuracy across chemistries.",
+   "span_years": 10,
+   "per_year_busd": 0.6,
+   "per_year_vs_current_spend": 0.58,
+   "years_at_current_spend": 5.8
   },
   "p_solve": {
    "by2035_current": 0.25,
@@ -6303,7 +6443,11 @@
    "high": 25,
    "reference_class": "JCAP (2010-2020, ~$250M) produced records but no durable device; PV module cost-down program (~decades, tens of $B globally)",
    "bottom_up": "1,500 researchers x 10 years x $0.3M plus pilot plants ~$1-3B",
-   "assumptions": "'Solved' = integrated device >10% solar-to-fuel efficiency, >10-year life, fuel cost competitive with PV-plus-electrolysis."
+   "assumptions": "'Solved' = integrated device >10% solar-to-fuel efficiency, >10-year life, fuel cost competitive with PV-plus-electrolysis.",
+   "span_years": 10,
+   "per_year_busd": 0.8,
+   "per_year_vs_current_spend": 4.21,
+   "years_at_current_spend": 42.1
   },
   "p_solve": {
    "by2035_current": 0.1,
@@ -6382,12 +6526,12 @@
  },
  {
   "id": "G06",
-  "name": "Ambient-condition nitrogen fixation (a Haber\u2013Bosch alternative)",
-  "statement": "Make ammonia from N2 at near-ambient temperature and pressure (electrochemically, catalytically or biologically) at cost and scale competitive with Haber\u2013Bosch.",
+  "name": "Ambient-condition nitrogen fixation (a Haber–Bosch alternative)",
+  "statement": "Make ammonia from N2 at near-ambient temperature and pressure (electrochemically, catalytically or biologically) at cost and scale competitive with Haber–Bosch.",
   "cluster": "Energy and materials",
   "status": {
    "state": "open",
-   "detail": "Lithium-mediated electrochemical synthesis (DTU, Monash, Stanford and others) now reaches high Faradaic efficiency at tens to hundreds of mA/cm2 but with low energy efficiency and lithium consumption; many aqueous nitrogen-reduction claims were contamination artifacts. Plasma (Nitricity) and microbial (Pivot Bio) approaches are commercial niches; no route competes with Haber\u2013Bosch at scale.",
+   "detail": "Lithium-mediated electrochemical synthesis (DTU, Monash, Stanford and others) now reaches high Faradaic efficiency at tens to hundreds of mA/cm2 but with low energy efficiency and lithium consumption; many aqueous nitrogen-reduction claims were contamination artifacts. Plasma (Nitricity) and microbial (Pivot Bio) approaches are commercial niches; no route competes with Haber–Bosch at scale.",
    "date_checked": "2026-12-16",
    "sources": [
     "https://www.monash.edu/science/news-events/news/2026/new-electrode-design-breaks-key-barrier-to-greener-ammonia-production",
@@ -6478,9 +6622,13 @@
    "low": 1,
    "central": 4,
    "high": 15,
-   "reference_class": "Haber\u2013Bosch development (BASF, 1909-1913, ~small team, then industrial scale-up)",
+   "reference_class": "Haber–Bosch development (BASF, 1909-1913, ~small team, then industrial scale-up)",
    "bottom_up": "500 researchers x 10 years x $0.3M plus pilot plants ~$1-2B",
-   "assumptions": "'Solved' = ambient process at <~$600/t NH3 with renewable power, or cereal crops fixing their own nitrogen, deployable at scale."
+   "assumptions": "'Solved' = ambient process at <~$600/t NH3 with renewable power, or cereal crops fixing their own nitrogen, deployable at scale.",
+   "span_years": 10,
+   "per_year_busd": 0.4,
+   "per_year_vs_current_spend": 2.74,
+   "years_at_current_spend": 27.4
   },
   "p_solve": {
    "by2035_current": 0.15,
@@ -6498,7 +6646,7 @@
    ],
    "metric": "cost change x ammonia market plus avoided CO2 at EPA social cost of carbon (~$190/t)",
    "qualitative_only": false,
-   "basis": "Haber\u2013Bosch emits ~1% of global CO2 (~450 Mt/yr); US ~17 Mt NH3/yr; distributed production also cuts transport; modeled."
+   "basis": "Haber–Bosch emits ~1% of global CO2 (~450 Mt/yr); US ~17 Mt NH3/yr; distributed production also cuts transport; modeled."
   },
   "ai_tractability": {
    "score_0_5": 3,
@@ -6556,7 +6704,7 @@
    ],
    "why": "Well-defined techno-economic targets and multiple competing routes suit a program-manager portfolio with strict verification protocols."
   },
-  "profile": "Nearly all synthetic nitrogen fertilizer comes from the Haber\u2013Bosch process, which combines nitrogen and hydrogen at about 400 degrees Celsius and 150 to 300 atmospheres. It feeds roughly half of humanity, and it accounts for about 1 percent of global carbon dioxide emissions, mostly from the natural gas used to make hydrogen. The goal is to fix nitrogen near room temperature and pressure: electrochemically, with catalysts, or biologically by engineering microbes or crops. As of December 2026 the problem is open. Lithium-mediated electrochemistry has become reproducible, with high selectivity at useful current densities, but energy efficiency is low and it consumes lithium. Many earlier aqueous claims turned out to be contamination. US work is small: Stanford groups, Department of Energy (DOE) Basic Energy Sciences catalysis grants, National Science Foundation (NSF) awards, and startups such as Nitricity (plasma-made fertilizer) and Pivot Bio (nitrogen-fixing soil microbes). Total spending is a modeled $76-280 million a year. A focused ARPA-style program of about $1 billion, with strict isotope-labeled verification and clear cost targets, could fund electrochemical, plasma and biological routes side by side. Fault-tolerant quantum computers are often cited for simulating nitrogenase, the enzyme that fixes nitrogen in nature, which links this problem to quantum computing. AI can speed catalyst screening, but verification and field trials limit the speed-up to about 2.5 times.",
+  "profile": "Nearly all synthetic nitrogen fertilizer comes from the Haber–Bosch process, which combines nitrogen and hydrogen at about 400 degrees Celsius and 150 to 300 atmospheres. It feeds roughly half of humanity, and it accounts for about 1 percent of global carbon dioxide emissions, mostly from the natural gas used to make hydrogen. The goal is to fix nitrogen near room temperature and pressure: electrochemically, with catalysts, or biologically by engineering microbes or crops. As of December 2026 the problem is open. Lithium-mediated electrochemistry has become reproducible, with high selectivity at useful current densities, but energy efficiency is low and it consumes lithium. Many earlier aqueous claims turned out to be contamination. US work is small: Stanford groups, Department of Energy (DOE) Basic Energy Sciences catalysis grants, National Science Foundation (NSF) awards, and startups such as Nitricity (plasma-made fertilizer) and Pivot Bio (nitrogen-fixing soil microbes). Total spending is a modeled $76-280 million a year. A focused ARPA-style program of about $1 billion, with strict isotope-labeled verification and clear cost targets, could fund electrochemical, plasma and biological routes side by side. Fault-tolerant quantum computers are often cited for simulating nitrogenase, the enzyme that fixes nitrogen in nature, which links this problem to quantum computing. AI can speed catalyst screening, but verification and field trials limit the speed-up to about 2.5 times.",
   "gaps": "No measured federal breakout; Monash 2026 result not read in detail; Pivot Bio and Nitricity finances not verified; paper counts estimated."
  },
  {
@@ -6672,7 +6820,12 @@
    "high": 60,
    "reference_class": "Leading-edge semiconductor fab (~$20B) and PsiQuantum's planned utility-scale sites (~$1B+ each with public support)",
    "bottom_up": "3-5 serious US contenders x $3-10B each to a ~100-1,000 logical-qubit machine, plus cryogenics, photonics and control supply chains",
-   "assumptions": "'Solved' = >=100 logical qubits at <=1e-6 logical error running a commercially useful algorithm (DARPA QBI 'utility-scale' sense)."
+   "assumptions": "'Solved' = >=100 logical qubits at <=1e-6 logical error running a commercially useful algorithm (DARPA QBI 'utility-scale' sense).",
+   "span_years": 10,
+   "span_note": "Span not stated in the bottom-up estimate; assumed.",
+   "per_year_busd": 2.5,
+   "per_year_vs_current_spend": 0.43,
+   "years_at_current_spend": 4.3
   },
   "p_solve": {
    "by2035_current": 0.45,
@@ -6863,7 +7016,11 @@
    "high": 30.0,
    "reference_class": "Human Genome Project (about $2.7B nominal 1990-2003, roughly $5B in 2026 dollars, approx. CPI-adjusted) plus a decade of a dedicated instrument-and-automation center",
    "bottom_up": "1,500 researchers x 20 years x $400k fully loaded = $12B, less if automated chemistry cuts the people needed; plus about $1B of robotic prebiotic-chemistry facilities and planetary sample analysis.",
-   "assumptions": "Success defined as one demonstrated, reproducible route from geochemically plausible starting materials to a self-replicating, evolving system, with a rate estimate; not a proof that this was the historical route."
+   "assumptions": "Success defined as one demonstrated, reproducible route from geochemically plausible starting materials to a self-replicating, evolving system, with a rate estimate; not a proof that this was the historical route.",
+   "span_years": 20,
+   "per_year_busd": 0.45,
+   "per_year_vs_current_spend": 6.12,
+   "years_at_current_spend": 122.5
   },
   "p_solve": {
    "by2035_current": 0.05,
@@ -7052,7 +7209,11 @@
    "high": 120.0,
    "reference_class": "Human Genome Project plus the BRAIN Initiative; a data-generation problem with a theory gap on top",
    "bottom_up": "8,000 researchers x 20 years x $300k = $48B, plus roughly $5B of imaging, perturbation and organoid facilities.",
-   "assumptions": "Success means predicting, for a chosen model organism, adult form and major trait changes from sequence plus environment, with quantitative accuracy and transfer to at least one other species."
+   "assumptions": "Success means predicting, for a chosen model organism, adult form and major trait changes from sequence plus environment, with quantitative accuracy and transfer to at least one other species.",
+   "span_years": 20,
+   "per_year_busd": 1.75,
+   "per_year_vs_current_spend": 1.09,
+   "years_at_current_spend": 21.7
   },
   "p_solve": {
    "by2035_current": 0.05,
@@ -7249,7 +7410,11 @@
    "high": 80.0,
    "reference_class": "Human Genome Project for the measurement layer plus the BRAIN Initiative for the dynamics layer",
    "bottom_up": "5,000 researchers x 15 years x $350k = $26B, plus roughly $3B of phosphoproteomics, chemical-probe and automated perturbation infrastructure.",
-   "assumptions": "Success means a model that predicts, for a given human cell type and perturbation, the signaling and phenotypic response well enough to pick drug targets and combinations prospectively, validated out of distribution."
+   "assumptions": "Success means a model that predicts, for a given human cell type and perturbation, the signaling and phenotypic response well enough to pick drug targets and combinations prospectively, validated out of distribution.",
+   "span_years": 15,
+   "per_year_busd": 1.6667,
+   "per_year_vs_current_spend": 0.18,
+   "years_at_current_spend": 2.7
   },
   "p_solve": {
    "by2035_current": 0.1,
@@ -7448,7 +7613,11 @@
    "high": 1.5,
    "reference_class": "A mid-size mathematics program (a Simons Collaboration costs tens of millions over a decade); this is a theory problem with no instruments",
    "bottom_up": "150 researchers x 15 years x $250k = $560M, minus a large AI discount because the certificates are machine-checkable.",
-   "assumptions": "Success means decidable or near-decidable structural criteria for oscillation and multistationarity in mass-action networks of biologically relevant size, with machine-checkable certificates."
+   "assumptions": "Success means decidable or near-decidable structural criteria for oscillation and multistationarity in mass-action networks of biologically relevant size, with machine-checkable certificates.",
+   "span_years": 15,
+   "per_year_busd": 0.02,
+   "per_year_vs_current_spend": 0.67,
+   "years_at_current_spend": 10.0
   },
   "p_solve": {
    "by2035_current": 0.2,
@@ -7641,7 +7810,11 @@
    "high": 70.0,
    "reference_class": "BRAIN Initiative scale data generation plus exascale computing investment",
    "bottom_up": "2,500 researchers x 15 years x $300k = $11B, plus $3-10B of measurement (proteomics, imaging, kinetics) and dedicated compute.",
-   "assumptions": "Success means a simulation of a human cell type that predicts unseen genetic and chemical perturbations at useful accuracy; a minimal bacterium is the stepping stone, not the target."
+   "assumptions": "Success means a simulation of a human cell type that predicts unseen genetic and chemical perturbations at useful accuracy; a minimal bacterium is the stepping stone, not the target.",
+   "span_years": 15,
+   "per_year_busd": 1.3333,
+   "per_year_vs_current_spend": 2.49,
+   "years_at_current_spend": 37.4
   },
   "p_solve": {
    "by2035_current": 0.12,
@@ -7840,7 +8013,11 @@
    "high": 90.0,
    "reference_class": "Human Genome Project for the data layer plus Operation Warp Speed (about $18B) for the clinical validation layer",
    "bottom_up": "6,000 researchers x 15 years x $350k = $31B, plus roughly $5B of paired-receptor and HLA-diverse cohort sequencing and functional assays.",
-   "assumptions": "Success means prospective prediction of receptor-antigen recognition and of response magnitude for unseen epitopes across HLA diversity, validated in human cohorts."
+   "assumptions": "Success means prospective prediction of receptor-antigen recognition and of response magnitude for unseen epitopes across HLA diversity, validated in human cohorts.",
+   "span_years": 15,
+   "per_year_busd": 2.0,
+   "per_year_vs_current_spend": 0.25,
+   "years_at_current_spend": 3.7
   },
   "p_solve": {
    "by2035_current": 0.12,
@@ -7914,7 +8091,7 @@
     },
     {
      "id": "D01",
-     "weight": 0.25,
+     "weight": 0.4,
      "mechanism": "Neoantigen selection governs whether immunotherapy controls metastatic disease."
     },
     {
@@ -8039,7 +8216,11 @@
    "high": 60.0,
    "reference_class": "Framingham-style long-run cohorts plus a decade of interventional trials; closer to Operation Warp Speed in clinical throughput than to the Human Genome Project",
    "bottom_up": "3,000 researchers x 15 years x $300k = $13.5B, plus roughly $5B of gnotobiotic facilities, standardized cohort recruitment and randomized intervention trials.",
-   "assumptions": "Success means validated causal models for several major conditions, good enough that a designed microbial or metabolite intervention produces a predicted clinical effect."
+   "assumptions": "Success means validated causal models for several major conditions, good enough that a designed microbial or metabolite intervention produces a predicted clinical effect.",
+   "span_years": 15,
+   "per_year_busd": 1.2,
+   "per_year_vs_current_spend": 0.76,
+   "years_at_current_spend": 11.4
   },
   "p_solve": {
    "by2035_current": 0.07,
@@ -8233,7 +8414,11 @@
    "high": 30.0,
    "reference_class": "Human Genome Project scale for the integration effort, plus a national foundry; the parts are cheap, the integration is not",
    "bottom_up": "1,200 researchers x 15 years x $350k = $6.3B, plus roughly $1-2B of automated assembly, microfluidics and analytical facilities.",
-   "assumptions": "Success means a cell assembled from defined, non-living components that replicates itself for many generations without being seeded by an existing cell."
+   "assumptions": "Success means a cell assembled from defined, non-living components that replicates itself for many generations without being seeded by an existing cell.",
+   "span_years": 15,
+   "per_year_busd": 0.5333,
+   "per_year_vs_current_spend": 2.38,
+   "years_at_current_spend": 35.6
   },
   "p_solve": {
    "by2035_current": 0.1,
@@ -8332,7 +8517,7 @@
   "statement": "All nontrivial zeros of the Riemann zeta function, and of every Dirichlet L-function, have real part 1/2.",
   "status": {
    "state": "claimed solution",
-   "detail": "Alp\u00f6ge (Anthropic) with Claude released a Lean proof of RH for all Dirichlet L-functions on Nov 20, 2026 (about 17.4M lines). Lean FRO and Mathlib certified kernel acceptance Nov 21, and independent kernels (nanoda and others) accept it. A human audit that the formal statement matches the intended one is still pending, and there is no refereed human-readable paper. Clay relabelled RH 'Active'. OpenAI's Dec 12 manuscript claims the extended RH (Dedekind zeta), and Rubinstein's Lean re-check passed. Masullo's all-human 940-page draft (Nov 20) has reported problems.",
+   "detail": "Alpöge (Anthropic) with Claude released a Lean proof of RH for all Dirichlet L-functions on Nov 20, 2026 (about 17.4M lines). Lean FRO and Mathlib certified kernel acceptance Nov 21, and independent kernels (nanoda and others) accept it. A human audit that the formal statement matches the intended one is still pending, and there is no refereed human-readable paper. Clay relabelled RH 'Active'. OpenAI's Dec 12 manuscript claims the extended RH (Dedekind zeta), and Rubinstein's Lean re-check passed. Masullo's all-human 940-page draft (Nov 20) has reported problems.",
    "date_checked": "2026-12-16",
    "sources": [
     "https://arxiv.org/pdf/2612.09198",
@@ -8348,7 +8533,7 @@
   "year_posed": 1859,
   "key_us_groups": [
    {
-    "name": "Anthropic (Levent Alp\u00f6ge, Luke Sernau)",
+    "name": "Anthropic (Levent Alpöge, Luke Sernau)",
     "type": "corporate/AI lab",
     "role": "Claude-assisted Lean proof, Nov 2026"
    },
@@ -8392,12 +8577,12 @@
     4
    ],
    "ai_lab_compute": [
-    5,
-    50
+    29.2,
+    219.2
    ],
    "total": [
-    9,
-    63
+    38.2,
+    282.2
    ],
    "year": 2026,
    "kind": "modeled",
@@ -8408,7 +8593,12 @@
     "https://www.scientificamerican.com/article/can-u-s-math-research-survive-nsf-funding-cuts/",
     "https://www.simonsfoundation.org/wp-content/uploads/2026/07/Simons-Foundation-Fact-Sheet.pdf",
     "https://www.npr.org/2026/09/22/nx-s1-5968588/openai-navier-stokes-problem-mathematicians-learn-little"
-   ]
+   ],
+   "academic_total_first_pass": [
+    9,
+    63
+   ],
+   "lab_compute_method": "Modeled: US frontier labs and math-AI startups spend about $200M-1.5B a year of compute on research mathematics in 2026 (one Navier-Stokes campaign cost several million dollars; Harmonic, Axiom and Math Inc raised over $250M combined; OpenAI, Google DeepMind and others run math programs). Split across the 13 math problems in proportion to academic spend. Low confidence."
   },
   "us_fte_researchers": {
    "range": [
@@ -8429,9 +8619,14 @@
    "low": 0.002,
    "central": 0.01,
    "high": 0.5,
-   "reference_class": "2026 AI-lab proof campaigns (OpenAI Navier-Stokes: $6-10M in tokens); Perelman-Poincar\u00e9 verification (~3 years, a few teams)",
+   "reference_class": "2026 AI-lab proof campaigns (OpenAI Navier-Stokes: $6-10M in tokens); Perelman-Poincaré verification (~3 years, a few teams)",
    "bottom_up": "remaining cost is verification: 20-60 expert-years x $0.3M plus checking compute; high case = claim fails and a renewed AI-plus-human campaign is needed",
-   "assumptions": "Lean kernel acceptance holds; the open question is mainly statement fidelity and human understanding"
+   "assumptions": "Lean kernel acceptance holds; the open question is mainly statement fidelity and human understanding",
+   "pricing": "proof-bound: remaining cost is verification; the AI compute was already spent (several million dollars per campaign in 2026)",
+   "span_years": 3,
+   "per_year_busd": 0.0033,
+   "per_year_vs_current_spend": 0.03,
+   "years_at_current_spend": 0.1
   },
   "p_solve": {
    "by2035_current": 0.85,
@@ -8443,13 +8638,28 @@
   },
   "value_if_solved": {
    "usd_billions": [
-    0.5,
-    3,
-    20
+    0.12,
+    1.14,
+    5.06
    ],
-   "metric": "option value (knowledge, downstream number theory, results conditional on GRH become unconditional, e.g. deterministic Miller primality test)",
-   "qualitative_only": true,
-   "basis": "lower bound; willingness-to-pay proxy = cumulative US funding of analytic number theory plus prize; not a market estimate"
+   "metric": "citation-propagated instrumental value (US): value of research that builds on the problem's literature, passed upstream through citations with a per-link discount, times the boost a solution gives its literature; PV 2026-2050 at 3%",
+   "qualitative_only": false,
+   "basis": "Citation value graph (Dec 18 2026): OpenAlex field-to-field reference matrix, problem literature citations 2019-2023, US R&D by field x ~$5 social benefit per $1, solution boost calibrated on 8 solved problems vs 8 unsolved controls. Excludes intrinsic knowledge value and transformative tails with no citation history. See value-graph/ and the doc \"Citation-based value of math and physics problems\".",
+   "relative_to_M01": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "first_pass": {
+    "usd_billions": [
+     0.5,
+     3,
+     20
+    ],
+    "metric": "option value (knowledge, downstream number theory, results conditional on GRH become unconditional, e.g. deterministic Miller primality test)",
+    "qualitative_only": true,
+    "basis": "lower bound; willingness-to-pay proxy = cumulative US funding of analytic number theory plus prize; not a market estimate"
+   }
   },
   "ai_tractability": {
    "score_0_5": 5,
@@ -8511,17 +8721,17 @@
    ],
    "why": "what is left is audit, exposition and absorbing the ideas into the field; a $10-50M verification and exposition consortium is enough"
   },
-  "profile": "The Riemann Hypothesis (RH), posed by Bernhard Riemann in 1859, says that every nontrivial zero of the zeta function lies on the line with real part 1/2. The generalized version (GRH) says the same for Dirichlet L-functions. It controls how regularly the primes are spread out, and thousands of theorems are proved 'assuming GRH'. On November 20, 2026, Anthropic mathematician Levent Alp\u00f6ge released a proof made with Claude, the company's AI model. It came only as Lean code, about 17.4 million lines in 175,187 files; Lean is a proof assistant that checks every step mechanically. The Lean Focused Research Organization (FRO) and Mathlib certified kernel acceptance the next day, and five or more independent checkers agree. Two things are still missing: a human audit that the formal statement says exactly what RH says, and a refereed human-readable paper. The Clay Mathematics Institute relabelled the problem 'Active'. On December 12, OpenAI posted a separate claimed proof of the extended RH, and an independent Lean re-check passed. Before 2026, US work was small: perhaps 150 to 400 researchers in analytic number theory, funded mainly by the National Science Foundation (NSF) Division of Mathematical Sciences (DMS), the Simons Foundation and the American Institute of Mathematics, at a modeled $5-15M a year. Human effort since 1859 is plausibly 5,000-20,000 researcher-years (modeled), or about $1-5B in 2026 dollars. The AI effort is undisclosed. In August, Anthropic's partial result raised the proven share of zeros on the critical line from 41.6% to 67.2%, and the full proof followed about three months later. Our modeled estimate of the decisive phase is 1-3 humans and $1-30M of compute. A focused effort now means paying for verification and exposition, not discovery.",
-  "gaps": "Anthropic has not disclosed compute, tokens, wall-clock time, team size or cost, so the AI-effort figures are modeled by analogy with OpenAI's Navier-Stokes run. One secondary source mentions a Nov 23 'Stupid things I did' post by Alp\u00f6ge described as a retraction; its scope is unclear and should be checked against the primary source. Status of the formal-statement audit after Dec 4 is unknown. NSF DMS budget documents and OpenAlex could not be fetched, so spend and paper counts are estimates. The human-effort cumulative figure (5k-20k researcher-years since 1859) is a rough analogy, not measured.",
+  "profile": "The Riemann Hypothesis (RH), posed by Bernhard Riemann in 1859, says that every nontrivial zero of the zeta function lies on the line with real part 1/2. The generalized version (GRH) says the same for Dirichlet L-functions. It controls how regularly the primes are spread out, and thousands of theorems are proved 'assuming GRH'. On November 20, 2026, Anthropic mathematician Levent Alpöge released a proof made with Claude, the company's AI model. It came only as Lean code, about 17.4 million lines in 175,187 files; Lean is a proof assistant that checks every step mechanically. The Lean Focused Research Organization (FRO) and Mathlib certified kernel acceptance the next day, and five or more independent checkers agree. Two things are still missing: a human audit that the formal statement says exactly what RH says, and a refereed human-readable paper. The Clay Mathematics Institute relabelled the problem 'Active'. On December 12, OpenAI posted a separate claimed proof of the extended RH, and an independent Lean re-check passed. Before 2026, US work was small: perhaps 150 to 400 researchers in analytic number theory, funded mainly by the National Science Foundation (NSF) Division of Mathematical Sciences (DMS), the Simons Foundation and the American Institute of Mathematics, at a modeled $5-15M a year. Human effort since 1859 is plausibly 5,000-20,000 researcher-years (modeled), or about $1-5B in 2026 dollars. The AI effort is undisclosed. In August, Anthropic's partial result raised the proven share of zeros on the critical line from 41.6% to 67.2%, and the full proof followed about three months later. Our modeled estimate of the decisive phase is 1-3 humans and $1-30M of compute. A focused effort now means paying for verification and exposition, not discovery.",
+  "gaps": "Anthropic has not disclosed compute, tokens, wall-clock time, team size or cost, so the AI-effort figures are modeled by analogy with OpenAI's Navier-Stokes run. One secondary source mentions a Nov 23 'Stupid things I did' post by Alpöge described as a retraction; its scope is unclear and should be checked against the primary source. Status of the formal-statement audit after Dec 4 is unknown. NSF DMS budget documents and OpenAlex could not be fetched, so spend and paper counts are estimates. The human-effort cumulative figure (5k-20k researcher-years since 1859) is a rough analogy, not measured.",
   "cluster": "Mathematics and theoretical computer science"
  },
  {
   "id": "M02",
-  "name": "Navier\u2013Stokes existence and smoothness",
+  "name": "Navier–Stokes existence and smoothness",
   "statement": "Prove that smooth 3D incompressible Navier-Stokes solutions exist for all time, or exhibit finite-time blowup (any of Clay's statements A-D).",
   "status": {
    "state": "claimed solution",
-   "detail": "OpenAI claimed finite-time blowup with smooth forcing (Clay statements C/D) on Sep 8, 2026, with a 166-page proof and a Lean formalization. Clay said on Sep 11 that the problem 'has apparently been settled' and relabelled it 'Active'; its prize process needs publication plus two years. Disputes: whether the Lean statement matches Fefferman's (Hales; Bastounis-Circelli-Hansen arXiv:2610.08144), and whether forcing near the singularity is essential (Constantin-Ignatova-Vicol). The unforced problem remains open, and priority with C\u00f3rdoba, Mart\u00ednez-Zoroa and Buckmaster is disputed.",
+   "detail": "OpenAI claimed finite-time blowup with smooth forcing (Clay statements C/D) on Sep 8, 2026, with a 166-page proof and a Lean formalization. Clay said on Sep 11 that the problem 'has apparently been settled' and relabelled it 'Active'; its prize process needs publication plus two years. Disputes: whether the Lean statement matches Fefferman's (Hales; Bastounis-Circelli-Hansen arXiv:2610.08144), and whether forcing near the singularity is essential (Constantin-Ignatova-Vicol). The unforced problem remains open, and priority with Córdoba, Martínez-Zoroa and Buckmaster is disputed.",
    "date_checked": "2026-12-16",
    "sources": [
     "https://www.quantamagazine.org/ai-has-solved-one-of-maths-1-million-millennium-prize-problems-20260908/",
@@ -8553,7 +8763,7 @@
     "role": "computer-assisted Euler blowup (2022)"
    },
    {
-    "name": "Brown University (Javier G\u00f3mez-Serrano)",
+    "name": "Brown University (Javier Gómez-Serrano)",
     "type": "university",
     "role": "computer-assisted singularities; Google DeepMind collaboration"
    }
@@ -8572,12 +8782,12 @@
     4
    ],
    "ai_lab_compute": [
-    6,
-    30
+    30.1,
+    225.5
    ],
    "total": [
-    12,
-    50
+    42.1,
+    275.5
    ],
    "year": 2026,
    "kind": "modeled",
@@ -8588,7 +8798,12 @@
     "https://www.scientificamerican.com/article/can-u-s-math-research-survive-nsf-funding-cuts/",
     "https://www.simonsfoundation.org/wp-content/uploads/2026/07/Simons-Foundation-Fact-Sheet.pdf",
     "https://www.npr.org/2026/09/22/nx-s1-5968588/openai-navier-stokes-problem-mathematicians-learn-little"
-   ]
+   ],
+   "academic_total_first_pass": [
+    12,
+    50
+   ],
+   "lab_compute_method": "Modeled: US frontier labs and math-AI startups spend about $200M-1.5B a year of compute on research mathematics in 2026 (one Navier-Stokes campaign cost several million dollars; Harmonic, Axiom and Math Inc raised over $250M combined; OpenAI, Google DeepMind and others run math programs). Split across the 13 math problems in proportion to academic spend. Low confidence."
   },
   "us_fte_researchers": {
    "range": [
@@ -8611,7 +8826,12 @@
    "high": 0.3,
    "reference_class": "OpenAI NS campaign: 10,000 agents, 88h + 17h formalization, ~130B output tokens, $6-10M (NPR, list price)",
    "bottom_up": "remaining: statement-fidelity audit and rewrite 20-50 expert-years x $0.3M; unforced case would need a new campaign ($50-300M)",
-   "assumptions": "forced blowup meets Clay's statement C/D; unforced case counted only in high case"
+   "assumptions": "forced blowup meets Clay's statement C/D; unforced case counted only in high case",
+   "pricing": "proof-bound: remaining cost is verification; the AI compute was already spent (several million dollars per campaign in 2026)",
+   "span_years": 3,
+   "per_year_busd": 0.0067,
+   "per_year_vs_current_spend": 0.06,
+   "years_at_current_spend": 0.2
   },
   "p_solve": {
    "by2035_current": 0.85,
@@ -8623,13 +8843,28 @@
   },
   "value_if_solved": {
    "usd_billions": [
-    0.3,
-    2,
-    10
+    0.06,
+    0.58,
+    2.51
    ],
-   "metric": "option value (insight into turbulence and numerical methods)",
-   "qualitative_only": true,
-   "basis": "lower bound; the claimed proof teaches little so far (G\u00f3mez-Serrano, Maynard, NPR), so near-term practical value is low"
+   "metric": "citation-propagated instrumental value (US): value of research that builds on the problem's literature, passed upstream through citations with a per-link discount, times the boost a solution gives its literature; PV 2026-2050 at 3%",
+   "qualitative_only": false,
+   "basis": "Citation value graph (Dec 18 2026): OpenAlex field-to-field reference matrix, problem literature citations 2019-2023, US R&D by field x ~$5 social benefit per $1, solution boost calibrated on 8 solved problems vs 8 unsolved controls. Excludes intrinsic knowledge value and transformative tails with no citation history. See value-graph/ and the doc \"Citation-based value of math and physics problems\".",
+   "relative_to_M01": [
+    0.47,
+    0.5,
+    0.55
+   ],
+   "first_pass": {
+    "usd_billions": [
+     0.3,
+     2,
+     10
+    ],
+    "metric": "option value (insight into turbulence and numerical methods)",
+    "qualitative_only": true,
+    "basis": "lower bound; the claimed proof teaches little so far (Gómez-Serrano, Maynard, NPR), so near-term practical value is low"
+   }
   },
   "ai_tractability": {
    "score_0_5": 5,
@@ -8681,7 +8916,7 @@
    ],
    "why": "what is left is audit, a human-readable rewrite and the unforced case, which suits a small consortium or prize"
   },
-  "profile": "The Navier\u2013Stokes problem asks whether the equations for an incompressible viscous fluid in three dimensions always keep smooth solutions, or whether a solution can blow up in finite time. Jean Leray framed it in 1934, and the Clay Mathematics Institute made it a Millennium Prize problem in 2000. On September 8, 2026, OpenAI claimed a blowup construction with smooth forcing, which corresponds to Clay's statements C and D. The proof was formally checked in Lean, a proof assistant. About 10,000 AI agents worked for 88 hours and exchanged nearly 5 million messages, then a model spent 17 more hours on the formalization. NPR reports about 130 billion output tokens, costing $6-10M at list price, and $15-20M across all of OpenAI's searches. Clay said the problem 'has apparently been settled' but keeps its slow prize process. Critics question whether the Lean statement matches the official one and note that the unforced case is still open. Specialists say the 166-page paper is correct but hard to learn from. Human work since 1934 plausibly totals 1,000-3,000 researcher-years (modeled), roughly $0.3-0.8B. The AI run relied on human computer-assisted blowup work by Hou, C\u00f3rdoba and Mart\u00ednez-Zoroa, Buckmaster and G\u00f3mez-Serrano. US funding is mainly NSF DMS and the Simons Foundation, a modeled $6-20M a year before the AI-lab compute. What remains is a funded audit, a readable rewrite and a program on the unforced case. AI tractability is the highest in this survey.",
+  "profile": "The Navier–Stokes problem asks whether the equations for an incompressible viscous fluid in three dimensions always keep smooth solutions, or whether a solution can blow up in finite time. Jean Leray framed it in 1934, and the Clay Mathematics Institute made it a Millennium Prize problem in 2000. On September 8, 2026, OpenAI claimed a blowup construction with smooth forcing, which corresponds to Clay's statements C and D. The proof was formally checked in Lean, a proof assistant. About 10,000 AI agents worked for 88 hours and exchanged nearly 5 million messages, then a model spent 17 more hours on the formalization. NPR reports about 130 billion output tokens, costing $6-10M at list price, and $15-20M across all of OpenAI's searches. Clay said the problem 'has apparently been settled' but keeps its slow prize process. Critics question whether the Lean statement matches the official one and note that the unforced case is still open. Specialists say the 166-page paper is correct but hard to learn from. Human work since 1934 plausibly totals 1,000-3,000 researcher-years (modeled), roughly $0.3-0.8B. The AI run relied on human computer-assisted blowup work by Hou, Córdoba and Martínez-Zoroa, Buckmaster and Gómez-Serrano. US funding is mainly NSF DMS and the Simons Foundation, a modeled $6-20M a year before the AI-lab compute. What remains is a funded audit, a readable rewrite and a program on the unforced case. AI tractability is the highest in this survey.",
   "gaps": "OpenAI team size and hardware were not disclosed; the token cost is at list price, and internal cost is likely lower. Human cumulative effort is modeled. Whether Clay will treat the forced construction as a full solution is not yet decided. The status of the Lean-fidelity dispute after October was not re-checked because the search budget ran out.",
   "cluster": "Mathematics and theoretical computer science"
  },
@@ -8691,7 +8926,7 @@
   "statement": "Decide whether every problem whose solutions can be verified in polynomial time can also be solved in polynomial time.",
   "status": {
    "state": "open",
-   "detail": "No claim on P vs NP itself. OpenAI (Oct 17, revised Oct 25) and Anthropic (Oct 26) each claim a subexponential-time 3-SAT algorithm (2^{\u03b5n}\u00b7poly for every \u03b5>0), which would refute the Exponential Time Hypothesis (ETH). Kintali posted a simplification on Oct 26, and a comment says the Lean statement is slightly weaker than the paper. Not independently confirmed as of late October. Even if true, it leaves P vs NP open.",
+   "detail": "No claim on P vs NP itself. OpenAI (Oct 17, revised Oct 25) and Anthropic (Oct 26) each claim a subexponential-time 3-SAT algorithm (2^{εn}·poly for every ε>0), which would refute the Exponential Time Hypothesis (ETH). Kintali posted a simplification on Oct 26, and a comment says the Lean statement is slightly weaker than the paper. Not independently confirmed as of late October. Even if true, it leaves P vs NP open.",
    "date_checked": "2026-12-16",
    "sources": [
     "https://www.johndcook.com/blog/2026/10/27/eth-false/",
@@ -8737,12 +8972,12 @@
     8
    ],
    "ai_lab_compute": [
-    1,
-    20
+    34.1,
+    255.5
    ],
    "total": [
-    14,
-    55
+    48.1,
+    310.5
    ],
    "year": 2026,
    "kind": "modeled",
@@ -8753,7 +8988,12 @@
     "https://www.scientificamerican.com/article/can-u-s-math-research-survive-nsf-funding-cuts/",
     "https://www.simonsfoundation.org/wp-content/uploads/2026/07/Simons-Foundation-Fact-Sheet.pdf",
     "https://www.npr.org/2026/09/22/nx-s1-5968588/openai-navier-stokes-problem-mathematicians-learn-little"
-   ]
+   ],
+   "academic_total_first_pass": [
+    14,
+    55
+   ],
+   "lab_compute_method": "Modeled: US frontier labs and math-AI startups spend about $200M-1.5B a year of compute on research mathematics in 2026 (one Navier-Stokes campaign cost several million dollars; Harmonic, Axiom and Math Inc raised over $250M combined; OpenAI, Google DeepMind and others run math programs). Split across the 13 math problems in proportion to academic spend. Low confidence."
   },
   "us_fte_researchers": {
    "range": [
@@ -8771,12 +9011,24 @@
    "source": "estimate (computational complexity, ECCC plus conferences); OpenAlex blocked"
   },
   "cost_to_solve_busd": {
-   "low": 0.5,
-   "central": 5,
-   "high": 50,
+   "low": 0.021,
+   "central": 0.462,
+   "high": 20.018,
    "reference_class": "unsolved after ~55 years with known barriers (relativization, natural proofs, algebrization); compare Fermat (358 years)",
-   "bottom_up": "5,000-50,000 researcher-years x $0.3M, plus AI compute of the same order",
-   "assumptions": "needs a new conceptual framework; AI speedup partly offset by the known barriers"
+   "bottom_up": "AI compute for 15,000 researcher-year equivalents at about $30k each (range $10k-100k; 2026 prices, falling about 35%/yr), plus 20-60 expert-years of refereeing and Lean formalization ($6-18M). Calibrated on the 2026 Navier-Stokes campaign: about 10,000 agents for 88 hours, several million dollars of compute.",
+   "assumptions": "needs a new conceptual framework; AI speedup partly offset by the known barriers",
+   "first_pass": {
+    "low": 0.5,
+    "central": 5,
+    "high": 50,
+    "bottom_up": "5,000-50,000 researcher-years x $0.3M, plus AI compute of the same order"
+   },
+   "pricing": "proof-bound: AI compute plus human verification",
+   "span_years": 3,
+   "span_note": "A compute campaign plus verification once AI capability suffices; the date is set by capability, not by budget.",
+   "per_year_busd": 0.154,
+   "per_year_vs_current_spend": 1.26,
+   "years_at_current_spend": 3.8
   },
   "p_solve": {
    "by2035_current": 0.07,
@@ -8788,13 +9040,29 @@
   },
   "value_if_solved": {
    "usd_billions": [
-    5,
-    50,
-    5000
+    0.04,
+    0.36,
+    1.28
    ],
-   "metric": "option value: P=NP (unlikely) would transform optimization and break much cryptography; P\u2260NP confirms crypto foundations",
-   "qualitative_only": true,
-   "basis": "lower bound; the high tail reflects the small probability that P=NP with a practical algorithm"
+   "metric": "citation-propagated instrumental value (US): value of research that builds on the problem's literature, passed upstream through citations with a per-link discount, times the boost a solution gives its literature; PV 2026-2050 at 3%",
+   "qualitative_only": false,
+   "basis": "Citation value graph (Dec 18 2026): OpenAlex field-to-field reference matrix, problem literature citations 2019-2023, US R&D by field x ~$5 social benefit per $1, solution boost calibrated on 8 solved problems vs 8 unsolved controls. Excludes intrinsic knowledge value and transformative tails with no citation history. See value-graph/ and the doc \"Citation-based value of math and physics problems\".",
+   "relative_to_M01": [
+    0.2,
+    0.3,
+    0.46
+   ],
+   "first_pass": {
+    "usd_billions": [
+     5,
+     50,
+     5000
+    ],
+    "metric": "option value: P=NP (unlikely) would transform optimization and break much cryptography; P≠NP confirms crypto foundations",
+    "qualitative_only": true,
+    "basis": "lower bound; the high tail reflects the small probability that P=NP with a practical algorithm"
+   },
+   "tail_scenario": "A practical P = NP algorithm (very unlikely) would be worth trillions; kept as a named scenario, not in the median. First pass high case: $5,000B."
   },
   "ai_tractability": {
    "score_0_5": 4,
@@ -8852,13 +9120,13 @@
    ],
    "why": "needs new ideas plus massive AI search; theorists to steer and judge, labs to provide compute"
   },
-  "profile": "P vs NP, posed by Stephen Cook in 1971, asks whether every problem whose answer can be checked quickly can also be solved quickly. Most researchers expect P \u2260 NP. A proof would put modern cryptography on firm ground, and a surprise P = NP would change optimization and break much of today's encryption. As of December 2026 the problem is open. The closest event of the year was a related claim: in October, OpenAI and then Anthropic each posted an algorithm that would solve 3-SAT in time 2^{\u03b5n} for every \u03b5 > 0. That would refute the Exponential Time Hypothesis (ETH), a standard assumption that 3-SAT needs exponential time. Shiva Kintali posted a simplification, and a reader noted that the Lean-formalized statement is slightly weaker than the paper's. No independent confirmation was found. A refuted ETH would overturn many fine-grained hardness results but would not decide P vs NP. US complexity theory has perhaps 300-700 researchers, funded through the NSF Computer and Information Science and Engineering (CISE) Algorithmic Foundations program, the Simons Institute at Berkeley and university budgets: a modeled $15-55M a year. Known barriers (relativization, natural proofs, algebrization) rule out most current techniques. A focused Tier 3 effort would pair top theorists with AI-lab compute and formal verification, and even then the odds by 2050 stay well below one half. AI tractability is high in principle, because proofs can be checked automatically, but no route to a proof is known.",
+  "profile": "P vs NP, posed by Stephen Cook in 1971, asks whether every problem whose answer can be checked quickly can also be solved quickly. Most researchers expect P ≠ NP. A proof would put modern cryptography on firm ground, and a surprise P = NP would change optimization and break much of today's encryption. As of December 2026 the problem is open. The closest event of the year was a related claim: in October, OpenAI and then Anthropic each posted an algorithm that would solve 3-SAT in time 2^{εn} for every ε > 0. That would refute the Exponential Time Hypothesis (ETH), a standard assumption that 3-SAT needs exponential time. Shiva Kintali posted a simplification, and a reader noted that the Lean-formalized statement is slightly weaker than the paper's. No independent confirmation was found. A refuted ETH would overturn many fine-grained hardness results but would not decide P vs NP. US complexity theory has perhaps 300-700 researchers, funded through the NSF Computer and Information Science and Engineering (CISE) Algorithmic Foundations program, the Simons Institute at Berkeley and university budgets: a modeled $15-55M a year. Known barriers (relativization, natural proofs, algebrization) rule out most current techniques. A focused Tier 3 effort would pair top theorists with AI-lab compute and formal verification, and even then the odds by 2050 stay well below one half. AI tractability is high in principle, because proofs can be checked automatically, but no route to a proof is known.",
   "gaps": "ETH-refutation status after late October not re-checked (search budget exhausted); compute and team size for the ETH claims not disclosed. All spend figures modeled; OpenAlex blocked.",
   "cluster": "Mathematics and theoretical computer science"
  },
  {
   "id": "M04",
-  "name": "Yang\u2013Mills existence and mass gap",
+  "name": "Yang–Mills existence and mass gap",
   "statement": "Construct quantum Yang-Mills theory on R^4 for any compact simple gauge group satisfying standard axioms, and prove a positive mass gap.",
   "status": {
    "state": "partial progress",
@@ -8907,12 +9175,12 @@
     3
    ],
    "ai_lab_compute": [
-    1,
-    15
+    12.3,
+    92.1
    ],
    "total": [
-    4,
-    25
+    16.3,
+    117.1
    ],
    "year": 2026,
    "kind": "modeled",
@@ -8923,7 +9191,12 @@
     "https://www.scientificamerican.com/article/can-u-s-math-research-survive-nsf-funding-cuts/",
     "https://www.simonsfoundation.org/wp-content/uploads/2026/07/Simons-Foundation-Fact-Sheet.pdf",
     "https://www.npr.org/2026/09/22/nx-s1-5968588/openai-navier-stokes-problem-mathematicians-learn-little"
-   ]
+   ],
+   "academic_total_first_pass": [
+    4,
+    25
+   ],
+   "lab_compute_method": "Modeled: US frontier labs and math-AI startups spend about $200M-1.5B a year of compute on research mathematics in 2026 (one Navier-Stokes campaign cost several million dollars; Harmonic, Axiom and Math Inc raised over $250M combined; OpenAI, Google DeepMind and others run math programs). Split across the 13 math problems in proportion to academic spend. Low confidence."
   },
   "us_fte_researchers": {
    "range": [
@@ -8941,12 +9214,24 @@
    "source": "estimate; OpenAlex blocked"
   },
   "cost_to_solve_busd": {
-   "low": 0.05,
-   "central": 0.5,
-   "high": 5,
+   "low": 0.008,
+   "central": 0.072,
+   "high": 2.018,
    "reference_class": "Navier-Stokes 2026 AI campaign ($6-20M) at the low end; constructive QFT history (Glimm-Jaffe, 1970s-80s) at the high end",
-   "bottom_up": "500-10,000 researcher-years x $0.3M plus AI compute",
-   "assumptions": "existence part may be near; the mass gap needs new ideas"
+   "bottom_up": "AI compute for 2,000 researcher-year equivalents at about $30k each (range $10k-100k; 2026 prices, falling about 35%/yr), plus 20-60 expert-years of refereeing and Lean formalization ($6-18M). Calibrated on the 2026 Navier-Stokes campaign: about 10,000 agents for 88 hours, several million dollars of compute.",
+   "assumptions": "existence part may be near; the mass gap needs new ideas",
+   "first_pass": {
+    "low": 0.05,
+    "central": 0.5,
+    "high": 5,
+    "bottom_up": "500-10,000 researcher-years x $0.3M plus AI compute"
+   },
+   "pricing": "proof-bound: AI compute plus human verification",
+   "span_years": 3,
+   "span_note": "A compute campaign plus verification once AI capability suffices; the date is set by capability, not by budget.",
+   "per_year_busd": 0.024,
+   "per_year_vs_current_spend": 0.55,
+   "years_at_current_spend": 1.6
   },
   "p_solve": {
    "by2035_current": 0.3,
@@ -8958,13 +9243,28 @@
   },
   "value_if_solved": {
    "usd_billions": [
-    0.2,
-    1,
-    10
+    0.02,
+    0.21,
+    0.91
    ],
-   "metric": "option value (rigorous foundation for the Standard Model's QCD sector)",
-   "qualitative_only": true,
-   "basis": "lower bound; little direct market value"
+   "metric": "citation-propagated instrumental value (US): value of research that builds on the problem's literature, passed upstream through citations with a per-link discount, times the boost a solution gives its literature; PV 2026-2050 at 3%",
+   "qualitative_only": false,
+   "basis": "Citation value graph (Dec 18 2026): OpenAlex field-to-field reference matrix, problem literature citations 2019-2023, US R&D by field x ~$5 social benefit per $1, solution boost calibrated on 8 solved problems vs 8 unsolved controls. Excludes intrinsic knowledge value and transformative tails with no citation history. See value-graph/ and the doc \"Citation-based value of math and physics problems\".",
+   "relative_to_M01": [
+    0.17,
+    0.18,
+    0.19
+   ],
+   "first_pass": {
+    "usd_billions": [
+     0.2,
+     1,
+     10
+    ],
+    "metric": "option value (rigorous foundation for the Standard Model's QCD sector)",
+    "qualitative_only": true,
+    "basis": "lower bound; little direct market value"
+   }
   },
   "ai_tractability": {
    "score_0_5": 4,
@@ -9016,7 +9316,7 @@
    ],
    "why": "needs deep human-steered AI search plus expert assessment panels"
   },
-  "profile": "The Yang\u2013Mills problem asks for a mathematically rigorous construction of the quantum gauge theory behind the strong nuclear force, and a proof of the 'mass gap': the lightest particle has strictly positive mass. Clay posed it in 2000, with a statement by Arthur Jaffe and Edward Witten. On October 26, 2026, OpenAI claimed a proof that pure Yang\u2013Mills theory exists, but not the mass gap. On November 10, a panel chaired by David Gross released OpenAI's Lean code and an assessment. The panel found that the submission builds a quantum field theory satisfying the Wightman axioms as a limit of lattice models, but does not prove that the infinite-volume limit is unique and does not touch the mass gap. Clay lists the problem as unsolved. US work is small: perhaps 50-150 researchers in constructive quantum field theory (QFT) and probabilistic lattice gauge theory, at Stanford, Princeton, the Institute for Advanced Study (IAS) and Harvard. Funding is a modeled $3-10M a year from NSF DMS, the Department of Energy and the Simons Foundation, plus AI-lab compute. A focused program would combine an AI-lab campaign like the one used for Navier\u2013Stokes with standing expert panels to judge formal statements. That judging step proved essential here, because the Lean code did not prove what was first described. AI should speed up the analytic work a great deal, but the mass gap still seems to need a conceptual advance.",
+  "profile": "The Yang–Mills problem asks for a mathematically rigorous construction of the quantum gauge theory behind the strong nuclear force, and a proof of the 'mass gap': the lightest particle has strictly positive mass. Clay posed it in 2000, with a statement by Arthur Jaffe and Edward Witten. On October 26, 2026, OpenAI claimed a proof that pure Yang–Mills theory exists, but not the mass gap. On November 10, a panel chaired by David Gross released OpenAI's Lean code and an assessment. The panel found that the submission builds a quantum field theory satisfying the Wightman axioms as a limit of lattice models, but does not prove that the infinite-volume limit is unique and does not touch the mass gap. Clay lists the problem as unsolved. US work is small: perhaps 50-150 researchers in constructive quantum field theory (QFT) and probabilistic lattice gauge theory, at Stanford, Princeton, the Institute for Advanced Study (IAS) and Harvard. Funding is a modeled $3-10M a year from NSF DMS, the Department of Energy and the Simons Foundation, plus AI-lab compute. A focused program would combine an AI-lab campaign like the one used for Navier–Stokes with standing expert panels to judge formal statements. That judging step proved essential here, because the Lean code did not prove what was first described. AI should speed up the analytic work a great deal, but the mass gap still seems to need a conceptual advance.",
   "gaps": "OpenAI's compute, team size and time for the Yang-Mills claim were not disclosed; the AI materials were not released by OpenAI itself. No update after Nov 10 checked. Spend modeled.",
   "cluster": "Mathematics and theoretical computer science"
  },
@@ -9066,12 +9366,12 @@
     4
    ],
    "ai_lab_compute": [
-    1,
-    10
+    15.0,
+    112.8
    ],
    "total": [
-    6,
-    25
+    21.0,
+    137.8
    ],
    "year": 2026,
    "kind": "modeled",
@@ -9082,7 +9382,12 @@
     "https://www.scientificamerican.com/article/can-u-s-math-research-survive-nsf-funding-cuts/",
     "https://www.simonsfoundation.org/wp-content/uploads/2026/07/Simons-Foundation-Fact-Sheet.pdf",
     "https://www.npr.org/2026/09/22/nx-s1-5968588/openai-navier-stokes-problem-mathematicians-learn-little"
-   ]
+   ],
+   "academic_total_first_pass": [
+    6,
+    25
+   ],
+   "lab_compute_method": "Modeled: US frontier labs and math-AI startups spend about $200M-1.5B a year of compute on research mathematics in 2026 (one Navier-Stokes campaign cost several million dollars; Harmonic, Axiom and Math Inc raised over $250M combined; OpenAI, Google DeepMind and others run math programs). Split across the 13 math problems in proportion to academic spend. Low confidence."
   },
   "us_fte_researchers": {
    "range": [
@@ -9100,12 +9405,24 @@
    "source": "estimate; OpenAlex blocked"
   },
   "cost_to_solve_busd": {
-   "low": 0.3,
-   "central": 3,
-   "high": 30,
+   "low": 0.014,
+   "central": 0.252,
+   "high": 10.018,
    "reference_class": "Weil conjectures (1949-1974, ~25 years, Grothendieck school)",
-   "bottom_up": "1,000-50,000 researcher-years x $0.3M",
-   "assumptions": "may be false in general; formalization of the needed algebraic geometry is immature, which limits AI checking"
+   "bottom_up": "AI compute for 8,000 researcher-year equivalents at about $30k each (range $10k-100k; 2026 prices, falling about 35%/yr), plus 20-60 expert-years of refereeing and Lean formalization ($6-18M). Calibrated on the 2026 Navier-Stokes campaign: about 10,000 agents for 88 hours, several million dollars of compute.",
+   "assumptions": "may be false in general; formalization of the needed algebraic geometry is immature, which limits AI checking",
+   "first_pass": {
+    "low": 0.3,
+    "central": 3,
+    "high": 30,
+    "bottom_up": "1,000-50,000 researcher-years x $0.3M"
+   },
+   "pricing": "proof-bound: AI compute plus human verification",
+   "span_years": 3,
+   "span_note": "A compute campaign plus verification once AI capability suffices; the date is set by capability, not by budget.",
+   "per_year_busd": 0.084,
+   "per_year_vs_current_spend": 1.56,
+   "years_at_current_spend": 4.7
   },
   "p_solve": {
    "by2035_current": 0.12,
@@ -9117,13 +9434,28 @@
   },
   "value_if_solved": {
    "usd_billions": [
-    0.1,
-    1,
-    5
+    0.01,
+    0.11,
+    0.49
    ],
-   "metric": "option value (structure of algebraic geometry)",
-   "qualitative_only": true,
-   "basis": "lower bound; no direct market"
+   "metric": "citation-propagated instrumental value (US): value of research that builds on the problem's literature, passed upstream through citations with a per-link discount, times the boost a solution gives its literature; PV 2026-2050 at 3%",
+   "qualitative_only": false,
+   "basis": "Citation value graph (Dec 18 2026): OpenAlex field-to-field reference matrix, problem literature citations 2019-2023, US R&D by field x ~$5 social benefit per $1, solution boost calibrated on 8 solved problems vs 8 unsolved controls. Excludes intrinsic knowledge value and transformative tails with no citation history. See value-graph/ and the doc \"Citation-based value of math and physics problems\".",
+   "relative_to_M01": [
+    0.09,
+    0.1,
+    0.1
+   ],
+   "first_pass": {
+    "usd_billions": [
+     0.1,
+     1,
+     5
+    ],
+    "metric": "option value (structure of algebraic geometry)",
+    "qualitative_only": true,
+    "basis": "lower bound; no direct market"
+   }
   },
   "ai_tractability": {
    "score_0_5": 3,
@@ -9174,7 +9506,7 @@
    ],
    "why": "first build the formal library, then AI search over special cases"
   },
-  "profile": "The Hodge conjecture, which W. V. D. Hodge stated around 1950, says that certain topological features of smooth complex algebraic varieties, called rational Hodge classes, always come from geometry, meaning combinations of subvarieties. It sits at the centre of the theory of motives. The conjecture is open as of December 2026. In October, OpenAI released manuscripts that claim special cases: abelian varieties with complex multiplication (CM), certain abelian sixfolds, a locus of K3 surfaces, and Jacobians of abelian covers. Three related papers were withdrawn after a sign error was found, and none of the remaining ones has been formalized in Lean. Its December 12 release adds a Mumford\u2013Tate claim for abelian varieties, which is also unverified. A few hundred US algebraic geometers work near the problem, at IAS, Princeton, Harvard, MIT and Columbia, funded by NSF DMS and Simons Foundation grants: a modeled $6-25M a year. Unlike the analytic problems, much of the algebraic geometry needed here is not yet in Lean's Mathlib library. AI output is therefore much harder to check automatically, as the withdrawn papers show. A focused program would first pay for formalizing Hodge theory, then run large AI searches on special families. AI tractability is moderate, and the main risk is volume: plausible but wrong manuscripts.",
+  "profile": "The Hodge conjecture, which W. V. D. Hodge stated around 1950, says that certain topological features of smooth complex algebraic varieties, called rational Hodge classes, always come from geometry, meaning combinations of subvarieties. It sits at the centre of the theory of motives. The conjecture is open as of December 2026. In October, OpenAI released manuscripts that claim special cases: abelian varieties with complex multiplication (CM), certain abelian sixfolds, a locus of K3 surfaces, and Jacobians of abelian covers. Three related papers were withdrawn after a sign error was found, and none of the remaining ones has been formalized in Lean. Its December 12 release adds a Mumford–Tate claim for abelian varieties, which is also unverified. A few hundred US algebraic geometers work near the problem, at IAS, Princeton, Harvard, MIT and Columbia, funded by NSF DMS and Simons Foundation grants: a modeled $6-25M a year. Unlike the analytic problems, much of the algebraic geometry needed here is not yet in Lean's Mathlib library. AI output is therefore much harder to check automatically, as the withdrawn papers show. A focused program would first pay for formalizing Hodge theory, then run large AI searches on special families. AI tractability is moderate, and the main risk is volume: plausible but wrong manuscripts.",
   "gaps": "Post-October reviews of the special-case claims not found. Spend modeled; OpenAlex blocked.",
   "cluster": "Mathematics and theoretical computer science"
  },
@@ -9228,12 +9560,12 @@
     4
    ],
    "ai_lab_compute": [
-    1,
-    10
+    13.2,
+    98.7
    ],
    "total": [
-    5,
-    23
+    18.2,
+    121.7
    ],
    "year": 2026,
    "kind": "modeled",
@@ -9244,7 +9576,12 @@
     "https://www.scientificamerican.com/article/can-u-s-math-research-survive-nsf-funding-cuts/",
     "https://www.simonsfoundation.org/wp-content/uploads/2026/07/Simons-Foundation-Fact-Sheet.pdf",
     "https://www.npr.org/2026/09/22/nx-s1-5968588/openai-navier-stokes-problem-mathematicians-learn-little"
-   ]
+   ],
+   "academic_total_first_pass": [
+    5,
+    23
+   ],
+   "lab_compute_method": "Modeled: US frontier labs and math-AI startups spend about $200M-1.5B a year of compute on research mathematics in 2026 (one Navier-Stokes campaign cost several million dollars; Harmonic, Axiom and Math Inc raised over $250M combined; OpenAI, Google DeepMind and others run math programs). Split across the 13 math problems in proportion to academic spend. Low confidence."
   },
   "us_fte_researchers": {
    "range": [
@@ -9262,12 +9599,24 @@
    "source": "estimate; OpenAlex blocked"
   },
   "cost_to_solve_busd": {
-   "low": 0.3,
-   "central": 3,
-   "high": 30,
+   "low": 0.012,
+   "central": 0.192,
+   "high": 8.018,
    "reference_class": "Fermat's Last Theorem via modularity (1986-1995 Wiles; plus decades of groundwork)",
-   "bottom_up": "1,000-30,000 researcher-years x $0.3M",
-   "assumptions": "higher-rank case lacks any known method"
+   "bottom_up": "AI compute for 6,000 researcher-year equivalents at about $30k each (range $10k-100k; 2026 prices, falling about 35%/yr), plus 20-60 expert-years of refereeing and Lean formalization ($6-18M). Calibrated on the 2026 Navier-Stokes campaign: about 10,000 agents for 88 hours, several million dollars of compute.",
+   "assumptions": "higher-rank case lacks any known method",
+   "first_pass": {
+    "low": 0.3,
+    "central": 3,
+    "high": 30,
+    "bottom_up": "1,000-30,000 researcher-years x $0.3M"
+   },
+   "pricing": "proof-bound: AI compute plus human verification",
+   "span_years": 3,
+   "span_note": "A compute campaign plus verification once AI capability suffices; the date is set by capability, not by budget.",
+   "per_year_busd": 0.064,
+   "per_year_vs_current_spend": 1.36,
+   "years_at_current_spend": 4.1
   },
   "p_solve": {
    "by2035_current": 0.12,
@@ -9275,17 +9624,32 @@
    "by2035_focused": 0.2,
    "by2050_focused": 0.45,
    "focused_means": "Tier 2-3",
-   "basis": "rank \u22652 has no known approach"
+   "basis": "rank ≥2 has no known approach"
   },
   "value_if_solved": {
    "usd_billions": [
     0.1,
-    1,
-    5
+    1.0,
+    4.07
    ],
-   "metric": "option value (arithmetic of elliptic curves, cryptography background)",
-   "qualitative_only": true,
-   "basis": "lower bound"
+   "metric": "citation-propagated instrumental value (US): value of research that builds on the problem's literature, passed upstream through citations with a per-link discount, times the boost a solution gives its literature; PV 2026-2050 at 3%",
+   "qualitative_only": false,
+   "basis": "Citation value graph (Dec 18 2026): OpenAlex field-to-field reference matrix, problem literature citations 2019-2023, US R&D by field x ~$5 social benefit per $1, solution boost calibrated on 8 solved problems vs 8 unsolved controls. Excludes intrinsic knowledge value and transformative tails with no citation history. See value-graph/ and the doc \"Citation-based value of math and physics problems\".",
+   "relative_to_M01": [
+    0.77,
+    0.85,
+    0.96
+   ],
+   "first_pass": {
+    "usd_billions": [
+     0.1,
+     1,
+     5
+    ],
+    "metric": "option value (arithmetic of elliptic curves, cryptography background)",
+    "qualitative_only": true,
+    "basis": "lower bound"
+   }
   },
   "ai_tractability": {
    "score_0_5": 3,
@@ -9337,17 +9701,17 @@
    ],
    "why": "data-rich problem suited to AI-guided conjecture plus proof search"
   },
-  "profile": "The Birch and Swinnerton-Dyer (BSD) conjecture, formulated in the 1960s from early computer experiments, links the number of independent rational points on an elliptic curve (its rank) to the behaviour of its L-function at one point. A refined version predicts the exact leading coefficient. The conjecture has been known since the 1980s for curves of analytic rank 0 and 1 (Gross\u2013Zagier and Kolyvagin), apart from parts of the leading-term formula. On October 7, 2026, OpenAI claimed the full leading-term formula for curves with Selmer corank 0 or 1. Ashay Burungale says its correctness is still under investigation, and Frank Calegari calls it technical, with no genuine progress on higher rank. The status is partial progress, and rank 2 and above remains open, with no known method. About 100-250 US number theorists work on this area, mainly at Princeton, Harvard, Columbia, Caltech and Chicago, funded by NSF DMS and a Simons Foundation collaboration that also supports the L-functions and Modular Forms Database (LMFDB): a modeled $5-20M a year. Because the problem started from computation and comes with large datasets, AI can help both in proposing conjectures and in searching for proofs. A focused program would extend formal libraries for elliptic curves and Iwasawa theory and set AI search on the higher-rank case.",
+  "profile": "The Birch and Swinnerton-Dyer (BSD) conjecture, formulated in the 1960s from early computer experiments, links the number of independent rational points on an elliptic curve (its rank) to the behaviour of its L-function at one point. A refined version predicts the exact leading coefficient. The conjecture has been known since the 1980s for curves of analytic rank 0 and 1 (Gross–Zagier and Kolyvagin), apart from parts of the leading-term formula. On October 7, 2026, OpenAI claimed the full leading-term formula for curves with Selmer corank 0 or 1. Ashay Burungale says its correctness is still under investigation, and Frank Calegari calls it technical, with no genuine progress on higher rank. The status is partial progress, and rank 2 and above remains open, with no known method. About 100-250 US number theorists work on this area, mainly at Princeton, Harvard, Columbia, Caltech and Chicago, funded by NSF DMS and a Simons Foundation collaboration that also supports the L-functions and Modular Forms Database (LMFDB): a modeled $5-20M a year. Because the problem started from computation and comes with large datasets, AI can help both in proposing conjectures and in searching for proofs. A focused program would extend formal libraries for elliptic curves and Iwasawa theory and set AI search on the higher-rank case.",
   "gaps": "No post-October update on OpenAI's BSD claim found; spend modeled; OpenAlex blocked.",
   "cluster": "Mathematics and theoretical computer science"
  },
  {
   "id": "M07",
   "name": "Hilbert's 16th problem, second part",
-  "statement": "Bound the number (and describe positions) of limit cycles of planar polynomial vector fields of degree n; Smale's version asks for H(n) \u2264 C\u00b7n^q.",
+  "statement": "Bound the number (and describe positions) of limit cycles of planar polynomial vector fields of degree n; Smale's version asks for H(n) ≤ C·n^q.",
   "status": {
    "state": "partial progress",
-   "detail": "An OpenAI manuscript ('Uniform bounds for planar polynomial limit cycles', dated Sep 24, released Oct 6, 2026) claims H(d) is finite for every d, without an explicit bound. Only a companion quintic Li\u00e9nard result was Lean-verified. Alex Gerko posted a Lean formalization of the uniform bound on Dec 14 (not audited). Gulkanov (Rice, arXiv 2612.11525, Dec 6) builds on it for the Hilbert-Arnold problem. No specialist review yet, and H(2) is still unknown.",
+   "detail": "An OpenAI manuscript ('Uniform bounds for planar polynomial limit cycles', dated Sep 24, released Oct 6, 2026) claims H(d) is finite for every d, without an explicit bound. Only a companion quintic Liénard result was Lean-verified. Alex Gerko posted a Lean formalization of the uniform bound on Dec 14 (not audited). Gulkanov (Rice, arXiv 2612.11525, Dec 6) builds on it for the Hilbert-Arnold problem. No specialist review yet, and H(2) is still unknown.",
    "date_checked": "2026-12-16",
    "sources": [
     "https://postcutoff.com/e/2026-10-06-openai-hilbert-sixteenth-uniform-limit-cycle-bound-claim/",
@@ -9387,12 +9751,12 @@
     0.5
    ],
    "ai_lab_compute": [
-    0.5,
-    5
+    3.5,
+    26.0
    ],
    "total": [
-    1.0,
-    8.0
+    4.5,
+    34.0
    ],
    "year": 2026,
    "kind": "modeled",
@@ -9403,7 +9767,12 @@
     "https://www.scientificamerican.com/article/can-u-s-math-research-survive-nsf-funding-cuts/",
     "https://www.simonsfoundation.org/wp-content/uploads/2026/07/Simons-Foundation-Fact-Sheet.pdf",
     "https://www.npr.org/2026/09/22/nx-s1-5968588/openai-navier-stokes-problem-mathematicians-learn-little"
-   ]
+   ],
+   "academic_total_first_pass": [
+    1.0,
+    8.0
+   ],
+   "lab_compute_method": "Modeled: US frontier labs and math-AI startups spend about $200M-1.5B a year of compute on research mathematics in 2026 (one Navier-Stokes campaign cost several million dollars; Harmonic, Axiom and Math Inc raised over $250M combined; OpenAI, Google DeepMind and others run math programs). Split across the 13 math problems in proportion to academic spend. Low confidence."
   },
   "us_fte_researchers": {
    "range": [
@@ -9421,12 +9790,24 @@
    "source": "estimate (global limit-cycle literature); OpenAlex blocked"
   },
   "cost_to_solve_busd": {
-   "low": 0.01,
-   "central": 0.2,
-   "high": 3,
-   "reference_class": "\u00c9calle/Ilyashenko individual finiteness (1991-92) after Dulac's gap (1923)",
-   "bottom_up": "verification of the finiteness claim (20-50 expert-years) plus explicit bounds (500-10,000 researcher-years)",
-   "assumptions": "'solved' = finiteness plus an explicit bound; exact H(2) may take much longer"
+   "low": 0.007,
+   "central": 0.057,
+   "high": 3.018,
+   "reference_class": "Écalle/Ilyashenko individual finiteness (1991-92) after Dulac's gap (1923)",
+   "bottom_up": "AI compute for 1,500 researcher-year equivalents at about $30k each (range $10k-100k; 2026 prices, falling about 35%/yr), plus 20-60 expert-years of refereeing and Lean formalization ($6-18M). Calibrated on the 2026 Navier-Stokes campaign: about 10,000 agents for 88 hours, several million dollars of compute.",
+   "assumptions": "'solved' = finiteness plus an explicit bound; exact H(2) may take much longer",
+   "first_pass": {
+    "low": 0.01,
+    "central": 0.2,
+    "high": 3,
+    "bottom_up": "verification of the finiteness claim (20-50 expert-years) plus explicit bounds (500-10,000 researcher-years)"
+   },
+   "pricing": "proof-bound: AI compute plus human verification",
+   "span_years": 3,
+   "span_note": "A compute campaign plus verification once AI capability suffices; the date is set by capability, not by budget.",
+   "per_year_busd": 0.019,
+   "per_year_vs_current_spend": 1.54,
+   "years_at_current_spend": 4.6
   },
   "p_solve": {
    "by2035_current": 0.35,
@@ -9439,12 +9820,27 @@
   "value_if_solved": {
    "usd_billions": [
     0.05,
-    0.3,
-    2
+    0.46,
+    1.99
    ],
-   "metric": "option value (dynamical systems, control theory)",
-   "qualitative_only": true,
-   "basis": "lower bound"
+   "metric": "citation-propagated instrumental value (US): value of research that builds on the problem's literature, passed upstream through citations with a per-link discount, times the boost a solution gives its literature; PV 2026-2050 at 3%",
+   "qualitative_only": false,
+   "basis": "Citation value graph (Dec 18 2026): OpenAlex field-to-field reference matrix, problem literature citations 2019-2023, US R&D by field x ~$5 social benefit per $1, solution boost calibrated on 8 solved problems vs 8 unsolved controls. Excludes intrinsic knowledge value and transformative tails with no citation history. See value-graph/ and the doc \"Citation-based value of math and physics problems\".",
+   "relative_to_M01": [
+    0.38,
+    0.4,
+    0.43
+   ],
+   "first_pass": {
+    "usd_billions": [
+     0.05,
+     0.3,
+     2
+    ],
+    "metric": "option value (dynamical systems, control theory)",
+    "qualitative_only": true,
+    "basis": "lower bound"
+   }
   },
   "ai_tractability": {
    "score_0_5": 4,
@@ -9489,7 +9885,7 @@
    ],
    "why": "small field; a verification prize plus targeted grants is enough"
   },
-  "profile": "Hilbert's 16th problem, second part, posed in 1900, asks how many limit cycles a planar polynomial vector field of degree n can have, and how they can be arranged. A limit cycle is an isolated periodic orbit. It is not even known whether the maximum number, H(n), is finite for quadratic fields (n = 2). \u00c9calle and Ilyashenko proved around 1991 only that each single field has finitely many. In October 2026, OpenAI released a 160-page manuscript claiming that H(d) is finite for every degree d, with no explicit formula. Only a companion result on quintic Li\u00e9nard systems was checked in Lean. On December 14, Alex Gerko posted a Lean formalization of the uniform bound, which has not been audited yet. A Rice University preprint already uses the claim to settle the related Hilbert\u2013Arnold problem. No specialist in planar dynamics has publicly assessed it. If the claim holds, it settles the core finiteness question, but not the exact count or the positions, so the status is partial progress. The field is small and mostly outside the US: a modeled 10-40 US researchers and $1-8M a year. The human effort since 1900 is perhaps 1,000-3,000 researcher-years, including Dulac's flawed 1923 proof and the 1990s work. A prize for independent verification plus grants for explicit bounds would be a cheap Tier 1 program. AI is well suited to the analytic casework.",
+  "profile": "Hilbert's 16th problem, second part, posed in 1900, asks how many limit cycles a planar polynomial vector field of degree n can have, and how they can be arranged. A limit cycle is an isolated periodic orbit. It is not even known whether the maximum number, H(n), is finite for quadratic fields (n = 2). Écalle and Ilyashenko proved around 1991 only that each single field has finitely many. In October 2026, OpenAI released a 160-page manuscript claiming that H(d) is finite for every degree d, with no explicit formula. Only a companion result on quintic Liénard systems was checked in Lean. On December 14, Alex Gerko posted a Lean formalization of the uniform bound, which has not been audited yet. A Rice University preprint already uses the claim to settle the related Hilbert–Arnold problem. No specialist in planar dynamics has publicly assessed it. If the claim holds, it settles the core finiteness question, but not the exact count or the positions, so the status is partial progress. The field is small and mostly outside the US: a modeled 10-40 US researchers and $1-8M a year. The human effort since 1900 is perhaps 1,000-3,000 researcher-years, including Dulac's flawed 1923 proof and the 1990s work. A prize for independent verification plus grants for explicit bounds would be a cheap Tier 1 program. AI is well suited to the analytic casework.",
   "gaps": "OpenAI compute/team for this result undisclosed; Gerko Lean formalization unaudited; no specialist review located. Human-effort figure modeled.",
   "cluster": "Mathematics and theoretical computer science"
  },
@@ -9544,12 +9940,12 @@
     10
    ],
    "ai_lab_compute": [
-    1,
-    10
+    23.3,
+    174.7
    ],
    "total": [
-    10,
-    36
+    33.3,
+    210.7
    ],
    "year": 2026,
    "kind": "modeled",
@@ -9560,7 +9956,12 @@
     "https://www.scientificamerican.com/article/can-u-s-math-research-survive-nsf-funding-cuts/",
     "https://www.simonsfoundation.org/wp-content/uploads/2026/07/Simons-Foundation-Fact-Sheet.pdf",
     "https://www.npr.org/2026/09/22/nx-s1-5968588/openai-navier-stokes-problem-mathematicians-learn-little"
-   ]
+   ],
+   "academic_total_first_pass": [
+    10,
+    36
+   ],
+   "lab_compute_method": "Modeled: US frontier labs and math-AI startups spend about $200M-1.5B a year of compute on research mathematics in 2026 (one Navier-Stokes campaign cost several million dollars; Harmonic, Axiom and Math Inc raised over $250M combined; OpenAI, Google DeepMind and others run math programs). Split across the 13 math problems in proportion to academic spend. Low confidence."
   },
   "us_fte_researchers": {
    "range": [
@@ -9578,12 +9979,24 @@
    "source": "estimate; OpenAlex blocked"
   },
   "cost_to_solve_busd": {
-   "low": 1,
-   "central": 10,
-   "high": 100,
+   "low": 0.056,
+   "central": 1.512,
+   "high": 50.018,
    "reference_class": "geometric Langlands proof: ~30 years, ~10 core people, ~1,000 pages",
-   "bottom_up": "10,000-300,000 researcher-years x $0.3M",
-   "assumptions": "'solved' = functoriality over number fields; this is a research program, not a single conjecture"
+   "bottom_up": "AI compute for 50,000 researcher-year equivalents at about $30k each (range $10k-100k; 2026 prices, falling about 35%/yr), plus 20-60 expert-years of refereeing and Lean formalization ($6-18M). Calibrated on the 2026 Navier-Stokes campaign: about 10,000 agents for 88 hours, several million dollars of compute.",
+   "assumptions": "'solved' = functoriality over number fields; this is a research program, not a single conjecture",
+   "first_pass": {
+    "low": 1,
+    "central": 10,
+    "high": 100,
+    "bottom_up": "10,000-300,000 researcher-years x $0.3M"
+   },
+   "pricing": "proof-bound: AI compute plus human verification",
+   "span_years": 3,
+   "span_note": "A compute campaign plus verification once AI capability suffices; the date is set by capability, not by budget.",
+   "per_year_busd": 0.504,
+   "per_year_vs_current_spend": 6.02,
+   "years_at_current_spend": 18.1
   },
   "p_solve": {
    "by2035_current": 0.05,
@@ -9595,13 +10008,28 @@
   },
   "value_if_solved": {
    "usd_billions": [
-    0.5,
-    3,
-    20
+    0.05,
+    0.45,
+    2.05
    ],
-   "metric": "option value (unifies number theory; feeds BSD, RH-type results)",
-   "qualitative_only": true,
-   "basis": "lower bound"
+   "metric": "citation-propagated instrumental value (US): value of research that builds on the problem's literature, passed upstream through citations with a per-link discount, times the boost a solution gives its literature; PV 2026-2050 at 3%",
+   "qualitative_only": false,
+   "basis": "Citation value graph (Dec 18 2026): OpenAlex field-to-field reference matrix, problem literature citations 2019-2023, US R&D by field x ~$5 social benefit per $1, solution boost calibrated on 8 solved problems vs 8 unsolved controls. Excludes intrinsic knowledge value and transformative tails with no citation history. See value-graph/ and the doc \"Citation-based value of math and physics problems\".",
+   "relative_to_M01": [
+    0.38,
+    0.4,
+    0.42
+   ],
+   "first_pass": {
+    "usd_billions": [
+     0.5,
+     3,
+     20
+    ],
+    "metric": "option value (unifies number theory; feeds BSD, RH-type results)",
+    "qualitative_only": true,
+    "basis": "lower bound"
+   }
   },
   "ai_tractability": {
    "score_0_5": 3,
@@ -9658,7 +10086,7 @@
    ],
    "why": "a broad program; long-term institute funding plus formalization of the needed theory"
   },
-  "profile": "The Langlands program, which Robert Langlands began in 1967, is a web of conjectures linking automorphic forms (from harmonic analysis) to Galois representations (from number theory). Wiles's proof of Fermat's Last Theorem was one case of it. It is a research program rather than one statement, so 'solved' here means global functoriality and reciprocity over number fields. In 2024, Dennis Gaitsgory, Sam Raskin and collaborators proved the geometric Langlands conjecture in roughly 1,000 pages after 30 years of work, the program's biggest recent milestone. The arithmetic core remains largely open. OpenAI's December 2026 release includes claims on nearby conjectures (Leopoldt, Gross\u2013Kuz'min) that have not been checked, and this pass found no AI claim on functoriality itself. Perhaps 200-500 US researchers work in this area, at IAS, Harvard, Yale, Princeton and Chicago, funded by NSF DMS, the Simons Foundation and IAS endowment funds: a modeled $10-35M a year. Much of the needed theory has not been formalized in Lean, so AI help is currently limited to sub-problems and automatic checking is weak. A focused program would be long-term institute funding plus a large formalization effort, and it would raise the odds for BSD and related problems downstream.",
+  "profile": "The Langlands program, which Robert Langlands began in 1967, is a web of conjectures linking automorphic forms (from harmonic analysis) to Galois representations (from number theory). Wiles's proof of Fermat's Last Theorem was one case of it. It is a research program rather than one statement, so 'solved' here means global functoriality and reciprocity over number fields. In 2024, Dennis Gaitsgory, Sam Raskin and collaborators proved the geometric Langlands conjecture in roughly 1,000 pages after 30 years of work, the program's biggest recent milestone. The arithmetic core remains largely open. OpenAI's December 2026 release includes claims on nearby conjectures (Leopoldt, Gross–Kuz'min) that have not been checked, and this pass found no AI claim on functoriality itself. Perhaps 200-500 US researchers work in this area, at IAS, Harvard, Yale, Princeton and Chicago, funded by NSF DMS, the Simons Foundation and IAS endowment funds: a modeled $10-35M a year. Much of the needed theory has not been formalized in Lean, so AI help is currently limited to sub-problems and automatic checking is weak. A focused program would be long-term institute funding plus a large formalization effort, and it would raise the odds for BSD and related problems downstream.",
   "gaps": "Did not search 2026 Langlands-specific AI claims (search budget exhausted). Spend modeled.",
   "cluster": "Mathematics and theoretical computer science"
  },
@@ -9712,12 +10140,12 @@
     2
    ],
    "ai_lab_compute": [
-    0.5,
-    5
+    6.0,
+    45.1
    ],
    "total": [
-    2.0,
-    12
+    8.0,
+    57.1
    ],
    "year": 2026,
    "kind": "modeled",
@@ -9728,7 +10156,12 @@
     "https://www.scientificamerican.com/article/can-u-s-math-research-survive-nsf-funding-cuts/",
     "https://www.simonsfoundation.org/wp-content/uploads/2026/07/Simons-Foundation-Fact-Sheet.pdf",
     "https://www.npr.org/2026/09/22/nx-s1-5968588/openai-navier-stokes-problem-mathematicians-learn-little"
-   ]
+   ],
+   "academic_total_first_pass": [
+    2.0,
+    12
+   ],
+   "lab_compute_method": "Modeled: US frontier labs and math-AI startups spend about $200M-1.5B a year of compute on research mathematics in 2026 (one Navier-Stokes campaign cost several million dollars; Harmonic, Axiom and Math Inc raised over $250M combined; OpenAI, Google DeepMind and others run math programs). Split across the 13 math problems in proportion to academic spend. Low confidence."
   },
   "us_fte_researchers": {
    "range": [
@@ -9746,12 +10179,24 @@
    "source": "estimate; OpenAlex blocked"
   },
   "cost_to_solve_busd": {
-   "low": 0.1,
-   "central": 1,
-   "high": 10,
+   "low": 0.009,
+   "central": 0.102,
+   "high": 5.018,
    "reference_class": "bounded gaps (Zhang 2013) after ~150 years; parity problem open since Selberg (1940s)",
-   "bottom_up": "500-30,000 researcher-years x $0.3M",
-   "assumptions": "needs a way past the parity barrier; GRH (M01) alone does not give it"
+   "bottom_up": "AI compute for 3,000 researcher-year equivalents at about $30k each (range $10k-100k; 2026 prices, falling about 35%/yr), plus 20-60 expert-years of refereeing and Lean formalization ($6-18M). Calibrated on the 2026 Navier-Stokes campaign: about 10,000 agents for 88 hours, several million dollars of compute.",
+   "assumptions": "needs a way past the parity barrier; GRH (M01) alone does not give it",
+   "first_pass": {
+    "low": 0.1,
+    "central": 1,
+    "high": 10,
+    "bottom_up": "500-30,000 researcher-years x $0.3M"
+   },
+   "pricing": "proof-bound: AI compute plus human verification",
+   "span_years": 3,
+   "span_note": "A compute campaign plus verification once AI capability suffices; the date is set by capability, not by budget.",
+   "per_year_busd": 0.034,
+   "per_year_vs_current_spend": 1.59,
+   "years_at_current_spend": 4.8
   },
   "p_solve": {
    "by2035_current": 0.2,
@@ -9763,13 +10208,28 @@
   },
   "value_if_solved": {
    "usd_billions": [
-    0.05,
-    0.3,
-    2
+    0.01,
+    0.06,
+    0.24
    ],
-   "metric": "option value",
-   "qualitative_only": true,
-   "basis": "lower bound; no market"
+   "metric": "citation-propagated instrumental value (US): value of research that builds on the problem's literature, passed upstream through citations with a per-link discount, times the boost a solution gives its literature; PV 2026-2050 at 3%",
+   "qualitative_only": false,
+   "basis": "Citation value graph (Dec 18 2026): OpenAlex field-to-field reference matrix, problem literature citations 2019-2023, US R&D by field x ~$5 social benefit per $1, solution boost calibrated on 8 solved problems vs 8 unsolved controls. Excludes intrinsic knowledge value and transformative tails with no citation history. See value-graph/ and the doc \"Citation-based value of math and physics problems\".",
+   "relative_to_M01": [
+    0.05,
+    0.05,
+    0.06
+   ],
+   "first_pass": {
+    "usd_billions": [
+     0.05,
+     0.3,
+     2
+    ],
+    "metric": "option value",
+    "qualitative_only": true,
+    "basis": "lower bound; no market"
+   }
   },
   "ai_tractability": {
    "score_0_5": 4,
@@ -9821,7 +10281,7 @@
    ],
    "why": "small field; prize plus AI-lab collaboration"
   },
-  "profile": "The twin prime conjecture says there are infinitely many pairs of primes that differ by 2, such as 11 and 13. It goes back at least to de Polignac in 1849. Yitang Zhang proved in 2013 that some bounded gap repeats infinitely often, and the Polymath project and James Maynard brought the bound down to 246 by 2014. In 2026 the bound moved for the first time in 12 years. Julia Stadlmann at the University of Illinois Urbana\u2013Champaign reported 240 at the end of August. Within three days, the AI startup Axiom Math reached 212, and OpenAI's model reached 186 in a paper released September 3. The new bounds had not been independently verified when Science News reported them on September 11, and mathematicians criticized how OpenAI handled credit. The conjecture itself, gap 2, is still blocked by the 'parity barrier' of sieve methods. US work involves perhaps 30-100 researchers, at UCLA, UIUC and elsewhere, funded by NSF DMS and Simons Foundation grants, now with startup and AI-lab activity: a modeled $2-12M a year. This is the clearest 2026 example of AI rapidly improving a human result. A Tier 1-2 program would be a prize for gap 2 plus funded collaboration between AI labs and analytic number theorists.",
+  "profile": "The twin prime conjecture says there are infinitely many pairs of primes that differ by 2, such as 11 and 13. It goes back at least to de Polignac in 1849. Yitang Zhang proved in 2013 that some bounded gap repeats infinitely often, and the Polymath project and James Maynard brought the bound down to 246 by 2014. In 2026 the bound moved for the first time in 12 years. Julia Stadlmann at the University of Illinois Urbana–Champaign reported 240 at the end of August. Within three days, the AI startup Axiom Math reached 212, and OpenAI's model reached 186 in a paper released September 3. The new bounds had not been independently verified when Science News reported them on September 11, and mathematicians criticized how OpenAI handled credit. The conjecture itself, gap 2, is still blocked by the 'parity barrier' of sieve methods. US work involves perhaps 30-100 researchers, at UCLA, UIUC and elsewhere, funded by NSF DMS and Simons Foundation grants, now with startup and AI-lab activity: a modeled $2-12M a year. This is the clearest 2026 example of AI rapidly improving a human result. A Tier 1-2 program would be a prize for gap 2 plus funded collaboration between AI labs and analytic number theorists.",
   "gaps": "Verification status of 212/186 after September unknown; Goldbach/twin-prime AI claims after Oct not searched. Spend modeled.",
   "cluster": "Mathematics and theoretical computer science"
  },
@@ -9831,7 +10291,7 @@
   "statement": "Every even integer greater than 2 is the sum of two primes.",
   "status": {
    "state": "open",
-   "detail": "Weak (ternary) Goldbach proved by Helfgott in 2013; strong form verified numerically to 4\u00d710^18 and open. No 2026 AI claim on the strong form was found in this pass.",
+   "detail": "Weak (ternary) Goldbach proved by Helfgott in 2013; strong form verified numerically to 4×10^18 and open. No 2026 AI claim on the strong form was found in this pass.",
    "date_checked": "2026-12-16",
    "sources": [
     "https://arxiv.org/abs/1312.7748",
@@ -9866,12 +10326,12 @@
     1
    ],
    "ai_lab_compute": [
-    0.1,
-    3
+    2.1,
+    15.9
    ],
    "total": [
-    0.5,
-    6.0
+    2.6,
+    21.9
    ],
    "year": 2026,
    "kind": "modeled",
@@ -9882,7 +10342,12 @@
     "https://www.scientificamerican.com/article/can-u-s-math-research-survive-nsf-funding-cuts/",
     "https://www.simonsfoundation.org/wp-content/uploads/2026/07/Simons-Foundation-Fact-Sheet.pdf",
     "https://www.npr.org/2026/09/22/nx-s1-5968588/openai-navier-stokes-problem-mathematicians-learn-little"
-   ]
+   ],
+   "academic_total_first_pass": [
+    0.5,
+    6.0
+   ],
+   "lab_compute_method": "Modeled: US frontier labs and math-AI startups spend about $200M-1.5B a year of compute on research mathematics in 2026 (one Navier-Stokes campaign cost several million dollars; Harmonic, Axiom and Math Inc raised over $250M combined; OpenAI, Google DeepMind and others run math programs). Split across the 13 math problems in proportion to academic spend. Low confidence."
   },
   "us_fte_researchers": {
    "range": [
@@ -9900,12 +10365,24 @@
    "source": "estimate; OpenAlex blocked"
   },
   "cost_to_solve_busd": {
-   "low": 0.1,
-   "central": 1,
-   "high": 10,
+   "low": 0.009,
+   "central": 0.102,
+   "high": 5.018,
    "reference_class": "weak Goldbach (Vinogradov 1937 to Helfgott 2013)",
-   "bottom_up": "500-30,000 researcher-years x $0.3M",
-   "assumptions": "same parity barrier as twin primes"
+   "bottom_up": "AI compute for 3,000 researcher-year equivalents at about $30k each (range $10k-100k; 2026 prices, falling about 35%/yr), plus 20-60 expert-years of refereeing and Lean formalization ($6-18M). Calibrated on the 2026 Navier-Stokes campaign: about 10,000 agents for 88 hours, several million dollars of compute.",
+   "assumptions": "same parity barrier as twin primes",
+   "first_pass": {
+    "low": 0.1,
+    "central": 1,
+    "high": 10,
+    "bottom_up": "500-30,000 researcher-years x $0.3M"
+   },
+   "pricing": "proof-bound: AI compute plus human verification",
+   "span_years": 3,
+   "span_note": "A compute campaign plus verification once AI capability suffices; the date is set by capability, not by budget.",
+   "per_year_busd": 0.034,
+   "per_year_vs_current_spend": 4.51,
+   "years_at_current_spend": 13.5
   },
   "p_solve": {
    "by2035_current": 0.2,
@@ -9918,12 +10395,27 @@
   "value_if_solved": {
    "usd_billions": [
     0.01,
-    0.1,
-    1
+    0.08,
+    0.32
    ],
-   "metric": "option value",
-   "qualitative_only": true,
-   "basis": "lower bound; little downstream dependence"
+   "metric": "citation-propagated instrumental value (US): value of research that builds on the problem's literature, passed upstream through citations with a per-link discount, times the boost a solution gives its literature; PV 2026-2050 at 3%",
+   "qualitative_only": false,
+   "basis": "Citation value graph (Dec 18 2026): OpenAlex field-to-field reference matrix, problem literature citations 2019-2023, US R&D by field x ~$5 social benefit per $1, solution boost calibrated on 8 solved problems vs 8 unsolved controls. Excludes intrinsic knowledge value and transformative tails with no citation history. See value-graph/ and the doc \"Citation-based value of math and physics problems\".",
+   "relative_to_M01": [
+    0.06,
+    0.07,
+    0.08
+   ],
+   "first_pass": {
+    "usd_billions": [
+     0.01,
+     0.1,
+     1
+    ],
+    "metric": "option value",
+    "qualitative_only": true,
+    "basis": "lower bound; little downstream dependence"
+   }
   },
   "ai_tractability": {
    "score_0_5": 4,
@@ -9973,17 +10465,17 @@
    ],
    "why": "low downstream value; only a prize is justified"
   },
-  "profile": "Goldbach's conjecture, from Christian Goldbach's 1742 letter to Euler, says that every even number greater than 2 is the sum of two primes. The weak form, that every odd number greater than 5 is a sum of three primes, was proved by Harald Helfgott in 2013, completing Vinogradov's 1937 method. Computers have checked the strong form up to 4\u00d710^18. As of December 2026, the strong form is open. This pass found no AI claim on it, although AI labs have targeted nearby problems in analytic number theory, including prime gaps. Like the twin prime conjecture, it is blocked by the parity barrier: sieve methods cannot tell numbers with an odd number of prime factors from those with an even number. A breakthrough on one problem would likely carry over to the other. Few US researchers work directly on it, perhaps 10-40 analytic number theorists, at a modeled $0.5-6M a year from NSF DMS and the Simons Foundation. The problem passes only two of the survey's admission tests and has little downstream dependence. It stays on the list because the P0 list names it. A prize, plus the general growth of AI-assisted analytic number theory, is the right level of investment. AI tractability is high because candidate proofs can be checked in Lean.",
+  "profile": "Goldbach's conjecture, from Christian Goldbach's 1742 letter to Euler, says that every even number greater than 2 is the sum of two primes. The weak form, that every odd number greater than 5 is a sum of three primes, was proved by Harald Helfgott in 2013, completing Vinogradov's 1937 method. Computers have checked the strong form up to 4×10^18. As of December 2026, the strong form is open. This pass found no AI claim on it, although AI labs have targeted nearby problems in analytic number theory, including prime gaps. Like the twin prime conjecture, it is blocked by the parity barrier: sieve methods cannot tell numbers with an odd number of prime factors from those with an even number. A breakthrough on one problem would likely carry over to the other. Few US researchers work directly on it, perhaps 10-40 analytic number theorists, at a modeled $0.5-6M a year from NSF DMS and the Simons Foundation. The problem passes only two of the survey's admission tests and has little downstream dependence. It stays on the list because the P0 list names it. A prize, plus the general growth of AI-assisted analytic number theory, is the right level of investment. AI tractability is high because candidate proofs can be checked in Lean.",
   "gaps": "Did not search specifically for 2026 Goldbach AI claims (budget). Spend modeled.",
   "cluster": "Mathematics and theoretical computer science"
  },
  {
   "id": "M11",
   "name": "abc conjecture",
-  "statement": "For any \u03b5>0, only finitely many coprime triples a+b=c have c > rad(abc)^{1+\u03b5}.",
+  "statement": "For any ε>0, only finitely many coprime triples a+b=c have c > rad(abc)^{1+ε}.",
   "status": {
    "state": "claimed solution",
-   "detail": "Mochizuki's 2012 inter-universal Teichm\u00fcller (IUT) proof is still not accepted by most experts. Alp\u00f6ge (Anthropic, with Claude) announced abc plus effective Roth/Mordell on Dec 7, 2026, but released only Lean statements with 'sorry' placeholders. OpenAI's Dec 12 manuscript claims abc over every number field with an explicit (tower-of-twos) constant, with a Lean proof of more than 100,000 lines. Sutherland (MIT) reports that the classical and explicit parts pass his checks; whether the statements match the paper is unreviewed.",
+   "detail": "Mochizuki's 2012 inter-universal Teichmüller (IUT) proof is still not accepted by most experts. Alpöge (Anthropic, with Claude) announced abc plus effective Roth/Mordell on Dec 7, 2026, but released only Lean statements with 'sorry' placeholders. OpenAI's Dec 12 manuscript claims abc over every number field with an explicit (tower-of-twos) constant, with a Lean proof of more than 100,000 lines. Sutherland (MIT) reports that the classical and explicit parts pass his checks; whether the statements match the paper is unreviewed.",
    "date_checked": "2026-12-16",
    "sources": [
     "https://www.matweb.cz/en/abc-conjecture-proved-by-ai-two-claims-in-one-week/",
@@ -10000,7 +10492,7 @@
     "role": "Lean-formalized explicit abc claim"
    },
    {
-    "name": "Anthropic (Levent Alp\u00f6ge)",
+    "name": "Anthropic (Levent Alpöge)",
     "type": "corporate/AI lab",
     "role": "announced abc and effective Mordell"
    },
@@ -10029,12 +10521,12 @@
     1
    ],
    "ai_lab_compute": [
-    1,
-    10
+    5.9,
+    44.1
    ],
    "total": [
-    1.7,
-    13.5
+    7.6,
+    57.6
    ],
    "year": 2026,
    "kind": "modeled",
@@ -10045,7 +10537,12 @@
     "https://www.scientificamerican.com/article/can-u-s-math-research-survive-nsf-funding-cuts/",
     "https://www.simonsfoundation.org/wp-content/uploads/2026/07/Simons-Foundation-Fact-Sheet.pdf",
     "https://www.npr.org/2026/09/22/nx-s1-5968588/openai-navier-stokes-problem-mathematicians-learn-little"
-   ]
+   ],
+   "academic_total_first_pass": [
+    1.7,
+    13.5
+   ],
+   "lab_compute_method": "Modeled: US frontier labs and math-AI startups spend about $200M-1.5B a year of compute on research mathematics in 2026 (one Navier-Stokes campaign cost several million dollars; Harmonic, Axiom and Math Inc raised over $250M combined; OpenAI, Google DeepMind and others run math programs). Split across the 13 math problems in proportion to academic spend. Low confidence."
   },
   "us_fte_researchers": {
    "range": [
@@ -10068,7 +10565,12 @@
    "high": 1,
    "reference_class": "2026 AI-lab proof campaigns ($6-20M compute)",
    "bottom_up": "remaining: statement audit plus exposition (20-50 expert-years); high case = both claims fail",
-   "assumptions": "Lean proof sound; fidelity of statement is the open issue"
+   "assumptions": "Lean proof sound; fidelity of statement is the open issue",
+   "pricing": "proof-bound: remaining cost is verification; the AI compute was already spent (several million dollars per campaign in 2026)",
+   "span_years": 3,
+   "per_year_busd": 0.0067,
+   "per_year_vs_current_spend": 0.32,
+   "years_at_current_spend": 1.0
   },
   "p_solve": {
    "by2035_current": 0.75,
@@ -10080,13 +10582,28 @@
   },
   "value_if_solved": {
    "usd_billions": [
-    0.1,
-    1,
-    5
+    0.0,
+    0.01,
+    0.05
    ],
-   "metric": "option value (effective Mordell: algorithms to find all rational points)",
-   "qualitative_only": true,
-   "basis": "lower bound; effective versions have algorithmic value"
+   "metric": "citation-propagated instrumental value (US): value of research that builds on the problem's literature, passed upstream through citations with a per-link discount, times the boost a solution gives its literature; PV 2026-2050 at 3%",
+   "qualitative_only": false,
+   "basis": "Citation value graph (Dec 18 2026): OpenAlex field-to-field reference matrix, problem literature citations 2019-2023, US R&D by field x ~$5 social benefit per $1, solution boost calibrated on 8 solved problems vs 8 unsolved controls. Excludes intrinsic knowledge value and transformative tails with no citation history. See value-graph/ and the doc \"Citation-based value of math and physics problems\".",
+   "relative_to_M01": [
+    0.01,
+    0.01,
+    0.01
+   ],
+   "first_pass": {
+    "usd_billions": [
+     0.1,
+     1,
+     5
+    ],
+    "metric": "option value (effective Mordell: algorithms to find all rational points)",
+    "qualitative_only": true,
+    "basis": "lower bound; effective versions have algorithmic value"
+   }
   },
   "ai_tractability": {
    "score_0_5": 5,
@@ -10132,17 +10649,17 @@
    ],
    "why": "remaining work is audit and exposition"
   },
-  "profile": "The abc conjecture, posed by Joseph Oesterl\u00e9 and David Masser in 1985, says that if a + b = c for coprime integers, then c can rarely be much larger than the product of the distinct primes dividing a, b and c. It implies strong forms of many theorems about integer equations, including an effective version of Mordell's theorem, which would let one compute all rational points on many curves. Shinichi Mochizuki's 2012 claimed proof, using inter-universal Teichm\u00fcller (IUT) theory, is still not accepted by most experts. In December 2026, two AI-lab claims arrived within a week. On December 7, Levent Alp\u00f6ge of Anthropic announced abc and effective Roth and Mordell theorems, made with Claude, but released only Lean statements without proofs. On December 12, OpenAI posted a manuscript proving abc over every number field with an explicit, astronomically large constant, together with a Lean proof of more than 100,000 lines. Andrew Sutherland at MIT reports that its classical and explicit parts pass his kernel checks. No mathematician has yet vouched that the statements match the paper. The US field is small, perhaps 20-60 researchers at a modeled $2-13M a year including AI-lab compute. Human effort since 1985 is roughly 300-1,000 researcher-years, Mochizuki's decade of work included (modeled). The AI campaigns took weeks to months, at undisclosed cost. A Tier 1 audit consortium is what is needed now.",
-  "gaps": "Compute, time and team for both AI claims undisclosed. Mochizuki's status is from background knowledge. Alp\u00f6ge's proofs had not been released as of the source date.",
+  "profile": "The abc conjecture, posed by Joseph Oesterlé and David Masser in 1985, says that if a + b = c for coprime integers, then c can rarely be much larger than the product of the distinct primes dividing a, b and c. It implies strong forms of many theorems about integer equations, including an effective version of Mordell's theorem, which would let one compute all rational points on many curves. Shinichi Mochizuki's 2012 claimed proof, using inter-universal Teichmüller (IUT) theory, is still not accepted by most experts. In December 2026, two AI-lab claims arrived within a week. On December 7, Levent Alpöge of Anthropic announced abc and effective Roth and Mordell theorems, made with Claude, but released only Lean statements without proofs. On December 12, OpenAI posted a manuscript proving abc over every number field with an explicit, astronomically large constant, together with a Lean proof of more than 100,000 lines. Andrew Sutherland at MIT reports that its classical and explicit parts pass his kernel checks. No mathematician has yet vouched that the statements match the paper. The US field is small, perhaps 20-60 researchers at a modeled $2-13M a year including AI-lab compute. Human effort since 1985 is roughly 300-1,000 researcher-years, Mochizuki's decade of work included (modeled). The AI campaigns took weeks to months, at undisclosed cost. A Tier 1 audit consortium is what is needed now.",
+  "gaps": "Compute, time and team for both AI claims undisclosed. Mochizuki's status is from background knowledge. Alpöge's proofs had not been released as of the source date.",
   "cluster": "Mathematics and theoretical computer science"
  },
  {
   "id": "M12",
-  "name": "Optimal matrix multiplication (exponent \u03c9 = 2)",
-  "statement": "Determine the exponent \u03c9 of n\u00d7n matrix multiplication; conjecture \u03c9 = 2.",
+  "name": "Optimal matrix multiplication (exponent ω = 2)",
+  "statement": "Determine the exponent ω of n×n matrix multiplication; conjecture ω = 2.",
   "status": {
    "state": "claimed solution",
-   "detail": "OpenAI preprint (Nov 24, 2026) claims \u03c9 = 9/4 exactly over every field. Its lower bound says any formal arithmetic circuit needs \u2265 n^{9/4}/2 multiplications or divisions, which would refute \u03c9 = 2. The matching 9/4 upper bound (down from about 2.371 in 2024) was independently reproduced by humans (Pass; L\u00fc; Amanov-van den Berg-Zuiddam). The lower bound is Lean-formalized (the formal model excludes division), but no independent Comparator run or specialist assessment had been reported by Nov 30.",
+   "detail": "OpenAI preprint (Nov 24, 2026) claims ω = 9/4 exactly over every field. Its lower bound says any formal arithmetic circuit needs ≥ n^{9/4}/2 multiplications or divisions, which would refute ω = 2. The matching 9/4 upper bound (down from about 2.371 in 2024) was independently reproduced by humans (Pass; Lü; Amanov-van den Berg-Zuiddam). The lower bound is Lean-formalized (the formal model excludes division), but no independent Comparator run or specialist assessment had been reported by Nov 30.",
    "date_checked": "2026-12-16",
    "sources": [
     "https://akmaier.substack.com/p/matrix-multiplication-has-an-exponent",
@@ -10156,7 +10673,7 @@
    {
     "name": "OpenAI",
     "type": "corporate/AI lab",
-    "role": "claimed \u03c9 = 9/4"
+    "role": "claimed ω = 9/4"
    },
    {
     "name": "MIT (Virginia Vassilevska Williams), Harvard",
@@ -10188,12 +10705,12 @@
     2
    ],
    "ai_lab_compute": [
-    1,
-    10
+    12.2,
+    91.6
    ],
    "total": [
-    4.5,
-    22
+    16.7,
+    113.6
    ],
    "year": 2026,
    "kind": "modeled",
@@ -10204,7 +10721,12 @@
     "https://www.scientificamerican.com/article/can-u-s-math-research-survive-nsf-funding-cuts/",
     "https://www.simonsfoundation.org/wp-content/uploads/2026/07/Simons-Foundation-Fact-Sheet.pdf",
     "https://www.npr.org/2026/09/22/nx-s1-5968588/openai-navier-stokes-problem-mathematicians-learn-little"
-   ]
+   ],
+   "academic_total_first_pass": [
+    4.5,
+    22
+   ],
+   "lab_compute_method": "Modeled: US frontier labs and math-AI startups spend about $200M-1.5B a year of compute on research mathematics in 2026 (one Navier-Stokes campaign cost several million dollars; Harmonic, Axiom and Math Inc raised over $250M combined; OpenAI, Google DeepMind and others run math programs). Split across the 13 math problems in proportion to academic spend. Low confidence."
   },
   "us_fte_researchers": {
    "range": [
@@ -10227,7 +10749,12 @@
    "high": 1,
    "reference_class": "2026 AI-lab proof campaigns",
    "bottom_up": "audit of lower bound 10-40 expert-years; high case = lower bound fails and search continues",
-   "assumptions": "upper bound 9/4 already human-reproduced"
+   "assumptions": "upper bound 9/4 already human-reproduced",
+   "pricing": "proof-bound: remaining cost is verification; the AI compute was already spent (several million dollars per campaign in 2026)",
+   "span_years": 3,
+   "per_year_busd": 0.0067,
+   "per_year_vs_current_spend": 0.15,
+   "years_at_current_spend": 0.5
   },
   "p_solve": {
    "by2035_current": 0.75,
@@ -10239,13 +10766,28 @@
   },
   "value_if_solved": {
    "usd_billions": [
-    0.1,
-    1,
-    10
+    0.22,
+    2.06,
+    7.21
    ],
-   "metric": "option value: knowing \u03c9 bounds the limits of linear-algebra speedups for AI and scientific computing",
-   "qualitative_only": true,
-   "basis": "lower bound; laser-method algorithms are not practical (galactic constants)"
+   "metric": "citation-propagated instrumental value (US): value of research that builds on the problem's literature, passed upstream through citations with a per-link discount, times the boost a solution gives its literature; PV 2026-2050 at 3%",
+   "qualitative_only": false,
+   "basis": "Citation value graph (Dec 18 2026): OpenAlex field-to-field reference matrix, problem literature citations 2019-2023, US R&D by field x ~$5 social benefit per $1, solution boost calibrated on 8 solved problems vs 8 unsolved controls. Excludes intrinsic knowledge value and transformative tails with no citation history. See value-graph/ and the doc \"Citation-based value of math and physics problems\".",
+   "relative_to_M01": [
+    1.14,
+    1.71,
+    2.57
+   ],
+   "first_pass": {
+    "usd_billions": [
+     0.1,
+     1,
+     10
+    ],
+    "metric": "option value: knowing ω bounds the limits of linear-algebra speedups for AI and scientific computing",
+    "qualitative_only": true,
+    "basis": "lower bound; laser-method algorithms are not practical (galactic constants)"
+   }
   },
   "ai_tractability": {
    "score_0_5": 5,
@@ -10295,14 +10837,14 @@
    ],
    "why": "audit the lower bound; then practical algorithms"
   },
-  "profile": "Matrix multiplication sits at the core of scientific computing and AI training. Its exponent \u03c9 measures how cost grows with matrix size: the schoolbook method gives 3, Strassen's 1969 algorithm about 2.81, and by 2024 laser-method work had reached about 2.371. The standard conjecture was \u03c9 = 2. In 2026 the problem may have been settled in an unexpected direction. Human researchers, including Rafael Pass, Houxi L\u00fc, and Amanov, van den Berg and Zuiddam, independently reproduced an upper bound of 9/4 = 2.25 and showed it is the limit of the method. On November 24, OpenAI posted a preprint claiming a matching lower bound: any formal arithmetic circuit needs at least n^{9/4}/2 multiplications. That would make \u03c9 = 9/4 exactly and refute the \u03c9 = 2 conjecture. The lower bound is formalized in Lean, but the formal model excludes division, and as of November 30 no independent check or specialist review had been reported. US work involves perhaps 30-80 researchers, at MIT, Harvard, Cornell and in industry, at a modeled $5-22M a year. Human effort since 1969 is roughly 500-1,500 researcher-years (modeled). The practical payoff is limited, because these algorithms have enormous constants. The result matters mainly as the first strong algebraic lower bound, which could open new lines of attack in complexity theory.",
+  "profile": "Matrix multiplication sits at the core of scientific computing and AI training. Its exponent ω measures how cost grows with matrix size: the schoolbook method gives 3, Strassen's 1969 algorithm about 2.81, and by 2024 laser-method work had reached about 2.371. The standard conjecture was ω = 2. In 2026 the problem may have been settled in an unexpected direction. Human researchers, including Rafael Pass, Houxi Lü, and Amanov, van den Berg and Zuiddam, independently reproduced an upper bound of 9/4 = 2.25 and showed it is the limit of the method. On November 24, OpenAI posted a preprint claiming a matching lower bound: any formal arithmetic circuit needs at least n^{9/4}/2 multiplications. That would make ω = 9/4 exactly and refute the ω = 2 conjecture. The lower bound is formalized in Lean, but the formal model excludes division, and as of November 30 no independent check or specialist review had been reported. US work involves perhaps 30-80 researchers, at MIT, Harvard, Cornell and in industry, at a modeled $5-22M a year. Human effort since 1969 is roughly 500-1,500 researcher-years (modeled). The practical payoff is limited, because these algorithms have enormous constants. The result matters mainly as the first strong algebraic lower bound, which could open new lines of attack in complexity theory.",
   "gaps": "OpenAI compute/team undisclosed; dates of the 9/4 upper bound papers not fully established (arXiv 2610.10593, 2611.09716). Spend modeled.",
   "cluster": "Mathematics and theoretical computer science"
  },
  {
   "id": "M13",
   "name": "Unique Games Conjecture and hardness of approximation",
-  "statement": "For every \u03b5>0 it is NP-hard to distinguish unique-games instances that are (1-\u03b5)-satisfiable from \u03b5-satisfiable ones.",
+  "statement": "For every ε>0 it is NP-hard to distinguish unique-games instances that are (1-ε)-satisfiable from ε-satisfiable ones.",
   "status": {
    "state": "claimed solution",
    "detail": "OpenAI released a claimed proof ('The unique games theorem') on Oct 6, 2026, with a Lean formalization reported by secondary sources, plus unconditional optimal hardness for Max-Cut and Vertex Cover. Humans raced to post related results (Quanta, Oct 7). Moshkovitz (ECCC TR26-353, Nov 28) gives a detailed exposition but no verdict on correctness. Not yet accepted by the field.",
@@ -10351,12 +10893,12 @@
     4
    ],
    "ai_lab_compute": [
-    1,
-    10
+    13.2,
+    98.7
    ],
    "total": [
-    5,
-    23
+    18.2,
+    121.7
    ],
    "year": 2026,
    "kind": "modeled",
@@ -10367,7 +10909,12 @@
     "https://www.scientificamerican.com/article/can-u-s-math-research-survive-nsf-funding-cuts/",
     "https://www.simonsfoundation.org/wp-content/uploads/2026/07/Simons-Foundation-Fact-Sheet.pdf",
     "https://www.npr.org/2026/09/22/nx-s1-5968588/openai-navier-stokes-problem-mathematicians-learn-little"
-   ]
+   ],
+   "academic_total_first_pass": [
+    5,
+    23
+   ],
+   "lab_compute_method": "Modeled: US frontier labs and math-AI startups spend about $200M-1.5B a year of compute on research mathematics in 2026 (one Navier-Stokes campaign cost several million dollars; Harmonic, Axiom and Math Inc raised over $250M combined; OpenAI, Google DeepMind and others run math programs). Split across the 13 math problems in proportion to academic spend. Low confidence."
   },
   "us_fte_researchers": {
    "range": [
@@ -10390,7 +10937,12 @@
    "high": 0.5,
    "reference_class": "2-to-2 theorem (2018, ~6 core researchers, ~3 years)",
    "bottom_up": "audit 20-50 expert-years; high case = claim fails",
-   "assumptions": "Lean formalization holds"
+   "assumptions": "Lean formalization holds",
+   "pricing": "proof-bound: remaining cost is verification; the AI compute was already spent (several million dollars per campaign in 2026)",
+   "span_years": 3,
+   "per_year_busd": 0.0067,
+   "per_year_vs_current_spend": 0.14,
+   "years_at_current_spend": 0.4
   },
   "p_solve": {
    "by2035_current": 0.8,
@@ -10402,13 +10954,28 @@
   },
   "value_if_solved": {
    "usd_billions": [
-    0.05,
-    0.5,
-    3
+    0.12,
+    1.15,
+    4.04
    ],
-   "metric": "option value (settles optimal approximation ratios for many optimization problems)",
-   "qualitative_only": true,
-   "basis": "lower bound"
+   "metric": "citation-propagated instrumental value (US): value of research that builds on the problem's literature, passed upstream through citations with a per-link discount, times the boost a solution gives its literature; PV 2026-2050 at 3%",
+   "qualitative_only": false,
+   "basis": "Citation value graph (Dec 18 2026): OpenAlex field-to-field reference matrix, problem literature citations 2019-2023, US R&D by field x ~$5 social benefit per $1, solution boost calibrated on 8 solved problems vs 8 unsolved controls. Excludes intrinsic knowledge value and transformative tails with no citation history. See value-graph/ and the doc \"Citation-based value of math and physics problems\".",
+   "relative_to_M01": [
+    0.63,
+    0.96,
+    1.46
+   ],
+   "first_pass": {
+    "usd_billions": [
+     0.05,
+     0.5,
+     3
+    ],
+    "metric": "option value (settles optimal approximation ratios for many optimization problems)",
+    "qualitative_only": true,
+    "basis": "lower bound"
+   }
   },
   "ai_tractability": {
    "score_0_5": 5,
@@ -10558,7 +11125,11 @@
    "high": 50.0,
    "reference_class": "Theory-limited; experimental tests (tabletop gravity-mediated entanglement) at NIF-to-LIGO scale ($0.5-1.5B)",
    "bottom_up": "1,500 FTE x 20 yr x $250k = $7.5B plus $0.5-2B tabletop and gravitational-wave probes",
-   "assumptions": "No Planck-scale accelerator possible; solution means a theory with at least one confirmed new prediction, which may never be testable."
+   "assumptions": "No Planck-scale accelerator possible; solution means a theory with at least one confirmed new prediction, which may never be testable.",
+   "span_years": 20,
+   "per_year_busd": 0.25,
+   "per_year_vs_current_spend": 3.2,
+   "years_at_current_spend": 64.0
   },
   "p_solve": {
    "by2035_current": 0.03,
@@ -10570,13 +11141,28 @@
   },
   "value_if_solved": {
    "usd_billions": [
-    5,
-    30,
-    500
+    0.44,
+    4.1,
+    15.91
    ],
-   "metric": "option value (lower bound); willingness to pay ~ $50-130M/yr x decades",
-   "qualitative_only": true,
-   "basis": "No direct market; analogy to general relativity's eventual role in GPS; measured US spend in this record."
+   "metric": "citation-propagated instrumental value (US): value of research that builds on the problem's literature, passed upstream through citations with a per-link discount, times the boost a solution gives its literature; PV 2026-2050 at 3%",
+   "qualitative_only": false,
+   "basis": "Citation value graph (Dec 18 2026): OpenAlex field-to-field reference matrix, problem literature citations 2019-2023, US R&D by field x ~$5 social benefit per $1, solution boost calibrated on 8 solved problems vs 8 unsolved controls. Excludes intrinsic knowledge value and transformative tails with no citation history. See value-graph/ and the doc \"Citation-based value of math and physics problems\".",
+   "relative_to_M01": [
+    2.54,
+    3.41,
+    5.0
+   ],
+   "first_pass": {
+    "usd_billions": [
+     5,
+     30,
+     500
+    ],
+    "metric": "option value (lower bound); willingness to pay ~ $50-130M/yr x decades",
+    "qualitative_only": true,
+    "basis": "No direct market; analogy to general relativity's eventual role in GPS; measured US spend in this record."
+   }
   },
   "ai_tractability": {
    "score_0_5": 2,
@@ -10729,7 +11315,11 @@
    "high": 20.0,
    "reference_class": "Pure theory problem, comparable to a major math conjecture plus the cosmology surveys already funded under P04",
    "bottom_up": "300 FTE x 30 yr x $250k = $2.3B",
-   "assumptions": "Requires either a quantum gravity insight (P01) or an observational surprise; no dedicated facility."
+   "assumptions": "Requires either a quantum gravity insight (P01) or an observational surprise; no dedicated facility.",
+   "span_years": 30,
+   "per_year_busd": 0.0667,
+   "per_year_vs_current_spend": 7.46,
+   "years_at_current_spend": 223.6
   },
   "p_solve": {
    "by2035_current": 0.03,
@@ -10741,13 +11331,28 @@
   },
   "value_if_solved": {
    "usd_billions": [
-    2,
-    10,
-    200
+    0.08,
+    0.74,
+    2.83
    ],
-   "metric": "option value (lower bound)",
-   "qualitative_only": true,
-   "basis": "Knowledge problem with no market; spend-based willingness to pay is small (<$20M/yr)."
+   "metric": "citation-propagated instrumental value (US): value of research that builds on the problem's literature, passed upstream through citations with a per-link discount, times the boost a solution gives its literature; PV 2026-2050 at 3%",
+   "qualitative_only": false,
+   "basis": "Citation value graph (Dec 18 2026): OpenAlex field-to-field reference matrix, problem literature citations 2019-2023, US R&D by field x ~$5 social benefit per $1, solution boost calibrated on 8 solved problems vs 8 unsolved controls. Excludes intrinsic knowledge value and transformative tails with no citation history. See value-graph/ and the doc \"Citation-based value of math and physics problems\".",
+   "relative_to_M01": [
+    0.44,
+    0.61,
+    0.93
+   ],
+   "first_pass": {
+    "usd_billions": [
+     2,
+     10,
+     200
+    ],
+    "metric": "option value (lower bound)",
+    "qualitative_only": true,
+    "basis": "Knowledge problem with no market; spend-based willingness to pay is small (<$20M/yr)."
+   }
   },
   "ai_tractability": {
    "score_0_5": 3,
@@ -10910,7 +11515,11 @@
    "high": 30.0,
    "reference_class": "LZ (~$0.1-0.2B), a G3/XLZD xenon detector (~$1-1.5B, international), P5 small-project portfolio; unknown candidate mass means many parallel searches",
    "bottom_up": "2,500 FTE x 15 yr x $250k = $9B incl. ~$2-3B of detectors and underground space",
-   "assumptions": "Solved means detection plus identification; if dark matter interacts only gravitationally, no budget suffices."
+   "assumptions": "Solved means detection plus identification; if dark matter interacts only gravitationally, no budget suffices.",
+   "span_years": 15,
+   "per_year_busd": 0.5333,
+   "per_year_vs_current_spend": 2.75,
+   "years_at_current_spend": 41.2
   },
   "p_solve": {
    "by2035_current": 0.12,
@@ -10922,13 +11531,28 @@
   },
   "value_if_solved": {
    "usd_billions": [
-    5,
-    20,
-    200
+    0.99,
+    9.15,
+    34.95
    ],
-   "metric": "option value (lower bound); willingness to pay ~ $130-290M/yr",
-   "qualitative_only": true,
-   "basis": "Discovery value is knowledge; spinoffs are in quantum sensing and low-background detectors."
+   "metric": "citation-propagated instrumental value (US): value of research that builds on the problem's literature, passed upstream through citations with a per-link discount, times the boost a solution gives its literature; PV 2026-2050 at 3%",
+   "qualitative_only": false,
+   "basis": "Citation value graph (Dec 18 2026): OpenAlex field-to-field reference matrix, problem literature citations 2019-2023, US R&D by field x ~$5 social benefit per $1, solution boost calibrated on 8 solved problems vs 8 unsolved controls. Excludes intrinsic knowledge value and transformative tails with no citation history. See value-graph/ and the doc \"Citation-based value of math and physics problems\".",
+   "relative_to_M01": [
+    5.5,
+    7.57,
+    11.39
+   ],
+   "first_pass": {
+    "usd_billions": [
+     5,
+     20,
+     200
+    ],
+    "metric": "option value (lower bound); willingness to pay ~ $130-290M/yr",
+    "qualitative_only": true,
+    "basis": "Discovery value is knowledge; spinoffs are in quantum sensing and low-background detectors."
+   }
   },
   "ai_tractability": {
    "score_0_5": 1,
@@ -11084,7 +11708,11 @@
    "high": 20.0,
    "reference_class": "DESI (~$0.1B), Rubin (~$0.7B build), Roman (~$4B lifecycle), a Stage-5 spectroscopic survey ($1-2B)",
    "bottom_up": "1,500 FTE x 10 yr x $250k = $3.8B plus one Stage-5 survey",
-   "assumptions": "Solved means establishing w(z) to 5 sigma and identifying the physical model; deciding constant-vs-evolving is likely by ~2035 on current path."
+   "assumptions": "Solved means establishing w(z) to 5 sigma and identifying the physical model; deciding constant-vs-evolving is likely by ~2035 on current path.",
+   "span_years": 10,
+   "per_year_busd": 0.6,
+   "per_year_vs_current_spend": 1.93,
+   "years_at_current_spend": 19.3
   },
   "p_solve": {
    "by2035_current": 0.15,
@@ -11096,13 +11724,28 @@
   },
   "value_if_solved": {
    "usd_billions": [
-    5,
-    20,
-    200
+    0.44,
+    4.1,
+    15.62
    ],
-   "metric": "option value (lower bound); willingness to pay ~ $200-470M/yr",
-   "qualitative_only": true,
-   "basis": "Knowledge problem; value from implications for fundamental physics."
+   "metric": "citation-propagated instrumental value (US): value of research that builds on the problem's literature, passed upstream through citations with a per-link discount, times the boost a solution gives its literature; PV 2026-2050 at 3%",
+   "qualitative_only": false,
+   "basis": "Citation value graph (Dec 18 2026): OpenAlex field-to-field reference matrix, problem literature citations 2019-2023, US R&D by field x ~$5 social benefit per $1, solution boost calibrated on 8 solved problems vs 8 unsolved controls. Excludes intrinsic knowledge value and transformative tails with no citation history. See value-graph/ and the doc \"Citation-based value of math and physics problems\".",
+   "relative_to_M01": [
+    2.46,
+    3.4,
+    5.13
+   ],
+   "first_pass": {
+    "usd_billions": [
+     5,
+     20,
+     200
+    ],
+    "metric": "option value (lower bound); willingness to pay ~ $200-470M/yr",
+    "qualitative_only": true,
+    "basis": "Knowledge problem; value from implications for fundamental physics."
+   }
   },
   "ai_tractability": {
    "score_0_5": 2,
@@ -11249,7 +11892,11 @@
    "high": 5.0,
    "reference_class": "Tabletop-to-space macroscopic superposition experiments (MAQRO-class concept ~$0.5-1B)",
    "bottom_up": "150 FTE x 20 yr x $250k = $0.75B plus $0.2-2B experiments",
-   "assumptions": "Solved means either an experimental collapse signal or broad acceptance of one interpretation; the latter may never happen."
+   "assumptions": "Solved means either an experimental collapse signal or broad acceptance of one interpretation; the latter may never happen.",
+   "span_years": 20,
+   "per_year_busd": 0.025,
+   "per_year_vs_current_spend": 2.55,
+   "years_at_current_spend": 51.0
   },
   "p_solve": {
    "by2035_current": 0.03,
@@ -11261,13 +11908,28 @@
   },
   "value_if_solved": {
    "usd_billions": [
-    1,
-    5,
-    100
+    0.19,
+    1.74,
+    6.6
    ],
-   "metric": "option value (lower bound)",
-   "qualitative_only": true,
-   "basis": "Knowledge problem; a collapse signal would affect quantum computing limits."
+   "metric": "citation-propagated instrumental value (US): value of research that builds on the problem's literature, passed upstream through citations with a per-link discount, times the boost a solution gives its literature; PV 2026-2050 at 3%",
+   "qualitative_only": false,
+   "basis": "Citation value graph (Dec 18 2026): OpenAlex field-to-field reference matrix, problem literature citations 2019-2023, US R&D by field x ~$5 social benefit per $1, solution boost calibrated on 8 solved problems vs 8 unsolved controls. Excludes intrinsic knowledge value and transformative tails with no citation history. See value-graph/ and the doc \"Citation-based value of math and physics problems\".",
+   "relative_to_M01": [
+    1.08,
+    1.44,
+    2.06
+   ],
+   "first_pass": {
+    "usd_billions": [
+     1,
+     5,
+     100
+    ],
+    "metric": "option value (lower bound)",
+    "qualitative_only": true,
+    "basis": "Knowledge problem; a collapse signal would affect quantum computing limits."
+   }
   },
   "ai_tractability": {
    "score_0_5": 2,
@@ -11423,7 +12085,11 @@
    "high": 20.0,
    "reference_class": "DOE Exascale Computing Project (~$1.8B) and decades of NASA CFD roadmap work",
    "bottom_up": "3,000 FTE x 10 yr x $250k = $7.5B, compute and wind-tunnel validation included",
-   "assumptions": "Solved means general closures accurate to engineering tolerance across regimes, not a closed-form theory."
+   "assumptions": "Solved means general closures accurate to engineering tolerance across regimes, not a closed-form theory.",
+   "span_years": 10,
+   "per_year_busd": 0.5,
+   "per_year_vs_current_spend": 1.54,
+   "years_at_current_spend": 15.4
   },
   "p_solve": {
    "by2035_current": 0.15,
@@ -11435,13 +12101,28 @@
   },
   "value_if_solved": {
    "usd_billions": [
-    20,
-    80,
-    300
+    3.08,
+    28.56,
+    102.71
    ],
-   "metric": "market size x cost change: aerospace, energy, climate design savings",
+   "metric": "citation-propagated instrumental value (US): value of research that builds on the problem's literature, passed upstream through citations with a per-link discount, times the boost a solution gives its literature; PV 2026-2050 at 3%",
    "qualitative_only": false,
-   "basis": "1-3% better design efficiency on ~$50B/yr US aviation fuel plus faster design cycles; modeled, no single source."
+   "basis": "Citation value graph (Dec 18 2026): OpenAlex field-to-field reference matrix, problem literature citations 2019-2023, US R&D by field x ~$5 social benefit per $1, solution boost calibrated on 8 solved problems vs 8 unsolved controls. Excludes intrinsic knowledge value and transformative tails with no citation history. See value-graph/ and the doc \"Citation-based value of math and physics problems\".",
+   "relative_to_M01": [
+    16.52,
+    23.92,
+    35.51
+   ],
+   "first_pass": {
+    "usd_billions": [
+     20,
+     80,
+     300
+    ],
+    "metric": "market size x cost change: aerospace, energy, climate design savings",
+    "qualitative_only": false,
+    "basis": "1-3% better design efficiency on ~$50B/yr US aviation fuel plus faster design cycles; modeled, no single source."
+   }
   },
   "ai_tractability": {
    "score_0_5": 4,
@@ -11616,7 +12297,11 @@
    "high": 30.0,
    "reference_class": "LBNF/DUNE Phase I (~$3.3B DOE total project cost, approx.), tonne-scale double-beta experiments ($0.3-0.5B each), DUNE Phase II",
    "bottom_up": "2,000 FTE x 20 yr x $250k = $10B including detectors and beamline upgrades",
-   "assumptions": "Solved means CP phase and ordering at 5 sigma, Majorana nature settled and leptogenesis made testable; full asymmetry proof may be impossible."
+   "assumptions": "Solved means CP phase and ordering at 5 sigma, Majorana nature settled and leptogenesis made testable; full asymmetry proof may be impossible.",
+   "span_years": 20,
+   "per_year_busd": 0.6,
+   "per_year_vs_current_spend": 0.86,
+   "years_at_current_spend": 17.3
   },
   "p_solve": {
    "by2035_current": 0.05,
@@ -11628,13 +12313,28 @@
   },
   "value_if_solved": {
    "usd_billions": [
-    5,
-    15,
-    100
+    0.33,
+    3.06,
+    11.67
    ],
-   "metric": "option value (lower bound); willingness to pay ~ $600-800M/yr",
-   "qualitative_only": true,
-   "basis": "Knowledge problem; spinoffs in accelerators, detectors and nuclear monitoring."
+   "metric": "citation-propagated instrumental value (US): value of research that builds on the problem's literature, passed upstream through citations with a per-link discount, times the boost a solution gives its literature; PV 2026-2050 at 3%",
+   "qualitative_only": false,
+   "basis": "Citation value graph (Dec 18 2026): OpenAlex field-to-field reference matrix, problem literature citations 2019-2023, US R&D by field x ~$5 social benefit per $1, solution boost calibrated on 8 solved problems vs 8 unsolved controls. Excludes intrinsic knowledge value and transformative tails with no citation history. See value-graph/ and the doc \"Citation-based value of math and physics problems\".",
+   "relative_to_M01": [
+    1.84,
+    2.54,
+    3.84
+   ],
+   "first_pass": {
+    "usd_billions": [
+     5,
+     15,
+     100
+    ],
+    "metric": "option value (lower bound); willingness to pay ~ $600-800M/yr",
+    "qualitative_only": true,
+    "basis": "Knowledge problem; spinoffs in accelerators, detectors and nuclear monitoring."
+   }
   },
   "ai_tractability": {
    "score_0_5": 1,
@@ -11794,7 +12494,11 @@
    "high": 100.0,
    "reference_class": "LHC (~$5B machine), FCC-ee (~CHF 15B), muon collider study; US would be a partner",
    "bottom_up": "3,000 FTE x 20 yr x $250k = $15B plus a $5-20B US share of a next collider",
-   "assumptions": "New physics may sit above any affordable energy; strong CP could be solved cheaply if axion is found."
+   "assumptions": "New physics may sit above any affordable energy; strong CP could be solved cheaply if axion is found.",
+   "span_years": 20,
+   "per_year_busd": 1.25,
+   "per_year_vs_current_spend": 3.61,
+   "years_at_current_spend": 72.2
   },
   "p_solve": {
    "by2035_current": 0.05,
@@ -11806,13 +12510,28 @@
   },
   "value_if_solved": {
    "usd_billions": [
-    5,
-    30,
-    500
+    0.53,
+    4.91,
+    18.82
    ],
-   "metric": "option value (lower bound); willingness to pay ~ $250-470M/yr",
-   "qualitative_only": true,
-   "basis": "Knowledge problem; accelerator and detector spinoffs (medical imaging, computing)."
+   "metric": "citation-propagated instrumental value (US): value of research that builds on the problem's literature, passed upstream through citations with a per-link discount, times the boost a solution gives its literature; PV 2026-2050 at 3%",
+   "qualitative_only": false,
+   "basis": "Citation value graph (Dec 18 2026): OpenAlex field-to-field reference matrix, problem literature citations 2019-2023, US R&D by field x ~$5 social benefit per $1, solution boost calibrated on 8 solved problems vs 8 unsolved controls. Excludes intrinsic knowledge value and transformative tails with no citation history. See value-graph/ and the doc \"Citation-based value of math and physics problems\".",
+   "relative_to_M01": [
+    2.98,
+    4.06,
+    6.05
+   ],
+   "first_pass": {
+    "usd_billions": [
+     5,
+     30,
+     500
+    ],
+    "metric": "option value (lower bound); willingness to pay ~ $250-470M/yr",
+    "qualitative_only": true,
+    "basis": "Knowledge problem; accelerator and detector spinoffs (medical imaging, computing)."
+   }
   },
   "ai_tractability": {
    "score_0_5": 2,
@@ -11988,7 +12707,11 @@
    "high": 5.0,
    "reference_class": "Simons collaborations (~$10M/yr each) and a dedicated quantum simulator program; far smaller than facility-bound physics",
    "bottom_up": "600 FTE x 15 yr x $250k = $2.3B incl. compute and quantum simulators",
-   "assumptions": "Solved means a mechanism that predicts Tc trends in new materials, checked on at least one new family."
+   "assumptions": "Solved means a mechanism that predicts Tc trends in new materials, checked on at least one new family.",
+   "span_years": 15,
+   "per_year_busd": 0.1,
+   "per_year_vs_current_spend": 1.52,
+   "years_at_current_spend": 22.8
   },
   "p_solve": {
    "by2035_current": 0.2,
@@ -12000,13 +12723,29 @@
   },
   "value_if_solved": {
    "usd_billions": [
-    5,
-    30,
-    200
+    0.28,
+    2.58,
+    9.7
    ],
-   "metric": "option value (lower bound), mainly via room-temperature superconductor search (G02)",
-   "qualitative_only": true,
-   "basis": "Value is indirect through better materials design; no direct market for the mechanism."
+   "metric": "citation-propagated instrumental value (US): value of research that builds on the problem's literature, passed upstream through citations with a per-link discount, times the boost a solution gives its literature; PV 2026-2050 at 3%",
+   "qualitative_only": false,
+   "basis": "Citation value graph (Dec 18 2026): OpenAlex field-to-field reference matrix, problem literature citations 2019-2023, US R&D by field x ~$5 social benefit per $1, solution boost calibrated on 8 solved problems vs 8 unsolved controls. Excludes intrinsic knowledge value and transformative tails with no citation history. See value-graph/ and the doc \"Citation-based value of math and physics problems\".",
+   "relative_to_M01": [
+    1.61,
+    2.15,
+    3.04
+   ],
+   "first_pass": {
+    "usd_billions": [
+     5,
+     30,
+     200
+    ],
+    "metric": "option value (lower bound), mainly via room-temperature superconductor search (G02)",
+    "qualitative_only": true,
+    "basis": "Value is indirect through better materials design; no direct market for the mechanism."
+   },
+   "tail_scenario": "Most downstream value runs through G02 (room-temperature superconductors) via the dependency edge, not here."
   },
   "ai_tractability": {
    "score_0_5": 3,
@@ -12177,8 +12916,12 @@
    "central": 30,
    "high": 100,
    "reference_class": "Human Genome Project (~$5-6B in 2026 USD) for the mapping layer; BRAIN Initiative's 2014 plan ($4.5B over 12 years) as a floor",
-   "bottom_up": "Whole mouse connectome ~$1-5B (E11/BRAIN CONNECTS estimates, unverified) + large-scale recording and perturbation 10,000 FTE x 15 yr x $300k \u2248 $45B, of which ~half is incremental",
-   "assumptions": "'Solved' means a predictive mechanistic model of a mammalian sensory-motor circuit plus a mouse connectome, not full human cognition."
+   "bottom_up": "Whole mouse connectome ~$1-5B (E11/BRAIN CONNECTS estimates, unverified) + large-scale recording and perturbation 10,000 FTE x 15 yr x $300k ≈ $45B, of which ~half is incremental",
+   "assumptions": "'Solved' means a predictive mechanistic model of a mammalian sensory-motor circuit plus a mouse connectome, not full human cognition.",
+   "span_years": 15,
+   "per_year_busd": 2.0,
+   "per_year_vs_current_spend": 1.26,
+   "years_at_current_spend": 19.0
   },
   "p_solve": {
    "by2035_current": 0.03,
@@ -12365,8 +13108,12 @@
    "central": 10,
    "high": 100,
    "reference_class": "No good anchor; adversarial collaborations cost ~$5-20M each. Range reflects that money may not be the binding constraint.",
-   "bottom_up": "2,000 FTE x 20 yr x $250k \u2248 $10B, assuming conceptual progress scales with effort (doubtful)",
-   "assumptions": "'Solved' means a theory that wins pre-registered tests and is accepted as predicting consciousness in new systems."
+   "bottom_up": "2,000 FTE x 20 yr x $250k ≈ $10B, assuming conceptual progress scales with effort (doubtful)",
+   "assumptions": "'Solved' means a theory that wins pre-registered tests and is accepted as predicting consciousness in new systems.",
+   "span_years": 20,
+   "per_year_busd": 0.5,
+   "per_year_vs_current_spend": 14.43,
+   "years_at_current_spend": 288.7
   },
   "p_solve": {
    "by2035_current": 0.01,
@@ -12539,7 +13286,12 @@
    "high": 15,
    "reference_class": "Large pragmatic trial programs (e.g. NIH-funded multisite behavioral trials, $50-200M each)",
    "bottom_up": "10-20 large randomized trials x $100-300M + national panel data infrastructure $1B",
-   "assumptions": "'Solved' means a validated causal model plus interventions shown to cut isolation-related mortality in large trials."
+   "assumptions": "'Solved' means a validated causal model plus interventions shown to cut isolation-related mortality in large trials.",
+   "span_years": 10,
+   "span_note": "Span not stated in the bottom-up estimate; assumed.",
+   "per_year_busd": 0.4,
+   "per_year_vs_current_spend": 1.46,
+   "years_at_current_spend": 14.6
   },
   "p_solve": {
    "by2035_current": 0.05,
@@ -12557,7 +13309,7 @@
    ],
    "metric": "VSL lives saved ($14.2M) and QALYs from reduced isolation",
    "qualitative_only": false,
-   "basis": "Modeled: if isolation-linked deaths are ~100-160k/yr (background, low confidence) and scalable interventions cut them 3-10%, 3-16k lives/yr x $14.2M \u2248 $40-230B/yr; range is a discounted few-year equivalent."
+   "basis": "Modeled: if isolation-linked deaths are ~100-160k/yr (background, low confidence) and scalable interventions cut them 3-10%, 3-16k lives/yr x $14.2M ≈ $40-230B/yr; range is a discounted few-year equivalent."
   },
   "ai_tractability": {
    "score_0_5": 2,
@@ -12706,8 +13458,12 @@
    "central": 2,
    "high": 10,
    "reference_class": "Statistical infrastructure programs (e.g. linked administrative data such as Census LEHD) and large policy experiments",
-   "bottom_up": "Linked firm-worker-patent-AI-use data $0.5-1B + 2,000 FTE x 10 yr x $250k \u2248 $5B, less existing base",
-   "assumptions": "'Solved' means an accepted causal account of TFP growth with tested policy levers, not a growth acceleration itself."
+   "bottom_up": "Linked firm-worker-patent-AI-use data $0.5-1B + 2,000 FTE x 10 yr x $250k ≈ $5B, less existing base",
+   "assumptions": "'Solved' means an accepted causal account of TFP growth with tested policy levers, not a growth acceleration itself.",
+   "span_years": 10,
+   "per_year_busd": 0.2,
+   "per_year_vs_current_spend": 0.77,
+   "years_at_current_spend": 7.7
   },
   "p_solve": {
    "by2035_current": 0.05,
@@ -12880,7 +13636,11 @@
    "high": 20,
    "reference_class": "Freedman et al. (2015): ~$28B/yr of US preclinical research is irreproducible; a fix costing a few percent of that is plausible",
    "bottom_up": "Replicate ~1% of funded studies: ~$500M/yr for 10 years ($5B), plus registry and data infrastructure",
-   "assumptions": "'Solved' means field-level replication rates above ~80% with routine replication and credible automated prediction of reliability."
+   "assumptions": "'Solved' means field-level replication rates above ~80% with routine replication and credible automated prediction of reliability.",
+   "span_years": 10,
+   "per_year_busd": 0.5,
+   "per_year_vs_current_spend": 5.0,
+   "years_at_current_spend": 50.0
   },
   "p_solve": {
    "by2035_current": 0.1,
@@ -12898,7 +13658,7 @@
    ],
    "metric": "Wasted research spend avoided plus faster downstream progress",
    "qualitative_only": false,
-   "basis": "Freedman, Cockburn and Simcoe 2015 (PLoS Biology): $28B/yr irreproducible US preclinical spend; halving waste \u2248 $14B/yr, ~10 years discounted. Excludes value of better policy."
+   "basis": "Freedman, Cockburn and Simcoe 2015 (PLoS Biology): $28B/yr irreproducible US preclinical spend; halving waste ≈ $14B/yr, ~10 years discounted. Excludes value of better policy."
   },
   "ai_tractability": {
    "score_0_5": 4,
@@ -13061,7 +13821,12 @@
    "high": 15,
    "reference_class": "Large field-experiment programs and platform data partnerships (the 2020 Meta election study cost tens of millions)",
    "bottom_up": "Multi-year field experiments with platforms and communities, 20 programs x $50-200M, plus data access infrastructure",
-   "assumptions": "'Solved' means interventions shown in large trials to cut affective polarization durably by a meaningful amount, with an accepted causal account."
+   "assumptions": "'Solved' means interventions shown in large trials to cut affective polarization durably by a meaningful amount, with an accepted causal account.",
+   "span_years": 10,
+   "span_note": "Span not stated in the bottom-up estimate; assumed.",
+   "per_year_busd": 0.3,
+   "per_year_vs_current_spend": 2.31,
+   "years_at_current_spend": 23.1
   },
   "p_solve": {
    "by2035_current": 0.03,
@@ -13236,7 +14001,11 @@
    "high": 30,
    "reference_class": "Operation Warp Speed-style scale-up of a proven intervention; Title I is ~$18B/yr for context",
    "bottom_up": "R&D and trials $3-5B over 10 years + deployment infrastructure and teacher integration $5-20B",
-   "assumptions": "'Solved' means at least a 0.5-1 SD year-long gain in large RCTs across subjects at under $100/student/year; full two sigma may be unattainable."
+   "assumptions": "'Solved' means at least a 0.5-1 SD year-long gain in large RCTs across subjects at under $100/student/year; full two sigma may be unattainable.",
+   "span_years": 10,
+   "per_year_busd": 0.8,
+   "per_year_vs_current_spend": 0.5,
+   "years_at_current_spend": 5.0
   },
   "p_solve": {
    "by2035_current": 0.1,

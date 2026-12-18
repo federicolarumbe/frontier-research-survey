@@ -33,6 +33,9 @@ cost_pv={tr:amt/1000*sum(np.exp(-R*k) for k in range(1,11)) for tr,amt in tiers.
 out['tiers']={str(tr):{'dENPV_network':dE[tr].tolist(),'dENPV_own':dEstand[tr].tolist(),'dP2050':dP[tr].tolist(),'cost_pv_b':cost_pv[tr]} for tr in tiers}
 # AGI scenarios
 scen={'agi_lab2x':P(lab=800.),'agi_cust5x':P(cust=150.),'agi_full':P(lab=800.,cust=150.,auto=2.0),
+      'agi_transformative':P(lab=800.,cust=150.,auto=2.0,beta=0.40,sim=0.9),
+      'agi_insight_only':P(lab=800.,cust=150.,auto=2.0,beta=0.40),
+      'agi_ceilings_only':P(lab=800.,cust=150.,auto=2.0,sim=0.9),
       'lab_plus10':P(lab=410.),'cust_plus10':P(cust=40.),'conv_plus10_spread':None}
 for nm,p in scen.items():
     if p is None:

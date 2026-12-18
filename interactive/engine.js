@@ -9,7 +9,7 @@ function simulate(D0,s,Z,N){const P=D0.p,n=P.length,E=D0.e,{m,a}=traj(s);
  for(let i=0;i<n;i++){const p=P[i],ex=s.extra[i]||0,ratio=(p[4]+ex)/p[4];H[i]=p[3]*Math.min(Math.pow(ratio,0.6),5);cap[i]=p[6]*Math.sqrt(s.auto)*Math.min(Math.pow(ratio,0.3),3)}
  const D=new Float64Array(n),acc=new Float64Array(n),done=new Uint8Array(n),nw=[];
  for(let d=0;d<N;d++){for(let i=0;i<n;i++){const p=P[i];acc[i]=0;if(p[10]){done[i]=1;out[d*n+i]=2026}else{done[i]=0;D[i]=p[7]*Math.exp(p[8]*Z[d*n+i]);out[d*n+i]=2100}}
-  for(let y=0;y<NY;y++){nw.length=0;for(let i=0;i<n;i++){if(done[i])continue;const sp=Math.min(1+P[i][5]*a[y]*(m[y]-1),cap[i]);acc[i]+=H[i]*sp;if(acc[i]>=D[i]){done[i]=1;out[d*n+i]=Y0+y;nw.push(i)}}
+  for(let y=0;y<NY;y++){nw.length=0;for(let i=0;i<n;i++){if(done[i])continue;const sh=s.sim?s.sim*Math.sqrt(P[i][5])/(1+Math.exp(-(Y0+y-(s.simMid||2033))/2)):0;const sp=Math.min(1+P[i][5]*a[y]*(m[y]-1),cap[i]/(1-sh));acc[i]+=H[i]*sp;if(acc[i]>=D[i]){done[i]=1;out[d*n+i]=Y0+y;nw.push(i)}}
    for(const j of nw)for(const [k,w] of adj[j])D[k]*=(1-w)}}
  return out}
 function summarize(D0,T,N,r){const n=D0.p.length,res=[];const curve=new Float64Array(NY);let pv=0;

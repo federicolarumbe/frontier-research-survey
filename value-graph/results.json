@@ -1,0 +1,1193 @@
+{
+ "fields": {
+  "Agri & Bio": {
+   "us_rd_busd": 16.1,
+   "self_ref_share": 0.682
+  },
+  "Arts & Hum": {
+   "us_rd_busd": 0.0,
+   "self_ref_share": 0.57
+  },
+  "Biochem & Genetics": {
+   "us_rd_busd": 86.5,
+   "self_ref_share": 0.608
+  },
+  "Business": {
+   "us_rd_busd": 18.2,
+   "self_ref_share": 0.593
+  },
+  "Chem Eng": {
+   "us_rd_busd": 2.7,
+   "self_ref_share": 0.578
+  },
+  "Chemistry": {
+   "us_rd_busd": 12.8,
+   "self_ref_share": 0.666
+  },
+  "Computer Science": {
+   "us_rd_busd": 231.4,
+   "self_ref_share": 0.715
+  },
+  "Decision Sci": {
+   "us_rd_busd": 0.0,
+   "self_ref_share": 0.469
+  },
+  "Earth & Planetary": {
+   "us_rd_busd": 5.8,
+   "self_ref_share": 0.781
+  },
+  "Economics": {
+   "us_rd_busd": 19.1,
+   "self_ref_share": 0.618
+  },
+  "Energy": {
+   "us_rd_busd": 7.3,
+   "self_ref_share": 0.609
+  },
+  "Engineering": {
+   "us_rd_busd": 238.8,
+   "self_ref_share": 0.744
+  },
+  "Environmental": {
+   "us_rd_busd": 8.4,
+   "self_ref_share": 0.62
+  },
+  "Immunology": {
+   "us_rd_busd": 19.4,
+   "self_ref_share": 0.525
+  },
+  "Materials": {
+   "us_rd_busd": 23.2,
+   "self_ref_share": 0.632
+  },
+  "Mathematics": {
+   "us_rd_busd": 1.9,
+   "self_ref_share": 0.774
+  },
+  "Medicine": {
+   "us_rd_busd": 149.3,
+   "self_ref_share": 0.729
+  },
+  "Neuroscience": {
+   "us_rd_busd": 0.0,
+   "self_ref_share": 0.558
+  },
+  "Nursing": {
+   "us_rd_busd": 0.0,
+   "self_ref_share": 0.431
+  },
+  "Pharmacology": {
+   "us_rd_busd": 11.6,
+   "self_ref_share": 0.405
+  },
+  "Physics & Astro": {
+   "us_rd_busd": 24.1,
+   "self_ref_share": 0.771
+  },
+  "Psychology": {
+   "us_rd_busd": 3.9,
+   "self_ref_share": 0.59
+  },
+  "Social Sci": {
+   "us_rd_busd": 5.8,
+   "self_ref_share": 0.61
+  },
+  "Veterinary": {
+   "us_rd_busd": 0.0,
+   "self_ref_share": 0.492
+  },
+  "Dentistry": {
+   "us_rd_busd": 0.0,
+   "self_ref_share": 0.697
+  },
+  "Health Prof": {
+   "us_rd_busd": 0.0,
+   "self_ref_share": 0.447
+  }
+ },
+ "c_calibration": {
+  "events": {
+   "Fermat's Last Theorem (1995)": 3.08,
+   "Poincare conjecture (2003)": 5.37,
+   "Bounded prime gaps (2013)": 2.74,
+   "Green-Tao primes in AP (2004)": 2.54,
+   "Kadison-Singer (2013)": 4.34,
+   "Kepler conjecture (1998)": 1.58,
+   "Higgs boson discovery (2012)": 2.28,
+   "Gravitational waves detected (2016)": 4.65
+  },
+  "placebos": {
+   "Riemann hypothesis (placebo 2004)": 1.41,
+   "Riemann hypothesis (placebo 2013)": 1.3,
+   "Goldbach (placebo 2004)": 1.47,
+   "Hodge conjecture (placebo 2008)": 1.42,
+   "Navier-Stokes regularity (placebo 2010)": 2.13,
+   "Langlands (placebo 2005)": 1.72,
+   "Dark matter (placebo 2012)": 2.01,
+   "Cuprate superconductivity (placebo 2008)": 0.93
+  },
+  "c_p10_p50_p90": [
+   0.12,
+   1.1,
+   2.82
+  ]
+ },
+ "problems": {
+  "M01": {
+   "name": "Riemann Hypothesis (RH) and generalized RH for Dirichlet L-functions",
+   "old_usd_b": [
+    0.5,
+    3,
+    20
+   ],
+   "new_usd_b": [
+    0.12,
+    1.14,
+    5.06
+   ],
+   "inflow_central_usd_b_per_yr": 0.069,
+   "coverage_multiplier": 2.42,
+   "hop_shares": [
+    0.197,
+    0.364,
+    0.234,
+    0.121,
+    0.057,
+    0.026
+   ],
+   "origin_fields": {
+    "Computer Science": 0.355,
+    "Engineering": 0.257,
+    "Mathematics": 0.135,
+    "Medicine": 0.083,
+    "Physics & Astro": 0.063
+   },
+   "citing_fields": {
+    "Mathematics": 0.915,
+    "Physics & Astro": 0.051,
+    "Computer Science": 0.018,
+    "Arts & Hum": 0.004,
+    "Engineering": 0.003
+   },
+   "citing_links_per_yr": 3595,
+   "relative_to_M01": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "spread_p90_over_p10": {
+    "old": 40.0,
+    "new_absolute": 42.2,
+    "new_relative": 1.0
+   }
+  },
+  "M02": {
+   "name": "Navier\u2013Stokes existence and smoothness",
+   "old_usd_b": [
+    0.3,
+    2,
+    10
+   ],
+   "new_usd_b": [
+    0.06,
+    0.58,
+    2.51
+   ],
+   "inflow_central_usd_b_per_yr": 0.035,
+   "coverage_multiplier": 1.5,
+   "hop_shares": [
+    0.243,
+    0.35,
+    0.219,
+    0.112,
+    0.053,
+    0.024
+   ],
+   "origin_fields": {
+    "Engineering": 0.396,
+    "Computer Science": 0.276,
+    "Mathematics": 0.122,
+    "Medicine": 0.077,
+    "Physics & Astro": 0.03
+   },
+   "citing_fields": {
+    "Mathematics": 0.893,
+    "Engineering": 0.075,
+    "Computer Science": 0.008,
+    "Physics & Astro": 0.007,
+    "Materials": 0.005
+   },
+   "citing_links_per_yr": 1692,
+   "relative_to_M01": [
+    0.47,
+    0.5,
+    0.55
+   ],
+   "spread_p90_over_p10": {
+    "old": 33.3,
+    "new_absolute": 41.8,
+    "new_relative": 1.17
+   }
+  },
+  "M03": {
+   "name": "P vs NP",
+   "old_usd_b": [
+    5,
+    50,
+    5000
+   ],
+   "new_usd_b": [
+    0.04,
+    0.36,
+    1.28
+   ],
+   "inflow_central_usd_b_per_yr": 0.021,
+   "coverage_multiplier": 1.14,
+   "hop_shares": [
+    0.654,
+    0.224,
+    0.079,
+    0.029,
+    0.011,
+    0.004
+   ],
+   "origin_fields": {
+    "Computer Science": 0.91,
+    "Engineering": 0.053,
+    "Physics & Astro": 0.012,
+    "Medicine": 0.007,
+    "Biochem & Genetics": 0.004
+   },
+   "citing_fields": {
+    "Computer Science": 0.693,
+    "Mathematics": 0.127,
+    "Physics & Astro": 0.061,
+    "Engineering": 0.035,
+    "Arts & Hum": 0.02
+   },
+   "citing_links_per_yr": 243,
+   "relative_to_M01": [
+    0.2,
+    0.3,
+    0.46
+   ],
+   "spread_p90_over_p10": {
+    "old": 1000.0,
+    "new_absolute": 32.0,
+    "new_relative": 2.3
+   }
+  },
+  "M04": {
+   "name": "Yang\u2013Mills existence and mass gap",
+   "old_usd_b": [
+    0.2,
+    1,
+    10
+   ],
+   "new_usd_b": [
+    0.02,
+    0.21,
+    0.91
+   ],
+   "inflow_central_usd_b_per_yr": 0.013,
+   "coverage_multiplier": 1.25,
+   "hop_shares": [
+    0.224,
+    0.356,
+    0.225,
+    0.116,
+    0.055,
+    0.025
+   ],
+   "origin_fields": {
+    "Computer Science": 0.275,
+    "Engineering": 0.251,
+    "Physics & Astro": 0.18,
+    "Mathematics": 0.12,
+    "Medicine": 0.073
+   },
+   "citing_fields": {
+    "Mathematics": 0.771,
+    "Physics & Astro": 0.211,
+    "Computer Science": 0.007,
+    "Arts & Hum": 0.004,
+    "Engineering": 0.004
+   },
+   "citing_links_per_yr": 689,
+   "relative_to_M01": [
+    0.17,
+    0.18,
+    0.19
+   ],
+   "spread_p90_over_p10": {
+    "old": 50.0,
+    "new_absolute": 45.5,
+    "new_relative": 1.12
+   }
+  },
+  "M05": {
+   "name": "Hodge conjecture",
+   "old_usd_b": [
+    0.1,
+    1,
+    5
+   ],
+   "new_usd_b": [
+    0.01,
+    0.11,
+    0.49
+   ],
+   "inflow_central_usd_b_per_yr": 0.007,
+   "coverage_multiplier": 1.33,
+   "hop_shares": [
+    0.133,
+    0.384,
+    0.256,
+    0.134,
+    0.064,
+    0.029
+   ],
+   "origin_fields": {
+    "Computer Science": 0.304,
+    "Engineering": 0.28,
+    "Mathematics": 0.154,
+    "Medicine": 0.094,
+    "Physics & Astro": 0.053
+   },
+   "citing_fields": {
+    "Mathematics": 0.965,
+    "Physics & Astro": 0.028,
+    "Computer Science": 0.003,
+    "Arts & Hum": 0.003,
+    "Business": 0.0
+   },
+   "citing_links_per_yr": 375,
+   "relative_to_M01": [
+    0.09,
+    0.1,
+    0.1
+   ],
+   "spread_p90_over_p10": {
+    "old": 50.0,
+    "new_absolute": 49.0,
+    "new_relative": 1.11
+   }
+  },
+  "M06": {
+   "name": "Birch and Swinnerton-Dyer (BSD) conjecture",
+   "old_usd_b": [
+    0.1,
+    1,
+    5
+   ],
+   "new_usd_b": [
+    0.1,
+    1.0,
+    4.07
+   ],
+   "inflow_central_usd_b_per_yr": 0.059,
+   "coverage_multiplier": 2.03,
+   "hop_shares": [
+    0.315,
+    0.328,
+    0.194,
+    0.097,
+    0.045,
+    0.02
+   ],
+   "origin_fields": {
+    "Computer Science": 0.516,
+    "Engineering": 0.2,
+    "Mathematics": 0.102,
+    "Medicine": 0.063,
+    "Physics & Astro": 0.04
+   },
+   "citing_fields": {
+    "Mathematics": 0.886,
+    "Computer Science": 0.07,
+    "Physics & Astro": 0.034,
+    "Arts & Hum": 0.005,
+    "Engineering": 0.003
+   },
+   "citing_links_per_yr": 2407,
+   "relative_to_M01": [
+    0.77,
+    0.85,
+    0.96
+   ],
+   "spread_p90_over_p10": {
+    "old": 50.0,
+    "new_absolute": 40.7,
+    "new_relative": 1.25
+   }
+  },
+  "M07": {
+   "name": "Hilbert's 16th problem, second part",
+   "old_usd_b": [
+    0.05,
+    0.3,
+    2
+   ],
+   "new_usd_b": [
+    0.05,
+    0.46,
+    1.99
+   ],
+   "inflow_central_usd_b_per_yr": 0.028,
+   "coverage_multiplier": 1.84,
+   "hop_shares": [
+    0.251,
+    0.348,
+    0.216,
+    0.11,
+    0.052,
+    0.023
+   ],
+   "origin_fields": {
+    "Engineering": 0.362,
+    "Computer Science": 0.289,
+    "Mathematics": 0.118,
+    "Medicine": 0.075,
+    "Physics & Astro": 0.054
+   },
+   "citing_fields": {
+    "Mathematics": 0.859,
+    "Engineering": 0.061,
+    "Physics & Astro": 0.045,
+    "Computer Science": 0.012,
+    "Neuroscience": 0.004
+   },
+   "citing_links_per_yr": 1358,
+   "relative_to_M01": [
+    0.38,
+    0.4,
+    0.43
+   ],
+   "spread_p90_over_p10": {
+    "old": 40.0,
+    "new_absolute": 39.8,
+    "new_relative": 1.13
+   }
+  },
+  "M08": {
+   "name": "Langlands program",
+   "old_usd_b": [
+    0.5,
+    3,
+    20
+   ],
+   "new_usd_b": [
+    0.05,
+    0.45,
+    2.05
+   ],
+   "inflow_central_usd_b_per_yr": 0.028,
+   "coverage_multiplier": 1.54,
+   "hop_shares": [
+    0.146,
+    0.38,
+    0.252,
+    0.132,
+    0.063,
+    0.028
+   ],
+   "origin_fields": {
+    "Computer Science": 0.285,
+    "Engineering": 0.277,
+    "Mathematics": 0.149,
+    "Medicine": 0.091,
+    "Physics & Astro": 0.084
+   },
+   "citing_fields": {
+    "Mathematics": 0.923,
+    "Physics & Astro": 0.07,
+    "Arts & Hum": 0.002,
+    "Computer Science": 0.001,
+    "Engineering": 0.001
+   },
+   "citing_links_per_yr": 1579,
+   "relative_to_M01": [
+    0.38,
+    0.4,
+    0.42
+   ],
+   "spread_p90_over_p10": {
+    "old": 40.0,
+    "new_absolute": 41.0,
+    "new_relative": 1.11
+   }
+  },
+  "M09": {
+   "name": "Twin prime conjecture",
+   "old_usd_b": [
+    0.05,
+    0.3,
+    2
+   ],
+   "new_usd_b": [
+    0.01,
+    0.06,
+    0.24
+   ],
+   "inflow_central_usd_b_per_yr": 0.003,
+   "coverage_multiplier": 1.13,
+   "hop_shares": [
+    0.29,
+    0.336,
+    0.203,
+    0.103,
+    0.048,
+    0.021
+   ],
+   "origin_fields": {
+    "Computer Science": 0.485,
+    "Engineering": 0.218,
+    "Mathematics": 0.109,
+    "Medicine": 0.07,
+    "Physics & Astro": 0.028
+   },
+   "citing_fields": {
+    "Mathematics": 0.856,
+    "Computer Science": 0.055,
+    "Arts & Hum": 0.044,
+    "Social Sci": 0.015,
+    "Physics & Astro": 0.009
+   },
+   "citing_links_per_yr": 157,
+   "relative_to_M01": [
+    0.05,
+    0.05,
+    0.06
+   ],
+   "spread_p90_over_p10": {
+    "old": 40.0,
+    "new_absolute": 24.0,
+    "new_relative": 1.2
+   }
+  },
+  "M10": {
+   "name": "Goldbach conjecture (strong form)",
+   "old_usd_b": [
+    0.01,
+    0.1,
+    1
+   ],
+   "new_usd_b": [
+    0.01,
+    0.08,
+    0.32
+   ],
+   "inflow_central_usd_b_per_yr": 0.005,
+   "coverage_multiplier": 1.26,
+   "hop_shares": [
+    0.327,
+    0.324,
+    0.19,
+    0.095,
+    0.044,
+    0.02
+   ],
+   "origin_fields": {
+    "Computer Science": 0.526,
+    "Engineering": 0.204,
+    "Mathematics": 0.099,
+    "Medicine": 0.062,
+    "Physics & Astro": 0.026
+   },
+   "citing_fields": {
+    "Mathematics": 0.858,
+    "Computer Science": 0.074,
+    "Arts & Hum": 0.031,
+    "Physics & Astro": 0.01,
+    "Engineering": 0.009
+   },
+   "citing_links_per_yr": 187,
+   "relative_to_M01": [
+    0.06,
+    0.07,
+    0.08
+   ],
+   "spread_p90_over_p10": {
+    "old": 100.0,
+    "new_absolute": 32.0,
+    "new_relative": 1.33
+   }
+  },
+  "M11": {
+   "name": "abc conjecture",
+   "old_usd_b": [
+    0.1,
+    1,
+    5
+   ],
+   "new_usd_b": [
+    0.0,
+    0.01,
+    0.05
+   ],
+   "inflow_central_usd_b_per_yr": 0.001,
+   "coverage_multiplier": 1.0,
+   "hop_shares": [
+    0.266,
+    0.343,
+    0.211,
+    0.107,
+    0.05,
+    0.023
+   ],
+   "origin_fields": {
+    "Computer Science": 0.464,
+    "Engineering": 0.218,
+    "Mathematics": 0.116,
+    "Medicine": 0.071,
+    "Physics & Astro": 0.042
+   },
+   "citing_fields": {
+    "Mathematics": 0.91,
+    "Computer Science": 0.048,
+    "Physics & Astro": 0.03,
+    "Arts & Hum": 0.012,
+    "Business": 0.0
+   },
+   "citing_links_per_yr": 33,
+   "relative_to_M01": [
+    0.01,
+    0.01,
+    0.01
+   ],
+   "spread_p90_over_p10": {
+    "old": 50.0,
+    "new_absolute": 50000000.0,
+    "new_relative": 1.0
+   }
+  },
+  "M12": {
+   "name": "Optimal matrix multiplication (exponent \u03c9 = 2)",
+   "old_usd_b": [
+    0.1,
+    1,
+    10
+   ],
+   "new_usd_b": [
+    0.22,
+    2.06,
+    7.21
+   ],
+   "inflow_central_usd_b_per_yr": 0.118,
+   "coverage_multiplier": 1.08,
+   "hop_shares": [
+    0.651,
+    0.225,
+    0.08,
+    0.029,
+    0.011,
+    0.004
+   ],
+   "origin_fields": {
+    "Computer Science": 0.893,
+    "Engineering": 0.068,
+    "Physics & Astro": 0.01,
+    "Medicine": 0.007,
+    "Biochem & Genetics": 0.006
+   },
+   "citing_fields": {
+    "Computer Science": 0.683,
+    "Mathematics": 0.166,
+    "Engineering": 0.061,
+    "Physics & Astro": 0.049,
+    "Decision Sci": 0.009
+   },
+   "citing_links_per_yr": 1356,
+   "relative_to_M01": [
+    1.14,
+    1.71,
+    2.57
+   ],
+   "spread_p90_over_p10": {
+    "old": 100.0,
+    "new_absolute": 32.8,
+    "new_relative": 2.25
+   }
+  },
+  "M13": {
+   "name": "Unique Games Conjecture and hardness of approximation",
+   "old_usd_b": [
+    0.05,
+    0.5,
+    3
+   ],
+   "new_usd_b": [
+    0.12,
+    1.15,
+    4.04
+   ],
+   "inflow_central_usd_b_per_yr": 0.067,
+   "coverage_multiplier": 1.19,
+   "hop_shares": [
+    0.657,
+    0.223,
+    0.078,
+    0.028,
+    0.01,
+    0.004
+   ],
+   "origin_fields": {
+    "Computer Science": 0.913,
+    "Engineering": 0.048,
+    "Physics & Astro": 0.012,
+    "Biochem & Genetics": 0.007,
+    "Medicine": 0.006
+   },
+   "citing_fields": {
+    "Computer Science": 0.735,
+    "Mathematics": 0.105,
+    "Physics & Astro": 0.065,
+    "Engineering": 0.03,
+    "Decision Sci": 0.025
+   },
+   "citing_links_per_yr": 729,
+   "relative_to_M01": [
+    0.63,
+    0.96,
+    1.46
+   ],
+   "spread_p90_over_p10": {
+    "old": 60.0,
+    "new_absolute": 33.7,
+    "new_relative": 2.32
+   }
+  },
+  "P01": {
+   "name": "Quantum gravity (including the black hole information problem)",
+   "old_usd_b": [
+    5,
+    30,
+    500
+   ],
+   "new_usd_b": [
+    0.44,
+    4.1,
+    15.91
+   ],
+   "inflow_central_usd_b_per_yr": 0.239,
+   "coverage_multiplier": 2.38,
+   "hop_shares": [
+    0.477,
+    0.277,
+    0.139,
+    0.065,
+    0.029,
+    0.013
+   ],
+   "origin_fields": {
+    "Physics & Astro": 0.677,
+    "Engineering": 0.142,
+    "Computer Science": 0.101,
+    "Materials": 0.017,
+    "Mathematics": 0.013
+   },
+   "citing_fields": {
+    "Physics & Astro": 0.902,
+    "Mathematics": 0.076,
+    "Arts & Hum": 0.011,
+    "Social Sci": 0.003,
+    "Computer Science": 0.002
+   },
+   "citing_links_per_yr": 13394,
+   "relative_to_M01": [
+    2.54,
+    3.41,
+    5.0
+   ],
+   "spread_p90_over_p10": {
+    "old": 100.0,
+    "new_absolute": 36.2,
+    "new_relative": 1.97
+   }
+  },
+  "P02": {
+   "name": "Cosmological constant problem",
+   "old_usd_b": [
+    2,
+    10,
+    200
+   ],
+   "new_usd_b": [
+    0.08,
+    0.74,
+    2.83
+   ],
+   "inflow_central_usd_b_per_yr": 0.043,
+   "coverage_multiplier": 1.18,
+   "hop_shares": [
+    0.501,
+    0.27,
+    0.131,
+    0.06,
+    0.027,
+    0.012
+   ],
+   "origin_fields": {
+    "Physics & Astro": 0.731,
+    "Engineering": 0.134,
+    "Computer Science": 0.077,
+    "Materials": 0.018,
+    "Biochem & Genetics": 0.011
+   },
+   "citing_fields": {
+    "Physics & Astro": 0.979,
+    "Mathematics": 0.009,
+    "Arts & Hum": 0.006,
+    "Social Sci": 0.002,
+    "Earth & Planetary": 0.001
+   },
+   "citing_links_per_yr": 2414,
+   "relative_to_M01": [
+    0.44,
+    0.61,
+    0.93
+   ],
+   "spread_p90_over_p10": {
+    "old": 100.0,
+    "new_absolute": 35.4,
+    "new_relative": 2.11
+   }
+  },
+  "P03": {
+   "name": "Nature of dark matter",
+   "old_usd_b": [
+    5,
+    20,
+    200
+   ],
+   "new_usd_b": [
+    0.99,
+    9.15,
+    34.95
+   ],
+   "inflow_central_usd_b_per_yr": 0.531,
+   "coverage_multiplier": 3.87,
+   "hop_shares": [
+    0.507,
+    0.268,
+    0.129,
+    0.059,
+    0.026,
+    0.011
+   ],
+   "origin_fields": {
+    "Physics & Astro": 0.712,
+    "Engineering": 0.146,
+    "Computer Science": 0.076,
+    "Materials": 0.024,
+    "Biochem & Genetics": 0.011
+   },
+   "citing_fields": {
+    "Physics & Astro": 0.968,
+    "Materials": 0.012,
+    "Engineering": 0.007,
+    "Chemistry": 0.005,
+    "Arts & Hum": 0.002
+   },
+   "citing_links_per_yr": 29374,
+   "relative_to_M01": [
+    5.5,
+    7.57,
+    11.39
+   ],
+   "spread_p90_over_p10": {
+    "old": 40.0,
+    "new_absolute": 35.3,
+    "new_relative": 2.07
+   }
+  },
+  "P04": {
+   "name": "Nature of dark energy",
+   "old_usd_b": [
+    5,
+    20,
+    200
+   ],
+   "new_usd_b": [
+    0.44,
+    4.1,
+    15.62
+   ],
+   "inflow_central_usd_b_per_yr": 0.238,
+   "coverage_multiplier": 2.55,
+   "hop_shares": [
+    0.505,
+    0.268,
+    0.13,
+    0.059,
+    0.026,
+    0.011
+   ],
+   "origin_fields": {
+    "Physics & Astro": 0.725,
+    "Engineering": 0.136,
+    "Computer Science": 0.083,
+    "Materials": 0.018,
+    "Biochem & Genetics": 0.01
+   },
+   "citing_fields": {
+    "Physics & Astro": 0.983,
+    "Mathematics": 0.004,
+    "Engineering": 0.003,
+    "Earth & Planetary": 0.003,
+    "Arts & Hum": 0.002
+   },
+   "citing_links_per_yr": 13204,
+   "relative_to_M01": [
+    2.46,
+    3.4,
+    5.13
+   ],
+   "spread_p90_over_p10": {
+    "old": 40.0,
+    "new_absolute": 35.5,
+    "new_relative": 2.09
+   }
+  },
+  "P05": {
+   "name": "Quantum measurement problem",
+   "old_usd_b": [
+    1,
+    5,
+    100
+   ],
+   "new_usd_b": [
+    0.19,
+    1.74,
+    6.6
+   ],
+   "inflow_central_usd_b_per_yr": 0.1,
+   "coverage_multiplier": 1.89,
+   "hop_shares": [
+    0.521,
+    0.264,
+    0.124,
+    0.056,
+    0.025,
+    0.011
+   ],
+   "origin_fields": {
+    "Physics & Astro": 0.557,
+    "Engineering": 0.188,
+    "Computer Science": 0.173,
+    "Materials": 0.017,
+    "Medicine": 0.016
+   },
+   "citing_fields": {
+    "Physics & Astro": 0.744,
+    "Arts & Hum": 0.123,
+    "Engineering": 0.03,
+    "Social Sci": 0.02,
+    "Computer Science": 0.016
+   },
+   "citing_links_per_yr": 5617,
+   "relative_to_M01": [
+    1.08,
+    1.44,
+    2.06
+   ],
+   "spread_p90_over_p10": {
+    "old": 100.0,
+    "new_absolute": 34.7,
+    "new_relative": 1.91
+   }
+  },
+  "P06": {
+   "name": "Predictive theory of turbulence",
+   "old_usd_b": [
+    20,
+    80,
+    300
+   ],
+   "new_usd_b": [
+    3.08,
+    28.56,
+    102.71
+   ],
+   "inflow_central_usd_b_per_yr": 1.667,
+   "coverage_multiplier": 2.79,
+   "hop_shares": [
+    0.608,
+    0.239,
+    0.095,
+    0.038,
+    0.015,
+    0.006
+   ],
+   "origin_fields": {
+    "Engineering": 0.747,
+    "Physics & Astro": 0.091,
+    "Computer Science": 0.078,
+    "Earth & Planetary": 0.015,
+    "Medicine": 0.013
+   },
+   "citing_fields": {
+    "Engineering": 0.492,
+    "Physics & Astro": 0.217,
+    "Earth & Planetary": 0.099,
+    "Chem Eng": 0.05,
+    "Energy": 0.049
+   },
+   "citing_links_per_yr": 51004,
+   "relative_to_M01": [
+    16.52,
+    23.92,
+    35.51
+   ],
+   "spread_p90_over_p10": {
+    "old": 15.0,
+    "new_absolute": 33.3,
+    "new_relative": 2.15
+   }
+  },
+  "P07": {
+   "name": "Matter-antimatter asymmetry and neutrino masses",
+   "old_usd_b": [
+    5,
+    15,
+    100
+   ],
+   "new_usd_b": [
+    0.33,
+    3.06,
+    11.67
+   ],
+   "inflow_central_usd_b_per_yr": 0.178,
+   "coverage_multiplier": 3.04,
+   "hop_shares": [
+    0.506,
+    0.268,
+    0.129,
+    0.059,
+    0.026,
+    0.011
+   ],
+   "origin_fields": {
+    "Physics & Astro": 0.729,
+    "Engineering": 0.136,
+    "Computer Science": 0.079,
+    "Materials": 0.018,
+    "Biochem & Genetics": 0.01
+   },
+   "citing_fields": {
+    "Physics & Astro": 0.99,
+    "Engineering": 0.003,
+    "Computer Science": 0.001,
+    "Materials": 0.001,
+    "Chemistry": 0.001
+   },
+   "citing_links_per_yr": 9869,
+   "relative_to_M01": [
+    1.84,
+    2.54,
+    3.84
+   ],
+   "spread_p90_over_p10": {
+    "old": 20.0,
+    "new_absolute": 35.4,
+    "new_relative": 2.09
+   }
+  },
+  "P08": {
+   "name": "Physics beyond the Standard Model (hierarchy and strong CP problems)",
+   "old_usd_b": [
+    5,
+    30,
+    500
+   ],
+   "new_usd_b": [
+    0.53,
+    4.91,
+    18.82
+   ],
+   "inflow_central_usd_b_per_yr": 0.285,
+   "coverage_multiplier": 2.85,
+   "hop_shares": [
+    0.496,
+    0.271,
+    0.133,
+    0.061,
+    0.027,
+    0.012
+   ],
+   "origin_fields": {
+    "Physics & Astro": 0.702,
+    "Engineering": 0.147,
+    "Computer Science": 0.085,
+    "Materials": 0.019,
+    "Biochem & Genetics": 0.011
+   },
+   "citing_fields": {
+    "Physics & Astro": 0.956,
+    "Mathematics": 0.03,
+    "Engineering": 0.006,
+    "Materials": 0.003,
+    "Computer Science": 0.001
+   },
+   "citing_links_per_yr": 15690,
+   "relative_to_M01": [
+    2.98,
+    4.06,
+    6.05
+   ],
+   "spread_p90_over_p10": {
+    "old": 100.0,
+    "new_absolute": 35.5,
+    "new_relative": 2.03
+   }
+  },
+  "P09": {
+   "name": "Mechanism of high-temperature (cuprate) superconductivity",
+   "old_usd_b": [
+    5,
+    30,
+    200
+   ],
+   "new_usd_b": [
+    0.28,
+    2.58,
+    9.7
+   ],
+   "inflow_central_usd_b_per_yr": 0.149,
+   "coverage_multiplier": 2.28,
+   "hop_shares": [
+    0.515,
+    0.267,
+    0.126,
+    0.057,
+    0.025,
+    0.011
+   ],
+   "origin_fields": {
+    "Physics & Astro": 0.474,
+    "Engineering": 0.242,
+    "Materials": 0.156,
+    "Computer Science": 0.059,
+    "Chemistry": 0.018
+   },
+   "citing_fields": {
+    "Physics & Astro": 0.641,
+    "Materials": 0.276,
+    "Engineering": 0.043,
+    "Chemistry": 0.017,
+    "Earth & Planetary": 0.007
+   },
+   "citing_links_per_yr": 8171,
+   "relative_to_M01": [
+    1.61,
+    2.15,
+    3.04
+   ],
+   "spread_p90_over_p10": {
+    "old": 40.0,
+    "new_absolute": 34.6,
+    "new_relative": 1.89
+   }
+  }
+ }
+}

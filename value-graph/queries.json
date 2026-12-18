@@ -1,0 +1,112 @@
+{
+"M01": [
+"t",
+"\"Riemann hypothesis\" OR \"Riemann zeta\" OR \"zeta function\" OR \"zeros of L-functions\"",
+"26"
+],
+"M02": [
+"t",
+"\"Navier-Stokes\" AND (regularity OR \"blow-up\" OR \"global existence\" OR \"weak solutions\" OR \"smooth solutions\")",
+"26|31"
+],
+"M03": [
+"t",
+"\"P versus NP\" OR \"P vs NP\" OR \"P vs. NP\" OR \"P = NP\" OR \"circuit lower bound\" OR \"circuit lower bounds\" OR \"geometric complexity theory\"",
+"26|17"
+],
+"M04": [
+"t",
+"\"Yang-Mills\" OR \"mass gap\" OR \"constructive quantum field theory\"",
+"26"
+],
+"M05": [
+"t",
+"\"Hodge conjecture\" OR \"Hodge classes\" OR \"algebraic cycles\" OR \"Hodge cycles\"",
+"26"
+],
+"M06": [
+"t",
+"\"Birch and Swinnerton-Dyer\" OR \"Birch-Swinnerton-Dyer\" OR \"elliptic curves\"",
+"26"
+],
+"M07": [
+"ta",
+"\"Hilbert's 16th\" OR \"Hilbert's sixteenth\" OR (\"limit cycles\" AND (polynomial OR planar OR \"Abelian integrals\"))",
+"26"
+],
+"M08": [
+"t",
+"Langlands OR \"automorphic forms\" OR \"automorphic representations\"",
+"26|31"
+],
+"M09": [
+"t",
+"\"twin prime\" OR \"twin primes\" OR \"gaps between primes\" OR \"prime gaps\"",
+"26"
+],
+"M10": [
+"t",
+"Goldbach",
+"26"
+],
+"M11": [
+"t",
+"\"abc conjecture\" OR \"abc-conjecture\" OR \"Szpiro's conjecture\"",
+"26"
+],
+"M12": [
+"ta",
+"\"fast matrix multiplication\" OR \"exponent of matrix multiplication\" OR \"matrix multiplication exponent\" OR \"laser method\" OR \"rectangular matrix multiplication\" OR \"border rank\"",
+"26|17"
+],
+"M13": [
+"t",
+"\"unique games\" OR \"hardness of approximation\" OR inapproximability OR \"PCP theorem\" OR \"probabilistically checkable\"",
+"26|17"
+],
+"P01": [
+"t",
+"\"quantum gravity\" OR \"black hole information\" OR \"black hole entropy\" OR \"string theory\"",
+"31|26"
+],
+"P02": [
+"ta",
+"\"cosmological constant problem\" OR \"vacuum energy problem\" OR \"fine-tuning of the cosmological constant\" OR \"naturalness of the cosmological constant\"",
+"31"
+],
+"P03": [
+"t",
+"\"dark matter\"",
+"31"
+],
+"P04": [
+"t",
+"\"dark energy\" OR \"cosmic acceleration\" OR \"accelerating universe\"",
+"31"
+],
+"P05": [
+"ta",
+"\"measurement problem\" OR \"wave function collapse\" OR \"wavefunction collapse\" OR \"interpretation of quantum mechanics\" OR \"quantum foundations\" OR \"many-worlds\" OR \"pilot-wave\" OR \"spontaneous collapse\"",
+"31|12"
+],
+"P06": [
+"t",
+"turbulence OR turbulent",
+"31|22|19|21"
+],
+"P07": [
+"t",
+"\"baryon asymmetry\" OR leptogenesis OR \"neutrino mass\" OR \"neutrino masses\" OR \"neutrinoless double beta\" OR \"neutrino oscillation\"",
+"31"
+],
+"P08": [
+"t",
+"\"hierarchy problem\" OR \"strong CP\" OR \"beyond the Standard Model\" OR supersymmetry OR supersymmetric OR axion OR axions",
+"31"
+],
+"P09": [
+"t",
+"cuprate OR cuprates OR \"high-temperature superconductivity\" OR \"high-Tc\" OR \"high temperature superconductor\" OR \"high-temperature superconductors\"",
+"31|25"
+]
+}
