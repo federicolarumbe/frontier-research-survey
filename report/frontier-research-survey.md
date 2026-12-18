@@ -26,9 +26,9 @@ This first pass prices 74 major unsolved problems as worked on in the United Sta
 
 The levers are not equal in cost. The conventional line buys people and labs at today’s AI level, while the AI lines buy capability and adoption economy-wide, so per dollar the comparison favors conventional funding but caps out at the experiment ceiling.
 
-![Medicine and AI hold the large prizes; math and physics are cheap but small in value](figures/2-cost-vs-value.png)
+![Medicine and AI hold the largest prizes; math and physics cost little and pay off downstream](figures/2-cost-vs-value.png)
 
-*Chart: Medicine and AI hold the large prizes; math and physics are cheap but small in value (Research records for all 74 problems, central cases, Dec 2026 · values are lump sums at the solve year, undiscounted)*
+*Chart: Medicine and AI hold the largest prizes; math and physics cost little and pay off downstream (Research records for all 74 problems, central cases, Dec 2026 · values are lump sums at the solve year, undiscounted)*
 
 **How firm this is.** 69 of 74 spend figures are low confidence. Grant databases (NIH RePORTER and the RCDC tables) were blocked from the research environment, so per-problem spend is allocated from agency totals. Treat every modeled figure as a first estimate to be replaced by elicitation and grant classification in the next pass.
 
