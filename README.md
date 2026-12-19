@@ -33,9 +33,9 @@ python3 summary.py   # headline numbers -> summary.json
 python3 curves.py    # expected solved by year per scenario -> curves.json
 ```
 
-Scenarios in `run.py`: baseline (with pessimistic and optimistic returns to AI compute), frontier-lab investment ×2, research customers' AI spend ×5, AGI-accelerated (all three levers), +$10B a year on each lever to 2050, and Transformative AGI. Transformative AGI is AGI-accelerated plus optimistic returns to compute (beta 0.40) plus AI simulation that replaces part of the experiment-bound work: the share is 0.9 × √τ / (1 + e^-(t-2033)/2), where τ is the problem's automatability, so about half of experiments at τ = 0.5 are simulated by 2035. It lifts each experiment ceiling by 1 / (1 - share). Its settings are design choices, not estimates.
+Scenarios in `run.py`: baseline (with pessimistic and optimistic returns to AI compute), frontier-lab investment ×2, research customers' AI spend ×5, AI-accelerated science (all three levers), +$10B a year on each lever to 2050, and Transformative AI. Transformative AI is AI-accelerated science plus optimistic returns to compute (beta 0.40) plus AI simulation that replaces part of the experiment-bound work: the share is 0.9 × √τ / (1 + e^-(t-2033)/2), where τ is the problem's automatability, so about half of experiments at τ = 0.5 are simulated by 2035. It lifts each experiment ceiling by 1 / (1 - share). Its settings are design choices, not estimates.
 
-The baseline reproduces about 9.5 expected solutions by 2035 and 26.1 by 2050 among the 69 open problems. AGI-accelerated gives 11.4 and 29.4 (present value gained to 2050 about $5.5 trillion at 3%), and Transformative AGI gives 13.9 and 39.1 (about $21 trillion).
+The baseline reproduces about 9.5 expected solutions by 2035 and 26.1 by 2050 among the 69 open problems. AI-accelerated science gives 11.4 and 29.4 (present value gained to 2050 about $5.5 trillion at 3%), and Transformative AI gives 13.9 and 39.1 (about $21 trillion).
 
 ### How the model works
 
