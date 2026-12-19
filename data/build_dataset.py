@@ -32,8 +32,8 @@ ws = wb['Problems']
 hdr = [c.value for c in ws[1]]
 NEW = ['Cost span years', 'Cost per year $B (central)', 'Cost per year / current spend',
        'Years at current spend', 'Cost pricing',
-       'Model: chance by 2035, baseline', 'Model: chance by 2035, AGI-accelerated',
-       'Model: chance by 2050, transformative AGI', 'Model: chance by 2035, transformative AGI',
+       'Model: chance by 2035, baseline', 'Model: chance by 2035, AI-accelerated science',
+       'Model: chance by 2050, Transformative AI', 'Model: chance by 2035, Transformative AI',
        'Value relative to RH (citation model, central)', 'Value first pass central $B']
 for h in NEW:
     if h not in hdr:
@@ -58,11 +58,11 @@ for row in range(2, ws.max_row + 1):
         put('AI-lab compute high $M', r3(sp['ai_lab_compute'][1]))
     put('Spend method', sp.get('method'))
     put('Model: chance by 2050, baseline', r3(res['baseline']['p50'][i]))
-    put('Model: chance by 2050, AGI-accelerated', r3(res['agi_full']['p50'][i]))
+    put('Model: chance by 2050, AI-accelerated science', r3(res['agi_full']['p50'][i]))
     put('Model: chance by 2035, baseline', r3(res['baseline']['p35'][i]))
-    put('Model: chance by 2035, AGI-accelerated', r3(res['agi_full']['p35'][i]))
-    put('Model: chance by 2050, transformative AGI', r3(res['agi_transformative']['p50'][i]))
-    put('Model: chance by 2035, transformative AGI', r3(res['agi_transformative']['p35'][i]))
+    put('Model: chance by 2035, AI-accelerated science', r3(res['agi_full']['p35'][i]))
+    put('Model: chance by 2050, Transformative AI', r3(res['agi_transformative']['p50'][i]))
+    put('Model: chance by 2035, Transformative AI', r3(res['agi_transformative']['p35'][i]))
     put('Cost to solve low $B (modeled)', r3(c['low']))
     put('Cost to solve central $B (modeled)', r3(c['central']))
     put('Cost to solve high $B (modeled)', r3(c['high']))
@@ -120,11 +120,11 @@ SC = [('baseline', 'Baseline', 'Current spending and AI trends (beta 0.25)'),
       ('baseline_opt', 'Baseline, optimistic', 'beta 0.40'),
       ('agi_lab2x', 'Frontier-lab investment x2', 'lab 800'),
       ('agi_cust5x', 'Research customers AI spend x5', 'cust 150'),
-      ('agi_full', 'AGI-accelerated', 'lab 800, cust 150, lab automation x2'),
-      ('agi_transformative', 'Transformative AGI',
-       'AGI-accelerated + beta 0.40 + simulation replaces up to 90% of experiment-bound work (half by 2033, scaled by sqrt(tau))'),
-      ('agi_insight_only', 'Transformative, insight only', 'AGI-accelerated + beta 0.40'),
-      ('agi_ceilings_only', 'Transformative, ceilings only', 'AGI-accelerated + simulation share 0.9'),
+      ('agi_full', 'AI-accelerated science', 'lab 800, cust 150, lab automation x2'),
+      ('agi_transformative', 'Transformative AI',
+       'AI-accelerated science + beta 0.40 + simulation replaces up to 90% of experiment-bound work (half by 2033, scaled by sqrt(tau))'),
+      ('agi_insight_only', 'Transformative, insight only', 'AI-accelerated science + beta 0.40'),
+      ('agi_ceilings_only', 'Transformative, ceilings only', 'AI-accelerated science + simulation share 0.9'),
       ('lab_plus10', '+$10B/yr frontier labs', 'to 2050'),
       ('cust_plus10', '+$10B/yr research customers', 'to 2050'),
       ('conv_plus10_spread', '+$10B/yr conventional, spread', 'to 2050, by current spend share')]
@@ -139,7 +139,7 @@ ws.column_dimensions['B'].width = 60
 
 # ---- About ----
 ws = wb['About']
-ws['A1'] = 'US frontier research survey, first pass. Dataset as of December 18, 2026 (revision: cost spans, math repricing, citation values, transformative AGI).'
+ws['A1'] = 'US frontier research survey, first pass. Dataset as of December 18, 2026 (revision: cost spans, math repricing, citation values, Transformative AI scenario; Dec 19: scenarios renamed).'
 ws['A5'] = ('Caveat: NIH RePORTER and RCDC were blocked during research, so 69 of 74 spend figures are low confidence. '
             'Spend totals double count where problems share money. Math and physics values come from the citation value graph '
             '(OpenAlex); proof-bound math costs are AI compute plus human verification over a 3-year campaign.')

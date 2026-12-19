@@ -8,13 +8,13 @@ This is a first pass built from public sources by Claude (Anthropic) with Federi
 
 | Path | Contents |
 | --- | --- |
-| `report/frontier-research-survey.md` | The full report: executive summary, US landscape, 2026 AI results, cost and value ranking, AGI chapter, dependency graph, roadmap to 2050, 74 problem profiles, methods |
+| `report/frontier-research-survey.md` | The full report: executive summary, US landscape, 2026 AI results, cost and value ranking, AI chapter, dependency graph, roadmap to 2050, 74 problem profiles, methods |
 | `report/figures/` | The report's five charts and diagrams |
 | `data/problem-list-v1.md` | The 74 problems (IDs M, P, L, D, S, E, G, C) with bottleneck, admission tests and status |
 | `data/research/all-records.json` | One structured record per problem: status, US groups, spend, researchers, cost to solve, probability of solution, value, AI tractability, model parameters, dependencies, program design. This file is canonical; the per-cluster files are the original agent outputs |
-| `data/research/AGI_money.json` | Frontier-lab and research-customer AI spending used for the AGI scenarios |
+| `data/research/AGI_money.json` | Frontier-lab and research-customer AI spending used for the AI scenarios |
 | `data/research-brief.md` | The brief and JSON schema the research agents followed |
-| `data/frontier-survey-dataset.xlsx` | The dataset as a spreadsheet: problems, scenarios, US groups, dependencies, program returns, AGI money (rebuilt by `data/build_dataset.py`) |
+| `data/frontier-survey-dataset.xlsx` | The dataset as a spreadsheet: problems, scenarios, US groups, dependencies, program returns, AI money (rebuilt by `data/build_dataset.py`) |
 | `model/` | The solve-date model (Python, NumPy) with calibration and saved results |
 | `value-graph/` | Citation-based value model for the math and physics problems (OpenAlex field reference matrix, problem literatures, calibration on 8 solved problems against 8 unsolved controls), with raw pulls in `data/` |
 | `interactive/index.html` | The interactive model page (JavaScript port of the Python model; open in a browser) |
@@ -25,7 +25,7 @@ Requires Python 3 and NumPy.
 
 ```
 cd model
-python3 run.py       # baseline, beta range, tiers, AGI scenarios -> results.json
+python3 run.py       # baseline, beta range, tiers, AI scenarios -> results.json
 python3 tiers10.py   # 10-year program tiers and portfolios -> tiers10.json
 python3 calib2.py    # refit difficulty (scale.npy, sig.npy) to the records' P(2035), P(2050)
 python3 port10.py    # greedy 10-year portfolios at $50B, $100B, $200B, $1T -> port10.json
