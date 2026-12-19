@@ -143,5 +143,7 @@ ws['A1'] = 'US frontier research survey, first pass. Dataset as of December 18, 
 ws['A5'] = ('Caveat: NIH RePORTER and RCDC were blocked during research, so 69 of 74 spend figures are low confidence. '
             'Spend totals double count where problems share money. Math and physics values come from the citation value graph '
             '(OpenAlex); proof-bound math costs are AI compute plus human verification over a 3-year campaign.')
+ws['A6'] = ('Report: https://github.com/federicolarumbe/frontier-research-survey/blob/main/report/frontier-research-survey.md  '
+            'Interactive model: https://larumbedynamics.com/frontier/')
 wb.save(XLSX)
 print('saved', XLSX)

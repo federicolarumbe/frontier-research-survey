@@ -9,7 +9,8 @@ This is a first pass built from public sources by Claude (Anthropic) with Federi
 | Path | Contents |
 | --- | --- |
 | `report/frontier-research-survey.md` | The full report: executive summary, US landscape, 2026 AI results, cost and value ranking, AI chapter, dependency graph, roadmap to 2050, 74 problem profiles, methods |
-| `report/figures/` | The report's five charts and diagrams |
+| `report/citation-value.md` | Companion note: citation-based value of the math and physics problems |
+| `report/figures/` | The report's charts and diagrams |
 | `data/problem-list-v1.md` | The 74 problems (IDs M, P, L, D, S, E, G, C) with bottleneck, admission tests and status |
 | `data/research/all-records.json` | One structured record per problem: status, US groups, spend, researchers, cost to solve, probability of solution, value, AI tractability, model parameters, dependencies, program design. This file is canonical; the per-cluster files are the original agent outputs |
 | `data/research/AGI_money.json` | Frontier-lab and research-customer AI spending used for the AI scenarios |
@@ -17,7 +18,7 @@ This is a first pass built from public sources by Claude (Anthropic) with Federi
 | `data/frontier-survey-dataset.xlsx` | The dataset as a spreadsheet: problems, scenarios, US groups, dependencies, program returns, AI money (rebuilt by `data/build_dataset.py`) |
 | `model/` | The solve-date model (Python, NumPy) with calibration and saved results |
 | `value-graph/` | Citation-based value model for the math and physics problems (OpenAlex field reference matrix, problem literatures, calibration on 8 solved problems against 8 unsolved controls), with raw pulls in `data/` |
-| `interactive/index.html` | The interactive model page (JavaScript port of the Python model; open in a browser) |
+| `interactive/index.html` | The interactive model page (JavaScript port of the Python model; open in a browser, or use the live copy at https://larumbedynamics.com/frontier/) |
 
 ## Running the model
 
