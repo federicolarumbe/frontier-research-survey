@@ -138,6 +138,12 @@ All figures modeled: Tier 3 budget spent over 2027–2036, value counted to 2050
 
 **Where dollars do not show the value.** Mathematics and physics values now come from a citation dependency graph (the companion doc [Citation-based value of math and physics problems](https://github.com/federicolarumbe/frontier-research-survey/blob/main/report/citation-value.md)): research value in every field, anchored on US research and development (R&D) spending, flows back through citations to the literature it builds on, discounted at each link, and a solution’s boost to its literature is calibrated on 8 solved problems against 8 unsolved controls. Their summed median value falls from $304 billion to $67 billion. Turbulence ($29 billion) and dark matter ($9 billion) lead; P vs NP falls from $50 billion to $0.4 billion because its small literature is cited almost only by computer science. Rankings among them are firm (each value relative to the Riemann Hypothesis varies 1.1 to 2.3 times); absolute levels still span about 40 times. The graph counts value that flows through research only: it leaves out knowing the answer for its own sake and transformative tails with no citation history, such as a practical P = NP algorithm.
 
+![Turbulence beats the Riemann Hypothesis 24 to 1; only one math problem is worth more](figures/3b-citation-value.png)
+
+*Chart: Turbulence beats the Riemann Hypothesis 24 to 1; only one math problem is worth more (Citation value graph (OpenAlex citations, 26 research fields; value anchored on US R&D, passed upstream through references) · 4,000 Monte Carlo draws · each problem's value divided by the Riemann Hypothesis's in the same draw · details in the companion note)*
+
+The method in one line: each field’s research value flows back through the papers it cites, so a problem is worth what its literature feeds into the rest of science. By that measure turbulence wins because about three quarters of its value flows in from engineering, while most pure math is cited mainly by other math.
+
 **Not yet run.** The 7% federal rate, the 2% low-rate lens and the private-investor lens on capturable revenue, and a sensitivity table over P, V and r. The interactive model will let the reader set r.
 
 ## The AI chapter: investment in, solve dates out
