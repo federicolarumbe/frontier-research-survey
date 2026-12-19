@@ -1,6 +1,6 @@
 # US frontier research survey: first pass
 
-Dec 16, 2026 · Federico Larumbe
+Dec 18, 2026 · Federico Larumbe
 
 ## Executive summary
 
