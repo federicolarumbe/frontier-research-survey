@@ -24,6 +24,15 @@ This first pass prices 74 major unsolved problems as worked on in the United Sta
 
 *Chart: Transformative AI adds 13 solutions by 2050; the other levers add 1 to 4 (Survey model, 3,000 draws per scenario · baseline: $400B/yr lab compute, $30B/yr research AI spend · added cost, total 2027–2050: lab ×2 about $6.8T, research AI ×5 about $2.0T, AI-accelerated science about $8.8T plus automation, conventional about $170B · Transformative AI = AI-accelerated science money plus simulation replacing about half of experiments by 2035 and a 0.40 return on compute (assumed capability, not bought))*
 
+**The scenarios in the chart.** Each one adds money every year from 2027 to 2050 on top of the baseline. Full results are in the AI chapter (Results table).
+
+- **Baseline:** current funding, with frontier labs spending about $400 billion a year on compute and research groups about $30 billion a year on AI.
+- **Lab compute ×2:** frontier-lab investment doubled, to about $800 billion a year.
+- **Research AI spend ×5:** universities, companies and institutes that do the research spend five times more on AI, about $150 billion a year.
+- **AI-accelerated science:** both of those at once, plus twice as much lab automation.
+- **Transformative AI:** AI-accelerated science, plus AI simulation that replaces about half of experiments by 2035 and an optimistic return on compute. The extra is an assumption about what AI can do, not extra money.
+- **Conventional +$10B a year:** $10 billion a year more for human researchers and labs, at today’s AI level, spread across all the open problems.
+
 The levers are not equal in cost. The conventional line buys people and labs at today’s AI level, while the AI lines buy capability and adoption economy-wide, so per dollar the comparison favors conventional funding but caps out at the experiment ceiling.
 
 ![Medicine and AI hold the largest prizes; math and physics cost little and pay off downstream](figures/2-cost-vs-value.png)
