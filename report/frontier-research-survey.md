@@ -80,6 +80,30 @@ Totals double count where problems share money, and the spend figures are low co
 
 **Private money moved in where the government stepped back.** Fusion companies raised a record $4.5 billion worldwide in the year to mid-2026 (Commonwealth Fusion Systems about $3.9 billion in total, Helion $3.2 billion), against about $1 billion a year of federal fusion science. Isomorphic Labs raised about $7.1 billion in 2026. Carbon removal buyers in the Frontier coalition have committed $1.8 billion. Aging research gained ARPA-H’s $144 million PROSPR program and NewLimit’s $435 million round.
 
+### Who does the work
+
+The 70% corporate share hides three different systems. Each cluster is run mainly by one kind of funder, and that funder decides how exposed its problems are to a budget cut, a market turn or a lab’s priorities.
+
+| Cluster | Federal | Companies | Philanthropy | Frontier-lab compute | Spend per researcher a year |
+| --- | --- | --- | --- | --- | --- |
+| Medicine | 21% | 74% | 4% | 1% | $490k |
+| Computing and AI | 7% | 79% | 1% | 13% | $1.2M |
+| Life sciences | 31% | 61% | 5% | 2% | $530k |
+| Energy and materials | 27% | 70% | 1% | 2% | $470k |
+| Earth, climate and space | 34% | 61% | 3% | 2% | $490k |
+| Mind and society | 47% | 23% | 26% | 3% | $150k |
+| Physics and cosmology | 85% | 9% | 5% | 2% | $150k |
+| Mathematics and theory | 8% | 1% | 3% | 88% | $440k |
+| All 74 | 22% | 70% | 4% | 5% | $530k |
+
+- **Company-led (five clusters, 45 problems).** Medicine, computing, life sciences, energy and Earth science get 61–79% of their money from companies. Progress there follows products: drug pipelines, AI products, batteries, carbon removal contracts. 23 problems get more than 80% from companies or frontier labs, including metastatic and pancreatic cancer, drug design, robotics, alignment and grid storage.
+- **Government-led (physics, and mind and society).** Physics gets 85% of its money from federal agencies, and 9 problems depend on federal money for more than 70%: dark matter, dark energy, neutrinos, physics beyond the Standard Model, climate sensitivity, ice sheets, earthquake prediction, life beyond Earth and the origin of life. These are the problems hit by the 2025–26 cuts listed above, and no company funds them at scale.
+- **Philanthropy matters in a few places.** It supplies a quarter or more of the money for 8 problems, led by the quantum measurement problem (64%, mostly Templeton and the Foundational Questions Institute, FQxI), political polarization (56%), the replication crisis, whole-cell simulation, consciousness and quantum gravity. A single foundation changing course would move these fields.
+- **Frontier labs now fund mathematics.** 88% of the money aimed at the 13 math problems is AI-lab compute. The five claimed proofs of 2026 came from AI labs (four from OpenAI, one from Anthropic’s Claude with a mathematician), not from university departments.
+- **The money per person differs 8 times.** Computing and AI spends about $1.2 million a year per researcher, mostly on compute; physics and the social sciences spend about $150,000. The low-spend fields have people but little money for instruments, compute and data per person.
+
+**The same institutions recur.** Of 402 named US groups in the research records, 95 are federal programs, 90 universities, 75 nonprofit institutes, 70 companies or AI labs, 36 startups and 35 national laboratories. A few appear everywhere: NSF in 40 of the 74 problems, Stanford in 28, NIH and DOE in 25 each, MIT in 22, Harvard and the Broad Institute in 21, and Google or DeepMind and OpenAI in 20 each. Google and DeepMind appear in all eight clusters, like Stanford; OpenAI appears in six and Anthropic in five. Counts come from the groups each research record names and from text matching, so they show reach, not size.
+
 ## The 2026 AI results as calibration cases
 
 In 2026 AI systems produced machine-checked proofs of problems that had resisted thousands of researcher-years, for compute bills in the millions of dollars. The one campaign with disclosed costs, Navier–Stokes, cost about 1% of the human effort spent on the problem since 1934. Acceptance lags far behind: no claimed proof below has a refereed paper, and the audits that check whether each Lean statement says what the problem says are still open.
