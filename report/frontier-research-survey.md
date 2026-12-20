@@ -268,11 +268,22 @@ Weights are first-pass judgments by the research agents; expert scoring of each 
 
 ## Roadmap to 2050 and the world after
 
-Fund the hubs and the cheap, checkable wins first, build automated labs in the 2030s, and expect solutions to cluster in the 2040s. Under the AI-accelerated science scenario about 11 of the 69 open problems are expected to be solved by 2035 and 29 by 2050, against 9.5 and 26 at baseline.
+The roadmap rests on six ideas. The cluster-by-cluster detail follows the diagram.
+
+1. **Checkable problems first, experimental problems later.** Problems whose answers a machine can verify, such as proofs, code and protein designs, move first and cost least. The years 2027 to 2030 are for locking those in and auditing them. Problems that need the physical world wait on experiments and trials, which money cannot hurry past a point.
+2. **Fund the hubs.** Four problems unlock many others: AI drug and protein design, the immune system’s code, reliable automated science, and materials design from first principles. Progress on them makes everything downstream easier, so they come before the problems they feed.
+3. **The bottleneck is experiments, not intelligence.** This is why more AI money moves the count only a little. Doubling lab compute, spending five times more on research AI and doubling lab automation together add about 3 solutions by 2050 (26 to 29), no more than \$10 billion a year of conventional funding, which costs about a fiftieth as much. The big gain, to 39, comes only if AI simulation becomes trusted enough to replace about half of experiments. So the goal for the 2030s is to make experiments faster and fewer: automated labs, and simulations validated well enough to stand in for them.
+4. **One gate per area.** Each cluster has one visible milestone in the 2030s that shows whether its path works (see the diagram). Passing it is the signal to scale up. Missing it is the signal to move the money to the next-best route, not to keep funding the same plan.
+5. **Protect what markets will not fund.** Company money follows products, so physics, Earth science and the social sciences depend on federal and foundation budgets, and those are shrinking. A roadmap that leaves them to the market loses them.
+6. **Alignment sets the pace for the rest.** The AI-driven part of these timelines holds only if alignment keeps up. If it does not, pauses or incidents take away the AI share of the gains.
+
+If the plan works, solutions cluster in the 2040s: about 11 of the 69 open problems by 2035 and 29 by 2050 under AI-accelerated science, and up to 39 by 2050 if simulation replaces experiments, against 9.5 and 26 at baseline.
 
 ![Each cluster has one gate to pass in the 2030s before the 2040s payoffs](figures/5-roadmap.png)
 
 *Diagram: Each cluster has one gate to pass in the 2030s before the 2040s payoffs (Roadmap to 2050 · 8 clusters, 3 phases, one gate each (blue diamonds) · from the table below · DUNE: Deep Underground Neutrino Experiment; CMB: cosmic microwave background; SBE: NSF's Social, Behavioral and Economic Sciences directorate; SPARC: Commonwealth Fusion Systems' compact fusion test reactor)*
+
+**Cluster by cluster.** The first programs to fund, the gate to pass and the likely outcomes for each area.
 
 | Cluster | 2027–2030: fund first | 2030–2040: build, and the gate to pass | 2040–2050: likely outcomes (chance by 2050, baseline to AI-accelerated science) |
 | --- | --- | --- | --- |
@@ -285,13 +296,18 @@ Fund the hubs and the cheap, checkable wins first, build automated labs in the 2
 | Energy and materials | Materials by design bundle; SPARC and private fusion milestones | Gate: a fusion pilot plant sends net electricity to the grid | Fault-tolerant quantum computing 85% to 90%; fusion 45% to 55% |
 | AI itself | Alignment and interpretability at Tier 3; verified software | Gate: an end-to-end audit of a frontier model for specified dangerous behaviors | Automated science 75% to 79%; alignment 35% to 38% |
 
-**The world with the problems solved.** First-pass sketches, to be quantified with 2026 baselines in the next pass:
+**The world with these problems solved.**
 
-- **Health.** If aging biology, Alzheimer’s and the immune code fall, healthy life expectancy rises by years rather than months; the aging record values one added year of US life expectancy at about \$38 trillion.
-- **Energy and compute.** Fusion, storage and room-temperature superconductors would lower the cost of electricity and so of every compute-bound problem, an effect the current model does not yet capture.
-- **Knowledge.** The 2026 proofs already change number theory and fluid dynamics textbooks, if accepted; the open question is whether humans can understand proofs that run to 17 million lines of Lean.
+- **Health.** If aging biology, Alzheimer’s and the immune code fall, healthy life expectancy rises by years rather than months. One added year of US life expectancy is worth about \$38 trillion.
+- **Energy and compute.** Fusion, storage and better superconductors would make electricity cheaper, and with it every compute-bound problem. That feedback loop is not yet in the model.
+- **Knowledge.** Machines produce the proofs; people choose the questions and check that the statements are the right ones.
 
-**Risks.** Concentration of compute and credit in a few labs (the Navier–Stokes priority dispute is the first example); dual-use results in biology and cryptography; proofs that no human understands; and the gap between a solved problem and a deployed benefit, which in medicine adds a decade of trials.
+**Risks, and the answer to each.**
+
+- **Concentration.** Compute and credit pile up in a few labs. The answer is open verification and public compute for academic groups.
+- **Dual use.** Results in biology and cryptography can be misused. The answer is to build screening into the hubs from the start.
+- **Proofs no one understands.** The answer is to fund human audits and exposition alongside the proofs.
+- **Solved is not deployed.** In medicine, trials add about a decade after the science. The answer is to treat trial capacity as part of the roadmap, not an afterthought.
 
 ## Profiles: Mathematics and theoretical computer science
 
