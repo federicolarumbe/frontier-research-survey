@@ -245,7 +245,7 @@ The hubs are in biology and in AI-for-science, not in energy as the brief expect
 | L03 Kinome and signaling networks | 1.05 | Metastasis (0.30); pancreatic cancer (0.25); autoimmunity, whole-cell simulation (0.20 each) |
 | L04 Chemical reaction network theory | 1.00 | Kinome (0.35); whole-cell simulation, synthetic life (0.20 each); abiogenesis (0.15) |
 
-![Drug design](figures/4-dependency-hubs.png)
+![Drug design (D11) carries the most downstream weight of the six hubs](figures/4-dependency-hubs.png)
 
 *Chart: Drug design (D11) carries the most downstream weight of the six hubs (Dependency links from the research records · 6 hubs, their strongest 26 links to 18 problems · totals include weaker links not drawn)*
 
