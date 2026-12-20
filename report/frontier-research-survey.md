@@ -209,7 +209,7 @@ The model runs 3,000 random draws a year from 2027 to 2050, with all 241 depende
 | Baseline, optimistic return on compute (β 0.40) | 10.8 | 28.7 | none | none |
 | Frontier-lab investment doubled, every year to 2050 | 10.1 | 27.0 | $1.8 trillion | $6.8 trillion |
 | Research customers’ AI spend ×5, every year to 2050 | 10.5 | 26.6 | $1.4 trillion | $2.0 trillion |
-| AI-accelerated science: both, plus lab automation doubled | 11.4 | 29.4 | $5.5 trillion | $8.8 trillion plus automation |
+| AI-accelerated science: lab compute ×2, research AI spend ×5 and lab automation ×2, together | 11.4 | 29.4 | $5.5 trillion | $8.8 trillion plus automation |
 | Transformative AI: AI-accelerated science, plus simulation replacing about half of experiments by 2035 and an optimistic return on compute (β 0.40) | 13.9 | 39.1 | $21.2 trillion | $8.8 trillion plus automation; the rest is assumed AI capability, not bought |
 | Conventional funding +$10 billion a year to 2050, spread evenly | 11.7 | 29.8 | $1.45 trillion | $0.17 trillion |
 | Conventional funding +$10 billion a year for 10 years, spread evenly | 11.7 | 27.2 | $0.52 trillion | $0.085 trillion |
