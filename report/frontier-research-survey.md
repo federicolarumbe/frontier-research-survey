@@ -277,6 +277,10 @@ The roadmap rests on six ideas. The cluster-by-cluster detail follows the diagra
 5. **Protect what markets will not fund.** Company money follows products, so physics, Earth science and the social sciences depend on federal and foundation budgets, and those are shrinking. A roadmap that leaves them to the market loses them.
 6. **Alignment sets the pace for the rest.** The AI-driven part of these timelines holds only if alignment keeps up. If it does not, pauses or incidents take away the AI share of the gains.
 
+![Verify first, unlock the hubs, then lift the experiment ceiling](figures/4b-roadmap-ideas.png)
+
+*Diagram: Verify first, unlock the hubs, then lift the experiment ceiling (The six roadmap ideas above · solved counts from the Results table (baseline 26.1, AI-accelerated science 29.4, Transformative AI 39.1 by 2050))*
+
 If the plan works, solutions cluster in the 2040s: about 11 of the 69 open problems by 2035 and 29 by 2050 under AI-accelerated science, and up to 39 by 2050 if simulation replaces experiments, against 9.5 and 26 at baseline.
 
 ![Each cluster has one gate to pass in the 2030s before the 2040s payoffs](figures/5-roadmap.png)
@@ -285,16 +289,16 @@ If the plan works, solutions cluster in the 2040s: about 11 of the 69 open probl
 
 **Cluster by cluster.** The first programs to fund, the gate to pass and the likely outcomes for each area.
 
-| Cluster | 2027–2030: fund first | 2030–2040: build, and the gate to pass | 2040–2050: likely outcomes (chance by 2050, baseline to AI-accelerated science) |
+| Cluster | 2027–2030: fund first | 2030–2040: build, and the gate to pass | 2040–2050: likely outcomes (chance by 2050, baseline—AI-accelerated science) |
 | --- | --- | --- | --- |
-| Mathematics and theory | Human audits of the 2026 Lean statements; prizes and FROs for P vs NP, Hodge, BSD | Gate: the five 2026 claims accepted or refuted in refereed venues | Yang–Mills mass gap 61% to 64%; P vs NP 25% to 28% |
-| Physics and cosmology | Keep DUNE on schedule; restore a CMB and a dark matter detector line | Gate: DUNE far detector taking data | Cuprate mechanism 45% to 48%; dark matter 30% to 34%; quantum gravity about 11% |
-| Life sciences | Network medicine pilot (CRN theory and kinome); whole-cell models beyond the minimal cell | Gate: a predictive model of a human cell line’s signaling validated in closed-loop experiments | Whole-cell simulation 46% to 51%; kinome 40% to 45%; abiogenesis 20% to 24% |
-| Medicine | Immune engineering bundle; aging biomarkers; pandemic surveillance rebuilt | Gate: a network drug works across three cancer types in a Phase II trial | Universal vaccines 49% to 56%; Alzheimer’s 44% to 52%; metastasis 15% to 18% |
-| Mind and society | Replication infrastructure; keep SBE-funded data series alive | Gate: social interventions that replicate at scale with pre-registered effect sizes | Replication crisis 31% to 36%; education at scale 36% to 42% |
-| Earth, climate and space | AI weather and climate emulators; ice-sheet observation | Gate: subseasonal forecasts with useful skill at 3–4 weeks | Subseasonal prediction 66% to 69%; carbon removal at a gigaton 20% to 28% |
-| Energy and materials | Materials by design bundle; SPARC and private fusion milestones | Gate: a fusion pilot plant sends net electricity to the grid | Fault-tolerant quantum computing 85% to 90%; fusion 45% to 55% |
-| AI itself | Alignment and interpretability at Tier 3; verified software | Gate: an end-to-end audit of a frontier model for specified dangerous behaviors | Automated science 75% to 79%; alignment 35% to 38% |
+| Mathematics and theory | Human audits of the 2026 Lean statements; prizes and FROs for P vs NP, Hodge, BSD | Gate: the five 2026 claims accepted or refuted in refereed venues | Yang–Mills mass gap 61%—64%; P vs NP 25%—28% |
+| Physics and cosmology | Keep DUNE on schedule; restore a CMB and a dark matter detector line | Gate: DUNE far detector taking data | Cuprate mechanism 45%—48%; dark matter 30%—34%; quantum gravity about 11% |
+| Life sciences | Network medicine pilot (CRN theory and kinome); whole-cell models beyond the minimal cell | Gate: a predictive model of a human cell line’s signaling validated in closed-loop experiments | Whole-cell simulation 46%—51%; kinome 40%—45%; abiogenesis 20%—24% |
+| Medicine | Immune engineering bundle; aging biomarkers; pandemic surveillance rebuilt | Gate: a network drug works across three cancer types in a Phase II trial | Universal vaccines 49%—56%; Alzheimer’s 44%—52%; metastasis 15%—18% |
+| Mind and society | Replication infrastructure; keep SBE-funded data series alive | Gate: social interventions that replicate at scale with pre-registered effect sizes | Replication crisis 31%—36%; education at scale 36%—42% |
+| Earth, climate and space | AI weather and climate emulators; ice-sheet observation | Gate: subseasonal forecasts with useful skill at 3–4 weeks | Subseasonal prediction 66%—69%; carbon removal at a gigaton 20%—28% |
+| Energy and materials | Materials by design bundle; SPARC and private fusion milestones | Gate: a fusion pilot plant sends net electricity to the grid | Fault-tolerant quantum computing 85%—90%; fusion 45%—55% |
+| AI itself | Alignment and interpretability at Tier 3; verified software | Gate: an end-to-end audit of a frontier model for specified dangerous behaviors | Automated science 75%—79%; alignment 35%—38% |
 
 **The world with these problems solved.**
 
