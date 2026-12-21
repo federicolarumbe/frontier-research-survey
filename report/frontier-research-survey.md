@@ -24,10 +24,6 @@ This first pass prices 74 major unsolved problems as worked on in the United Sta
 
 *Chart: Transformative AI adds 13 solutions by 2050; the other levers add 1 to 4 (Survey model, 3,000 draws per scenario · baseline: \$400B/yr lab compute, \$30B/yr research AI spend · added cost, total 2027–2050: lab ×2 about \$6.8T, research AI ×5 about \$2.0T, AI-accelerated science about \$8.8T plus automation, conventional about \$170B · Transformative AI = AI-accelerated science money plus simulation replacing about half of experiments by 2035 and a 0.40 return on compute (assumed capability, not bought))*
 
-Expected number of the 69 open problems solved, cumulative, 2027–2050. Each lever runs every year to 2050.\
-Grey band: the baseline under pessimistic and optimistic returns to AI compute.\
-AI-accelerated science = lab compute ×2 + research AI spend ×5 + lab automation ×2, all at once.
-
 **The scenarios in the chart.** Each one adds money every year from 2027 to 2050 on top of the baseline. Full results are in the AI chapter (Results table).
 
 - **Baseline:** current funding, with frontier labs spending about \$400 billion a year on compute and research groups about \$30 billion a year on AI.
@@ -43,7 +39,7 @@ The levers are not equal in cost. The conventional line buys people and labs at 
 
 *Chart: Medicine and AI hold the largest prizes; math and physics cost little and pay off downstream (Research records for all 74 problems, central cases, Dec 2026 · values are lump sums at the solve year, undiscounted)*
 
-**sHow firm this is.** 69 of 74 spend figures are low confidence. Grant databases (NIH RePORTER and the RCDC tables) were blocked from the research environment, so per-problem spend is allocated from agency totals. Treat every modeled figure as a first estimate to be replaced by elicitation and grant classification in the next pass.
+**How firm this is.** 69 of 74 spend figures are low confidence. Grant databases (NIH RePORTER and the RCDC tables) were blocked from the research environment, so per-problem spend is allocated from agency totals. Treat every modeled figure as a first estimate to be replaced by elicitation and grant classification in the next pass.
 
 ## How to read this report
 
@@ -75,11 +71,6 @@ About \$107–256 billion a year of US spending touches these 74 problems, again
 ![Solving each cluster takes 0.4 to 1.8 times its current yearly spending, sustained over its span](figures/3-years-of-spending.png)
 
 *Chart: Solving each cluster takes 0.4 to 1.8 times its current yearly spending, sustained over its span (Computed from the table above: each problem’s central cost to solve divided by its stated span, summed by cluster, divided by annual US spend (low, mid and high estimates). Spans run 5 to 30 years; math is priced as AI compute plus human verification over a 3-year campaign.)*
-
-Cost to solve spread over each problem’s stated span, summed by cluster, as a multiple of today’s US spending (log scale).\
-Dot: mid spend estimate. Line: high to low spend estimate. Math is AI compute plus verification over a 3-year campaign.\
-Span\
-= today’s spending
 
 The chart restates each cost to solve as spending per year over the span its estimate assumes, compared with what the field spends today. It is a budget, not a forecast of when each cluster is solved. A value near 1× means a focused program would need about the whole field’s current budget for the span, but focus cuts that: today’s budgets cover far more than these problems, and the cost estimates price only the focused effort. Serial experiments set the spans: money cannot compress time past a point, because experiments and trials must run one after another, so most estimates assume 10 to 20 years (15 to 20 in life sciences, up to 30 for the cosmological constant). Mathematics is the exception. After the 2026 AI proofs it is priced as AI compute plus human verification, about \$0.06–1.5 billion per open problem over a 3-year campaign, once AI capability is sufficient, so its date is set by capability, not budget. The earlier figure of about 110 years came from pricing proofs in human researcher-years and leaving frontier-lab compute out of math spending. The model’s odds of solving each problem by 2050 are in the profiles and the roadmap.
 
@@ -184,10 +175,6 @@ All figures modeled: Tier 3 budget spent over 2027–2036, value counted to 2050
 
 *Chart: Turbulence beats the Riemann Hypothesis 24 to 1; only one math problem is worth more (Citation value graph (OpenAlex citations, 26 research fields; value anchored on US R&D, passed upstream through references) · 4,000 Monte Carlo draws · each problem's value divided by the Riemann Hypothesis's in the same draw · details in the companion note)*
 
-Value of solving, as a multiple of the Riemann Hypothesis (log scale). Dot = median; line = 10th to 90th percentile.\
-= Riemann Hypothesis\
-times the value of the Riemann Hypothesis
-
 The method in one line: each field’s research value flows back through the papers it cites, so a problem is worth what its literature feeds into the rest of science. By that measure turbulence wins because about three quarters of its value flows in from engineering, while most pure math is cited mainly by other math.
 
 **Not yet run.** The 7% federal rate, the 2% low-rate lens and the private-investor lens on capturable revenue, and a sensitivity table over P, V and r. The interactive model will let the reader set r.
@@ -262,11 +249,6 @@ The hubs are in biology and in AI-for-science, not in energy as the brief expect
 
 *Chart: Drug design (D11) carries the most downstream weight of the six hubs (Dependency links from the research records · 6 hubs, their strongest 26 links to 18 problems · totals include weaker links not drawn)*
 
-Strongest links from each hub. Line width = dependency weight (0.15 to 0.50).\
-Hubs feed hubs: automated science feeds drug and materials design; reaction networks feed the kinome.\
-L04 Reaction networks · C06 Automated science · L03 Kinome, signaling · L06 Immune code · D11 Drug design · G04 Materials design\
-S04 Economic growth · S05 Replication crisis · L01 Origin of life · L08 Synthetic life · L05 Whole-cell simulation · L03 Kinome (also a hub) · D07 Autoimmunity · D01 Metastatic cancer · D02 Pancreatic cancer · D08 Antimicrobial resistance · D12 HIV cure · D13 Universal vaccines · D11 Drug design (also a hub) · G04 Materials design (also a hub) · G02 Room-temperature superconductors · G05 Solar fuels · G06 Nitrogen fixation · G03 Grid storage
-
 Weights are first-pass judgments by the research agents; expert scoring of each edge is the next step.
 
 **The brief’s expectations, tested.**
@@ -299,34 +281,11 @@ The roadmap rests on six ideas. The cluster-by-cluster detail follows the diagra
 
 *Diagram: Verify first, unlock the hubs, then lift the experiment ceiling (The six roadmap ideas above · solved counts from the Results table (baseline 26.1, AI-accelerated science 29.4, Transformative AI 39.1 by 2050))*
 
-How the six roadmap ideas feed each other, 2027 to 2050. Numbers match the list above.\
-6 · Alignment keeps pace · The AI share of every gain holds only if alignment keeps up with capability\
-2027–2030 · 2030s · 2040s\
-1 · Checkable problems first · proofs, code, protein designs\
-2 · Fund the hubs · drug design, immune code, · automated science, materials\
-3 · Lift the experiment · ceiling · automated labs · trusted simulation\
-4 · Gate · one per area\
-Payoffs cluster · Expected solved by 2050: · 26 on today’s path · 29 with more AI money · 39 if simulation is trusted\
-pass · miss: move the money to the next-best route\
-5 · Protect what markets will not fund · physics, Earth science, social science: steady public and foundation support\
-Arrows show what feeds what; dashed is the fallback. Checkable wins also build the trust simulation needs.
-
 If the plan works, solutions cluster in the 2040s: about 11 of the 69 open problems by 2035 and 29 by 2050 under AI-accelerated science, and up to 39 by 2050 if simulation replaces experiments, against 9.5 and 26 at baseline.
 
 ![Each cluster has one gate to pass in the 2030s before the 2040s payoffs](figures/5-roadmap.png)
 
 *Diagram: Each cluster has one gate to pass in the 2030s before the 2040s payoffs (Roadmap to 2050 · 8 clusters, 3 phases, one gate each (blue diamonds) · from the table below · DUNE: Deep Underground Neutrino Experiment; CMB: cosmic microwave background; SBE: NSF's Social, Behavioral and Economic Sciences directorate; SPARC: Commonwealth Fusion Systems' compact fusion test reactor)*
-
-Roadmap by cluster. Phases are not to scale. Percentages: chance of solving by 2050, baseline—AI-accelerated science.\
-2027–2030 · Fund first · 2030–2040 · Build and pass the gate · 2040–2050 · Likely outcomes\
-Mathematics · Audit the 2026 Lean proofs · Prizes: P vs NP, Hodge, BSD · Five 2026 claims · accepted or refuted · Yang–Mills 61%—64% · P vs NP 25%—28%\
-Physics · Keep DUNE on schedule · Restore CMB, dark matter · DUNE far detector · taking data · Cuprates 45%—48% · Dark matter 30%—34%\
-Life sciences · Network medicine pilot · Whole-cell models · Cell signaling model · validated in the lab · Whole-cell 46%—51% · Kinome 40%—45%\
-Medicine · Immune engineering · Aging markers, surveillance · Network drug works in · 3 cancers (Phase II) · Universal vaccines 49%—56% · Alzheimer’s 44%—52%\
-Mind and society · Replication infrastructure · Keep SBE data series alive · Interventions · replicate at scale · Replication 31%—36% · Education 36%—42%\
-Earth and space · AI weather and climate · Ice-sheet observation · Useful forecasts · at 3–4 weeks · Subseasonal 66%—69% · Carbon removal 20%—28%\
-Energy, materials · Materials by design · SPARC, fusion milestones · Fusion pilot sends · power to the grid · Quantum computing 85%—90% · Fusion 45%—55%\
-AI itself · Alignment, interpretability · Verified software · End-to-end audit of · a frontier model · Automated science 75%—79% · Alignment 35%—38%
 
 **Cluster by cluster.** The first programs to fund, the gate to pass and the likely outcomes for each area.
 
