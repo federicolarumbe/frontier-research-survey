@@ -1,10 +1,12 @@
-# US frontier research survey: first pass
+# US frontier research survey 2026: 74 open problems and what AI changes
 
-Dec 18, 2026 · Federico Larumbe
+Dec 21, 2026 · Federico Larumbe
+
+*Version 1 (first pass): all 74 problems researched at medium depth from public sources. Not peer reviewed.*
 
 ## Executive summary
 
-This first pass prices 74 major unsolved problems as worked on in the United States. US spending that touches them runs about \$107–256 billion a year, 70% of it corporate. At current trends the model expects about 26 of the 69 still-open problems to be solved by 2050. A large push on AI-accelerated science, meaning frontier AI labs plus the research groups that buy AI, adds about 3 more, worth about \$5.5 trillion in present value. If AI also replaces about half of experiments with trusted simulation by 2035, the total reaches about 39.
+This survey prices 74 major unsolved problems as worked on in the United States. US spending that touches them runs about \$107–256 billion a year, 70% of it corporate. At current trends the model expects about 26 of the 69 still-open problems to be solved by 2050. A large push on AI-accelerated science, meaning frontier AI labs plus the research groups that buy AI, adds about 3 more, worth about \$5.5 trillion in present value. If AI also replaces about half of experiments with trusted simulation by 2035, the total reaches about 39.
 
 **What changed in 2026.** AI systems produced claimed proofs of five of the 13 mathematics problems in this survey: the Riemann Hypothesis (RH), Navier–Stokes (settled as blowup, not smoothness), the abc conjecture, the matrix multiplication exponent and the Unique Games Conjecture. All are machine-checked in the Lean proof assistant. None is yet accepted by the field, and Clay lists RH and Navier–Stokes as “Active”. OpenAI’s Navier–Stokes search cost about \$6–10 million in compute. Human effort since 1934 is put at 1,000–3,000 researcher-years.
 

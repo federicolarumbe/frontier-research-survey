@@ -1,8 +1,10 @@
-# US frontier research survey: first pass
+# US frontier research survey 2026: 74 open problems and what AI changes
+
+*Version 1 (first pass), December 21, 2026.*
 
 A priced map of 74 unsolved frontier research problems as they are worked on in the United States, as of December 2026. For each problem it estimates who works on it, how much the US spends, what solving it would cost, what it would be worth, how tractable it is for AI, and how it depends on other problems. A Monte Carlo model turns those estimates into expected solve dates under different funding and AI-investment scenarios.
 
-This is a first pass built from public sources by Claude (Anthropic) with Federico Larumbe. It has not been peer reviewed. Most spending and cost figures are modeled, with low confidence, and every record lists its sources and gaps.
+This is version 1, a first pass at medium depth built from public sources by Claude (Anthropic) with Federico Larumbe. It has not been peer reviewed. Most spending and cost figures are modeled, with low confidence, and every record lists its sources and gaps.
 
 ## What's here
 

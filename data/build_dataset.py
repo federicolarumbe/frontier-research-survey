@@ -139,7 +139,7 @@ ws.column_dimensions['B'].width = 60
 
 # ---- About ----
 ws = wb['About']
-ws['A1'] = 'US frontier research survey, first pass. Dataset as of December 18, 2026 (revision: cost spans, math repricing, citation values, Transformative AI scenario; Dec 19: scenarios renamed).'
+ws['A1'] = 'US frontier research survey 2026: 74 open problems and what AI changes. Version 1 (first pass), dataset as of December 21, 2026 (revision: cost spans, math repricing, citation values, Transformative AI scenario; Dec 19: scenarios renamed).'
 ws['A5'] = ('Caveat: NIH RePORTER and RCDC were blocked during research, so 69 of 74 spend figures are low confidence. '
             'Spend totals double count where problems share money. Math and physics values come from the citation value graph '
             '(OpenAlex); proof-bound math costs are AI compute plus human verification over a 3-year campaign.')
