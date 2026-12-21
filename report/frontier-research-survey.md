@@ -2,7 +2,7 @@
 
 Dec 21, 2026 · Federico Larumbe
 
-*Version 1 (first pass): all 74 problems researched at medium depth from public sources. Not peer reviewed.*
+*Version 1 (first pass): all 74 problems researched at medium depth from public sources.*
 
 ## Executive summary
 
