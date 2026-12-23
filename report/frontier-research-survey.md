@@ -150,20 +150,20 @@ The model computes the expected net present value (ENPV) of a program with budge
 
 Here ΔP is the gain in the chance of a solution by year t against current funding, V the central value if solved, and r = 3% real. “Network” counts gains in every problem the program speeds up through the dependency graph; “own” counts only the funded problem.
 
-| Rank | Problem | Gain in chance by 2050 | Benefit–cost ratio, network | Benefit–cost ratio, own |
+| Rank | Problem | Gain in chance by 2050 | Benefit–cost ratio, own | **Benefit–cost ratio, network ↓** |
 | --- | --- | --- | --- | --- |
-| 1 | D04 Biological aging and healthy lifespan | +1 point | 54 | 53 |
-| 2 | C02 AI alignment | +1 point | 31 | 27 |
-| 3 | L05 Whole-cell simulation | +4 points | 16 | 6 |
-| 4 | C06 Reliable automated science | under 1 point | 14 | 14 |
-| 5 | S05 The replication crisis | +10 points | 13 | 2 |
-| 6 | D14 Organ regeneration and replacement | +3 points | 13 | 3 |
-| 7 | C03 Verified software at scale | +1 point | 13 | 8 |
-| 8 | D13 Universal vaccines | +3 points | 12 | 11 |
-| 9 | S07 Education at scale | +2 points | 12 | 12 |
-| 10 | D16 Pandemic prediction and prevention | +2 points | 10 | 9 |
-| 11 | L02 Genotype–phenotype map | +2 points | 9 | 2 |
-| 12 | C01 Deep learning theory and interpretability | +1 point | 6 | 3 |
+| 1 | D04 Biological aging and healthy lifespan | +1 point | 53 | **54** |
+| 2 | C02 AI alignment | +1 point | 27 | **31** |
+| 3 | L05 Whole-cell simulation | +4 points | 6 | **16** |
+| 4 | C06 Reliable automated science | under 1 point | 14 | **14** |
+| 5 | S05 The replication crisis | +10 points | 2 | **13** |
+| 6 | D14 Organ regeneration and replacement | +3 points | 3 | **13** |
+| 7 | C03 Verified software at scale | +1 point | 8 | **13** |
+| 8 | D13 Universal vaccines | +3 points | 11 | **12** |
+| 9 | S07 Education at scale | +2 points | 12 | **12** |
+| 10 | D16 Pandemic prediction and prevention | +2 points | 9 | **10** |
+| 11 | L02 Genotype–phenotype map | +2 points | 2 | **9** |
+| 12 | C01 Deep learning theory and interpretability | +1 point | 3 | **6** |
 
 All figures modeled: Tier 3 budget spent over 2027–2036, value counted to 2050, 3% real discount rate, one problem funded at a time.
 
