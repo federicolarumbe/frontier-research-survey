@@ -200,7 +200,17 @@ Each open problem has a difficulty D, the effective researcher-years still neede
 R_i(t) = H_i \cdot \min\Big(1 + \tau_i\, a(t)\,\big[m(C(t)) - 1\big],\; X_i\Big), \qquad \text{solved when } \sum_{t} R_i(t) \ge D_i, \qquad D_k \leftarrow D_k (1 - w_{ik})
 ```
 
-Here C(t) is cumulative effective compute, in units of one 2026-year of frontier-lab compute: C(t) = 3 + Σ (lab spend ÷ \$400 billion) × 1.35^(year − 2026), summed from 2027 to t. The 1.35× a year is the gain in compute per dollar, and the starting 3 is the compute already accumulated by 2026. The AI research multiplier is then m(C) = 1.5 × (C/3)^β, so it starts at 1.5 in 2026.
+Here C(t) is cumulative effective compute, counted in years of frontier-lab compute at the 2026 level. L\_s is frontier AI labs’ compute investment in year s, and L\_2026 = \$400 billion a year is the baseline. Compute per dollar improves 1.35× a year, and the starting 3 is the compute already accumulated by 2026:
+
+```math
+C(t) = 3 + \sum_{s=2027}^{t} \frac{L_s}{L_{2026}}\, 1.35^{\,s-2026}
+```
+
+The AI research multiplier grows with it, starting at 1.5 in 2026:
+
+```math
+m\big(C(t)\big) = 1.5 \left(\frac{C(t)}{3}\right)^{\beta}
+```
 
 | Parameter | Setting in this pass | Driven by |
 | --- | --- | --- |
