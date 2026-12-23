@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this survey, its data or its model, please cite it as below."
+title: "US frontier research survey 2026: 74 open problems and what AI changes"
+version: "1"
+date-released: 2026-12-21
+authors:
+  - family-names: Larumbe
+    given-names: Federico
+repository-code: "https://github.com/federicolarumbe/frontier-research-survey"
+url: "https://larumbedynamics.com/frontier/"
+keywords:
+  - research funding
+  - open problems
+  - AI for science
+  - forecasting
+preferred-citation:
+  type: report
+  title: "US frontier research survey 2026: 74 open problems and what AI changes"
+  authors:
+    - family-names: Larumbe
+      given-names: Federico
+  institution:
+    name: "Larumbe Dynamics"
+  year: 2026
+  month: 12
+  version: "1"
+  url: "https://github.com/federicolarumbe/frontier-research-survey"

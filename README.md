@@ -51,3 +51,21 @@ Each problem has a log-normal difficulty in researcher-years, fitted so the base
 - Math and physics values are citation-based instrumental values; they leave out intrinsic value and transformative tails with no citation history.
 - The five 2026 AI-produced mathematics proofs are treated as solved but were not yet refereed.
 - The model does not make other timelines depend on AI alignment being solved.
+
+## How to cite
+
+Larumbe, F. (2026). *US frontier research survey 2026: 74 open problems and what AI changes* (Version 1). Larumbe Dynamics. https://github.com/federicolarumbe/frontier-research-survey
+
+```bibtex
+@techreport{larumbe2026frontier,
+  author      = {Larumbe, Federico},
+  title       = {US Frontier Research Survey 2026: 74 Open Problems and What AI Changes},
+  institution = {Larumbe Dynamics},
+  type        = {Version 1},
+  year        = {2026},
+  month       = dec,
+  url         = {https://github.com/federicolarumbe/frontier-research-survey}
+}
+```
+
+The same metadata is in [CITATION.cff](CITATION.cff), which GitHub shows as "Cite this repository".

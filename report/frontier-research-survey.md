@@ -979,3 +979,19 @@ Reliable automated science means artificial intelligence (AI) systems that can c
 4. Back-test the model from 2015 and add the remaining discount lenses.
 
 **Key sources opened for this report.** Status of the 2026 mathematics results: [Banks, The Alpöge–Claude proof of the Riemann hypothesis](https://arxiv.org/pdf/2612.09198); [Quanta Magazine on Navier–Stokes](https://www.quantamagazine.org/ai-has-solved-one-of-maths-1-million-millennium-prize-problems-20260908/); [NPR on Navier–Stokes](https://www.npr.org/2026/09/22/nx-s1-5968588/openai-navier-stokes-problem-mathematicians-learn-little); [Forklog on OpenAI’s December preprints](https://forklog.com/hub/en/ai/openai-posts-12-math-preprints-a-lean-proof-passes-independent-checks/); [Papex Millennium Prize tracker](https://papex.org/blog/has-ai-solved-a-millennium-prize-problem). Quantum computing milestones: [Interesting Engineering](https://interestingengineering.com/ai-robotics/7-quantum-computing-breakthroughs-that-made-headlines-in-2026). Chemical reaction networks: [three-reaction-networks-certified](https://github.com/federicolarumbe/three-reaction-networks-certified), [multisite-phosphorylation-hopf-certified](https://github.com/federicolarumbe/multisite-phosphorylation-hopf-certified). Every other figure carries its own source links in the research records.
+
+## How to cite
+
+Larumbe, F. (2026). *US frontier research survey 2026: 74 open problems and what AI changes* (Version 1). Larumbe Dynamics. <https://github.com/federicolarumbe/frontier-research-survey>
+
+```bibtex
+@techreport{larumbe2026frontier,
+  author      = {Larumbe, Federico},
+  title       = {US Frontier Research Survey 2026: 74 Open Problems and What AI Changes},
+  institution = {Larumbe Dynamics},
+  type        = {Version 1},
+  year        = {2026},
+  month       = dec,
+  url         = {https://github.com/federicolarumbe/frontier-research-survey}
+}
+```
