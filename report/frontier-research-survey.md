@@ -221,6 +221,12 @@ m\big(C(t)\big) = 1.5 \left(\frac{C(t)}{3}\right)^{\beta}
 | Experiment ceiling X | Maximum AI speed-up per problem (1.2× for life beyond Earth, 100× for Navier–Stokes), raised by lab automation and lab funding, at most 3× | Lab funding and automation |
 | Difficulty D | Log-normal per problem, its median and spread fitted so the baseline reproduces the research records’ odds for 2035 and 2050 (mean error under 1 point) | Calibration |
 
+The log-normal describes uncertainty about each problem’s own difficulty, not how difficulty is spread across problems. Each of the 3,000 simulated futures draws a fresh D for every problem; the problem is solved in the year accumulated effort first exceeds that draw.
+
+![One problem’s difficulty: climate sensitivity (E01)](figures/3c-difficulty-e01.png)
+
+*Chart: One problem’s difficulty: climate sensitivity (E01) (Survey model, baseline at current funding · E01 difficulty draws against effort accumulated by 2035 and 2050, without dependency speed-ups (the full model gives 51% by 2050))*
+
 The model runs 3,000 random draws a year from 2027 to 2050, with all 241 dependency links active. The five AI-claimed mathematics problems are held as solved in 2026.
 
 ### Results
