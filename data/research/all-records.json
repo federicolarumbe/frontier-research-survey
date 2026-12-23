@@ -953,6 +953,7 @@
    "detail": "In 2026 AI systems produced Lean-checked claimed proofs of major conjectures (Riemann Hypothesis claim, Nov; Navier-Stokes blowup claim, Sep) and AI-scientist systems published peer-reviewed papers, including Sakana's in Nature; reliability outside formal domains is unproven, and many claims remain under review or were withdrawn.",
    "date_checked": "2026-12-16",
    "sources": [
+    "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
     "https://arxiv.org/pdf/2612.09198",
     "https://www.quantamagazine.org/ai-has-solved-one-of-maths-1-million-millennium-prize-problems-20260908/",
     "https://sakana.ai/ai-scientist-nature/",
@@ -8517,7 +8518,7 @@
   "statement": "All nontrivial zeros of the Riemann zeta function, and of every Dirichlet L-function, have real part 1/2.",
   "status": {
    "state": "claimed solution",
-   "detail": "Alpöge (Anthropic) with Claude released a Lean proof of RH for all Dirichlet L-functions on Nov 20, 2026 (about 17.4M lines). Lean FRO and Mathlib certified kernel acceptance Nov 21, and independent kernels (nanoda and others) accept it. A human audit that the formal statement matches the intended one is still pending, and there is no refereed human-readable paper. Clay relabelled RH 'Active'. OpenAI's Dec 12 manuscript claims the extended RH (Dedekind zeta), and Rubinstein's Lean re-check passed. Masullo's all-human 940-page draft (Nov 20) has reported problems.",
+   "detail": "Alpöge (Anthropic) with Claude released a Lean proof of RH for all Dirichlet L-functions on Nov 20, 2026 (about 17.4M lines). The Lean FRO and the Mathlib Initiative certified the RH statement and proof on Nov 21, and independent kernels (nanoda and others) accept it. There is no refereed human-readable paper. Clay relabelled RH 'Active'. OpenAI's Dec 12 manuscript claims the extended RH (Dedekind zeta), and Rubinstein's Lean re-check passed. Masullo's all-human 940-page draft (Nov 20) has reported problems.",
    "date_checked": "2026-12-16",
    "sources": [
     "https://arxiv.org/pdf/2612.09198",
@@ -8621,7 +8622,7 @@
    "high": 0.5,
    "reference_class": "2026 AI-lab proof campaigns (OpenAI Navier-Stokes: $6-10M in tokens); Perelman-Poincaré verification (~3 years, a few teams)",
    "bottom_up": "remaining cost is verification: 20-60 expert-years x $0.3M plus checking compute; high case = claim fails and a renewed AI-plus-human campaign is needed",
-   "assumptions": "Lean kernel acceptance holds; the open question is mainly statement fidelity and human understanding",
+   "assumptions": "The Lean FRO and Mathlib certification of statement and proof (Nov 21) holds; the open question is mainly human understanding and publication",
    "pricing": "proof-bound: remaining cost is verification; the AI compute was already spent (several million dollars per campaign in 2026)",
    "span_years": 3,
    "per_year_busd": 0.0033,
@@ -8634,7 +8635,7 @@
    "by2035_focused": 0.9,
    "by2050_focused": 0.95,
    "focused_means": "Tier 1-2: funded audit and exposition program, not Tier 3",
-   "basis": "kernel-checked by six independent checkers; residual risk is a mis-stated formal theorem"
+   "basis": "kernel-checked by six independent checkers, and the RH statement certified Nov 21; residual risk is a flaw in the checkers or in Mathlib's definitions"
   },
   "value_if_solved": {
    "usd_billions": [
@@ -8721,8 +8722,8 @@
    ],
    "why": "what is left is audit, exposition and absorbing the ideas into the field; a $10-50M verification and exposition consortium is enough"
   },
-  "profile": "The Riemann Hypothesis (RH), posed by Bernhard Riemann in 1859, says that every nontrivial zero of the zeta function lies on the line with real part 1/2. The generalized version (GRH) says the same for Dirichlet L-functions. It controls how regularly the primes are spread out, and thousands of theorems are proved 'assuming GRH'. On November 20, 2026, Anthropic mathematician Levent Alpöge released a proof made with Claude, the company's AI model. It came only as Lean code, about 17.4 million lines in 175,187 files; Lean is a proof assistant that checks every step mechanically. The Lean Focused Research Organization (FRO) and Mathlib certified kernel acceptance the next day, and five or more independent checkers agree. Two things are still missing: a human audit that the formal statement says exactly what RH says, and a refereed human-readable paper. The Clay Mathematics Institute relabelled the problem 'Active'. On December 12, OpenAI posted a separate claimed proof of the extended RH, and an independent Lean re-check passed. Before 2026, US work was small: perhaps 150 to 400 researchers in analytic number theory, funded mainly by the National Science Foundation (NSF) Division of Mathematical Sciences (DMS), the Simons Foundation and the American Institute of Mathematics, at a modeled $5-15M a year. Human effort since 1859 is plausibly 5,000-20,000 researcher-years (modeled), or about $1-5B in 2026 dollars. The AI effort is undisclosed. In August, Anthropic's partial result raised the proven share of zeros on the critical line from 41.6% to 67.2%, and the full proof followed about three months later. Our modeled estimate of the decisive phase is 1-3 humans and $1-30M of compute. A focused effort now means paying for verification and exposition, not discovery.",
-  "gaps": "Anthropic has not disclosed compute, tokens, wall-clock time, team size or cost, so the AI-effort figures are modeled by analogy with OpenAI's Navier-Stokes run. One secondary source mentions a Nov 23 'Stupid things I did' post by Alpöge described as a retraction; its scope is unclear and should be checked against the primary source. Status of the formal-statement audit after Dec 4 is unknown. NSF DMS budget documents and OpenAlex could not be fetched, so spend and paper counts are estimates. The human-effort cumulative figure (5k-20k researcher-years since 1859) is a rough analogy, not measured.",
+  "profile": "The Riemann Hypothesis (RH), posed by Bernhard Riemann in 1859, says that every nontrivial zero of the zeta function lies on the line with real part 1/2. The generalized version (GRH) says the same for Dirichlet L-functions. It controls how regularly the primes are spread out, and thousands of theorems are proved 'assuming GRH'. On November 20, 2026, Anthropic mathematician Levent Alpöge released a proof made with Claude, the company's AI model. It came only as Lean code, about 17.4 million lines in 175,187 files; Lean is a proof assistant that checks every step mechanically. The Lean Focused Research Organization (FRO) and the Mathlib Initiative certified the next day that both the formal statement and the proof of RH are correct, and five or more independent checkers accept the proof. A refereed, human-readable paper is still missing. The Clay Mathematics Institute relabelled the problem 'Active'. On December 12, OpenAI posted a separate claimed proof of the extended RH, and an independent Lean re-check passed. Before 2026, US work was small: perhaps 150 to 400 researchers in analytic number theory, funded mainly by the National Science Foundation (NSF) Division of Mathematical Sciences (DMS), the Simons Foundation and the American Institute of Mathematics, at a modeled $5-15M a year. Human effort since 1859 is plausibly 5,000-20,000 researcher-years (modeled), or about $1-5B in 2026 dollars. The AI effort is undisclosed. In August, Anthropic's partial result raised the proven share of zeros on the critical line from 41.6% to 67.2%, and the full proof followed about three months later. Our modeled estimate of the decisive phase is 1-3 humans and $1-30M of compute. A focused effort now means paying for verification and exposition, not discovery.",
+  "gaps": "Anthropic has not disclosed compute, tokens, wall-clock time, team size or cost, so the AI-effort figures are modeled by analogy with OpenAI's Navier-Stokes run. One secondary source mentions a Nov 23 'Stupid things I did' post by Alpöge described as a retraction; its scope is unclear and should be checked against the primary source. The Nov 21 certification names RH only; the wider statement for Dirichlet L-functions was checked separately by Andrew Sutherland (MIT). NSF DMS budget documents and OpenAlex could not be fetched, so spend and paper counts are estimates. The human-effort cumulative figure (5k-20k researcher-years since 1859) is a rough analogy, not measured.",
   "cluster": "Mathematics and theoretical computer science"
  },
  {
