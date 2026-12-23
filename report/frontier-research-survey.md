@@ -58,7 +58,7 @@ Every figure is either measured (budgets, grants, filings) or modeled (cost to s
 
 About \$107–256 billion a year of US spending touches these 74 problems, against roughly 196,000–492,000 full-time researchers (summed across problems, so with some double counting). Companies supply about 70% of it, mostly in drug development, robotics and AI; federal agencies supply \$26–53 billion, philanthropy \$3–10 billion, and AI-lab compute aimed at science \$2.7–16.5 billion.
 
-| Cluster | Problems | US spend a year (modeled) | US researchers, full-time equivalents | Cost to solve, sum of central cases | Span of the cost estimates | Needed per year over the span |
+| Cluster | Problems | US spend a year (modeled) ↓ | US researchers, full-time equivalents | Cost to solve, sum of central cases | Span of the cost estimates | Needed per year over the span |
 | --- | --- | --- | --- | --- | --- | --- |
 | Medicine | 16 | \$49–93B | 90,000–203,000 | \$843B | 10–20 years | \$54B |
 | Computing and AI | 6 | \$23–73B | 20,000–59,000 | \$318B | 5–15 years | \$38B |
@@ -139,6 +139,8 @@ In 2026 AI systems produced machine-checked proofs of problems that had resisted
 **What the model takes from this.** Where a solution can be checked automatically, AI raises research speed by one to two orders of magnitude, so the model sets AI tractability near 1 and the maximum speed-up at 30–100× for proof-bound problems. Where answers come from wet labs, telescopes or trials, the same capability buys 1.2–3×. A formal back-test (start the model in 2015 and see whether it places these results in 2026) is the main calibration task for the next pass.
 
 ## Cost to solve, value if solved, and ranking
+
+**Program tiers.** The survey prices programs at four sizes, each spent over 10 years: Tier 1 is \$100 million, Tier 2 is \$1 billion, Tier 3 is \$10 billion and Tier 4 is \$100 billion. Tier 4 is used only for a few of the costliest problems. Each profile names the best tier for its problem and the kind of organization that would run it, from a prize to a national initiative.
 
 A focused \$10 billion, 10-year program (Tier 3) returns more than it costs, in expected present value, for 48 of the 69 open problems. The ranking is driven by the size of the prize far more than by the gain in odds: biology of aging and AI alignment top it with probability gains of about 1 point, because their central values are \$38 trillion and \$20 trillion.
 
@@ -233,15 +235,15 @@ The model runs 3,000 random draws a year from 2027 to 2050, with all 241 depende
 
 | Scenario | Expected solutions by 2035 (of 69 open) | Expected by 2050 | Present value gained vs baseline | Present cost of the added money |
 | --- | --- | --- | --- | --- |
-| Baseline: current funding, labs at \$400 billion a year | 9.5 | 26.1 | none | none |
-| Baseline, pessimistic return on compute (β 0.12) | 8.6 | 22.0 | none | none |
-| Baseline, optimistic return on compute (β 0.40) | 10.8 | 28.7 | none | none |
-| Frontier-lab investment doubled, every year to 2050 | 10.1 | 27.0 | \$1.8 trillion | \$6.8 trillion |
-| Research customers’ AI spend ×5, every year to 2050 | 10.5 | 26.6 | \$1.4 trillion | \$2.0 trillion |
-| AI-accelerated science: lab compute ×2, research AI spend ×5 and lab automation ×2, together | 11.4 | 29.4 | \$5.5 trillion | \$8.8 trillion plus automation |
-| Transformative AI: AI-accelerated science, plus simulation replacing about half of experiments by 2035 and an optimistic return on compute (β 0.40) | 13.9 | 39.1 | \$21.2 trillion | \$8.8 trillion plus automation; the rest is assumed AI capability, not bought |
-| Conventional funding +\$10 billion a year to 2050, spread evenly | 11.7 | 29.8 | \$1.45 trillion | \$0.17 trillion |
-| Conventional funding +\$10 billion a year for 10 years, spread evenly | 11.7 | 27.2 | \$0.52 trillion | \$0.085 trillion |
+| **Baseline:** current funding, labs at \$400 billion a year | 9.5 | 26.1 | none | none |
+| **Baseline, pessimistic** return on compute (β 0.12) | 8.6 | 22.0 | none | none |
+| **Baseline, optimistic** return on compute (β 0.40) | 10.8 | 28.7 | none | none |
+| **Frontier-lab investment doubled**, every year to 2050 | 10.1 | 27.0 | \$1.8 trillion | \$6.8 trillion |
+| **Research customers’ AI spend ×5**, every year to 2050 | 10.5 | 26.6 | \$1.4 trillion | \$2.0 trillion |
+| **AI-accelerated science:** lab compute ×2, research AI spend ×5 and lab automation ×2, together | 11.4 | 29.4 | \$5.5 trillion | \$8.8 trillion plus automation |
+| **Transformative AI:** AI-accelerated science, plus simulation replacing about half of experiments by 2035 and an optimistic return on compute (β 0.40) | 13.9 | 39.1 | \$21.2 trillion | \$8.8 trillion plus automation; the rest is assumed AI capability, not bought |
+| **Conventional funding** +\$10 billion a year to 2050, spread evenly | 11.7 | 29.8 | \$1.45 trillion | \$0.17 trillion |
+| **Conventional funding** +\$10 billion a year for 10 years, spread evenly | 11.7 | 27.2 | \$0.52 trillion | \$0.085 trillion |
 | Conventional funding +\$10 billion a year for 10 years, best-value portfolio | 10.4 | 26.6 | \$1.6 trillion | \$0.085 trillion |
 
 **Per extra \$10 billion a year**, the present value gained is about \$90 billion from frontier-lab investment, \$375 billion from research customers’ AI spend and \$1.45 trillion from conventional funding. Two caveats keep this from being a verdict against compute. The conventional figure is inflated by tiny fields: \$145 million a year added to a problem that now gets \$10–50 million, such as the cosmological constant or Goldbach, multiplies its effort by the 5× cap. And the lab figure rests on β, the least known parameter in the model.
@@ -256,7 +258,7 @@ The model runs 3,000 random draws a year from 2027 to 2050, with all 241 depende
 
 The hubs are in biology and in AI-for-science, not in energy as the brief expected. The research records name 241 distinct links between problems, each with a weight from 0 to 1: the share of a downstream problem’s difficulty that solving the upstream one removes. Ranked by the total weight of what they unlock, six problems stand out, and four of them are in life sciences and medicine.
 
-| Hub | Total downstream weight | Strongest links (weight) |
+| Hub | Total downstream weight ↓ | Strongest links (weight) |
 | --- | --- | --- |
 | D11 Protein and drug design | 2.15 | Universal vaccines (0.35); metastasis, pancreatic cancer, antimicrobial resistance (0.30 each); HIV cure (0.25) |
 | L06 The immune system’s code | 1.65 | Universal vaccines (0.50); autoimmunity (0.40); HIV cure (0.30); metastasis (0.25) |
