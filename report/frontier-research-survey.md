@@ -307,20 +307,7 @@ If the plan works, solutions cluster in the 2040s: about 11 of the 69 open probl
 
 ![Each cluster has one gate to pass in the 2030s before the 2040s payoffs](figures/5-roadmap.png)
 
-*Diagram: Each cluster has one gate to pass in the 2030s before the 2040s payoffs (Roadmap to 2050 · 8 clusters, 3 phases, one gate each (blue diamonds) · from the table below · DUNE: Deep Underground Neutrino Experiment; CMB: cosmic microwave background; SBE: NSF's Social, Behavioral and Economic Sciences directorate; SPARC: Commonwealth Fusion Systems' compact fusion test reactor)*
-
-**Cluster by cluster.** The first programs to fund, the gate to pass and the likely outcomes for each area.
-
-| Cluster | 2027–2030: fund first | 2030–2040: build, and the gate to pass | 2040–2050: likely outcomes (chance by 2050, baseline—AI-accelerated science) |
-| --- | --- | --- | --- |
-| Mathematics and theory | Human audits of the 2026 Lean statements; prizes and FROs for P vs NP, Hodge, BSD | Gate: the five 2026 claims accepted or refuted in refereed venues | Yang–Mills mass gap 61%—64%; P vs NP 25%—28% |
-| Physics and cosmology | Keep DUNE on schedule; restore a CMB and a dark matter detector line | Gate: DUNE far detector taking data | Cuprate mechanism 45%—48%; dark matter 30%—34%; quantum gravity about 11% |
-| Life sciences | Network medicine pilot (CRN theory and kinome); whole-cell models beyond the minimal cell | Gate: a predictive model of a human cell line’s signaling validated in closed-loop experiments | Whole-cell simulation 46%—51%; kinome 40%—45%; abiogenesis 20%—24% |
-| Medicine | Immune engineering bundle; aging biomarkers; pandemic surveillance rebuilt | Gate: a network drug works across three cancer types in a Phase II trial | Universal vaccines 49%—56%; Alzheimer’s 44%—52%; metastasis 15%—18% |
-| Mind and society | Replication infrastructure; keep SBE-funded data series alive | Gate: social interventions that replicate at scale with pre-registered effect sizes | Replication crisis 31%—36%; education at scale 36%—42% |
-| Earth, climate and space | AI weather and climate emulators; ice-sheet observation | Gate: subseasonal forecasts with useful skill at 3–4 weeks | Subseasonal prediction 66%—69%; carbon removal at a gigaton 20%—28% |
-| Energy and materials | Materials by design bundle; SPARC and private fusion milestones | Gate: a fusion pilot plant sends net electricity to the grid | Fault-tolerant quantum computing 85%—90%; fusion 45%—55% |
-| AI itself | Alignment and interpretability at Tier 3; verified software | Gate: an end-to-end audit of a frontier model for specified dangerous behaviors | Automated science 75%—79%; alignment 35%—38% |
+*Diagram: Each cluster has one gate to pass in the 2030s before the 2040s payoffs (Roadmap to 2050 · 8 clusters, 3 phases, one gate each (blue diamonds) · DUNE: Deep Underground Neutrino Experiment; CMB: cosmic microwave background; SBE: NSF's Social, Behavioral and Economic Sciences directorate; SPARC: Commonwealth Fusion Systems' compact fusion test reactor)*
 
 **The world with these problems solved.**
 
